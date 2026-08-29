@@ -1,0 +1,4 @@
+gene,rsid,variant_id,protein_change,cdna_change,benefit,cost,joint_ac,joint_an,joint_af,joint_homozygotes,notes
+HBB,rs334,11-5227002-T-A,p.Glu7Val,c.20A>T,heterozygote = sickle cell trait; malaria protection (the classic dual-effect allele),homozygous = sickle cell disease (HbS),4272,1610650,0.00265235,40,ClinVar: hemoglobin S. Sickle-vs-malaria example. 40 joint homozygotes in v4.1.1.
+PCSK9,rs11591147,1-55039974-G-T,p.Arg46Leu,c.137G>T,lower LDL cholesterol; PCSK9 inhibitor drugs copy this biology,not a typical disease,23500,1580590,0.01486787,226,Loss-of-function R46L. 226 joint homozygotes at ~1.5% AF with no obvious disease phenotype in gnomAD.
+APP,rs63750847,21-25897620-C-T,p.Ala673Thr,c.2017G>A,reported lower Alzheimer risk (Iceland A673T),,303,1613936,0.00018774,0,"MANE transcript ENST00000346798.8. A673T = the Icelandic protective allele (Jonsson et al., Nature 2012)."

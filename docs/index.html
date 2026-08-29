@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nature's trials — gnomAD v4</title>
+<style>
+  :root {
+    --red: #8B1E00;
+    --ink: #1c1c1a;
+    --muted: #6b6b64;
+    --paper: #FAFAF8;
+    --line: #e4e4dd;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 2.1rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .sub { font-size: 1.05rem; color: var(--muted); margin: 0 0 36px; max-width: 720px; }
+  .red { color: var(--red); }
+  .chart { margin: 0 0 12px; }
+  .chart img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; display: block; }
+  .callout {
+    border-left: 4px solid var(--red);
+    background: #fff;
+    padding: 14px 18px;
+    margin: 18px 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 1.02rem;
+  }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; background: #fff; }
+  th, td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #f1f1ea; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  code { background: #f1f1ea; padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+  .muted { color: var(--muted); font-size: 0.85em; }
+  .footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  .footer .disclaimer { font-weight: 600; color: var(--red); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Nature&rsquo;s trials <span class="red">— gnomAD v4</span></h1>
+  <p class="sub">
+    807,162 people, ~786M variants. This page is a thin slice:
+    <strong>dual-effect / protective alleles</strong> — naturally occurring variants whose carriers
+    look like they should have gotten sick and never did.
+  </p>
+
+  <h2>HBB rs334 (sickle) — the classic dual-effect allele</h2>
+  <div class="chart">
+    <img src="../figures/hbb_rs334_ancestry.png" alt="HBB rs334 allele frequency by gnomAD v4 ancestry">
+  </div>
+  <p class="muted">Genetic ancestry groups (not countries) from gnomAD v4.1.1 joint. Chart: scripts/plot_hbb.py</p>
+
+  <div class="callout">
+    <strong>~5% in African/African American vs ~0 in East Asian / Finnish</strong> —
+    that is why a world map matters: the same allele is a common, tolerated polymorphism in one
+    ancestry and absent in another.
+  </div>
+  <div class="callout">
+    <strong>40 homozygotes vs 4,272 allele copies</strong> — two copies can be sickle cell disease;
+    one copy is the malaria-protection story.
+  </div>
+
+  <h2>The three variants (joint / Total, gnomAD v4.1.1)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Gene</th><th>rsID</th><th>Variant (GRCh38)</th><th>Protein</th>
+        <th>Benefit (why interesting)</th><th>Cost / typical effect</th>
+        <th>AC</th><th>AN</th><th>AF</th><th>Homoz</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>HBB</strong></td><td>rs334</td><td><code>11-5227002-T-A</code></td><td>p.Glu7Val<br><span class='muted'>c.20A&gt;T</span></td><td>heterozygote = sickle cell trait; malaria protection (the classic dual-effect allele)</td><td>homozygous = sickle cell disease (HbS)</td><td class='num'>4272</td><td class='num'>1610650</td><td class='num'>0.00265235</td><td class='num'>40</td></tr><tr><td><strong>PCSK9</strong></td><td>rs11591147</td><td><code>1-55039974-G-T</code></td><td>p.Arg46Leu<br><span class='muted'>c.137G&gt;T</span></td><td>lower LDL cholesterol; PCSK9 inhibitor drugs copy this biology</td><td>not a typical disease</td><td class='num'>23500</td><td class='num'>1580590</td><td class='num'>0.01486787</td><td class='num'>226</td></tr><tr><td><strong>APP</strong></td><td>rs63750847</td><td><code>21-25897620-C-T</code></td><td>p.Ala673Thr<br><span class='muted'>c.2017G&gt;A</span></td><td>reported lower Alzheimer risk (Iceland A673T)</td><td>—</td><td class='num'>303</td><td class='num'>1613936</td><td class='num'>0.00018774</td><td class='num'>0</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">Full ancestry breakdown: <a href="../data/ancestry_af.csv">data/ancestry_af.csv</a> &middot; row data: <a href="../data/protective_alleles.csv">data/protective_alleles.csv</a></p>
+
+  <div class="footer">
+    <p class="disclaimer">Not medical advice. Not a new finding — these alleles and their effects are published and known.</p>
+    <p>Data: public gnomAD v4.1.1 (gnomad.broadinstitute.org), joint/Total column; ClinVar labels via variant pages (rs334 = hemoglobin S; PCSK9 R46L = benign/likely benign LDL-lowering; APP A673T = protective, Jonsson et al. 2012).</p>
+    <p>Built after Cathy Tie&rsquo;s 22 Aug 2026 gnomAD v4 world-map note. Starter slice by @ManpreetBola.</p>
+  </div>
+</div>
+</body>
+</html>
