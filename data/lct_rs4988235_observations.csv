@@ -1,0 +1,427 @@
+population,country,continent,lat,lon,an,ac,af_reported,source_type,pmid,original_ref,status_notes
+Algerian,Algeria,Africa,34.8783333,-1.315,21,7,0.333,thesis,,"Mulcare (2006) PhD thesis, UCL",approx_count: source-rounded frequency; ac derived as round(an x f)
+Berber Mzab,Algeria,Africa,32.489059,3.678539,66,11,0.17,paper,15806398,"Myles et al.  (2005) Hum Genet. 117, 34",approx_count: source-rounded frequency; ac derived as round(an x f)
+Mozabite,Algeria,Africa,32.489059,3.678539,60,13,0.217,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
+Mozabite Berbers,Algeria,Africa,32.49094,3.67347,44,10,0.22727272727272702,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+!Xun,Angola,Africa,-14.6594,17.6985,40,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+!Xuun,Angola,Africa,-16.34,15.99,72,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Himba,Angola,Africa,-16.98,12.58,138,1,0.00725,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",approx_count: source-rounded frequency; ac derived as round(an x f)
+Kuvale,Angola,Africa,-15.1961111,12.1522222,108,0,0.0,paper,19383166,"Coelho et al. (2009) BMC Evol Biol. 9, 80",exact_count
+Kuvale,Angola,Africa,-15.64,12.95,162,1,0.00617,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",approx_count: source-rounded frequency; ac derived as round(an x f)
+Kwepe,Angola,Africa,-15.78,12.11,68,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Kwisi,Angola,Africa,-15.92,12.62,40,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Nyaneka-Nkhumbi,Angola,Africa,-15.1961111,12.1522222,306,0,0.0,paper,19383166,"Coelho et al. (2009) BMC Evol Biol. 9, 80",exact_count
+Ovimbundu,Angola,Africa,-15.1961111,12.1522222,192,0,0.0,paper,19383166,"Coelho et al. (2009) BMC Evol Biol. 9, 80",exact_count
+Tjimba,Angola,Africa,-17.06,12.65,30,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Twa,Angola,Africa,-16.7,13.44,36,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Khwe,"Angola, Namibia Botswana",Africa,-17.8682,23.5729,38,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+/Gui and //Ganab,Botswana,Africa,-23.4223,24.0488,40,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Buga,Botswana,Africa,-18.48,22.313,18,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",small_n
+G|ui,Botswana,Africa,-22.051,22.687,34,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Gǁana,Botswana,Africa,-22.051,22.687,20,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Ju|'hoan_North,Botswana,Africa,-20.236,21.237,42,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Ju|'hoan_South,Botswana,Africa,-20.236,21.237,52,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Kgalagadi,Botswana,Africa,-24.892,23.016,40,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Naro,Botswana,Africa,-22.01,21.368,38,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Shua,Botswana,Africa,-20.803,24.95,54,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Taa_East,Botswana,Africa,-24.892,23.016,22,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Taa_North,Botswana,Africa,-22.964,21.412,22,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Taa_West,Botswana,Africa,-23.791,20.182,40,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Tshwa,Botswana,Africa,-20.803,24.95,30,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Tswana,Botswana,Africa,-23.711,25.895,36,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+ǁAni,Botswana,Africa,-18.48,22.313,22,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+ǂHoan,Botswana,Africa,-24.892,23.016,14,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",small_n
+Arabic Baggara,Cameroon,Africa,11.333333,14.666667,62,5,0.08064516129032259,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Bakola,Cameroon,Africa,3.08333,10.41667,56,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Fulani,Cameroon,Africa,11.049986,14.150005,102,40,0.391,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",approx_count: source-rounded frequency; ac derived as round(an x f)
+Fulani,Cameroon,Africa,10.5,14.5,48,11,0.22916666666666702,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Fulbe,Cameroon,Africa,11.049986,14.150005,102,21,0.20588235,paper,15928901,"Coelho et al. (2005) Hum Genet. 117, 329",approx_count: source-rounded frequency; ac derived as round(an x f)
+Hausa,Cameroon,Africa,6.4666667,11.55,36,5,0.139,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",approx_count: source-rounded frequency; ac derived as round(an x f)
+Mambila,Cameroon,Africa,6.0,12.5,134,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Mandara,Cameroon,Africa,10.97809,14.24167,42,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Nso,Cameroon,Africa,6.2,10.6666667,252,0,0.0,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",exact_count
+Ouldoume,Cameroon,Africa,10.97809,14.24167,36,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Pygmy,Cameroon,Africa,2.9182767,14.7520939,36,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Shuwa Arabs,Cameroon,Africa,13.0,14.5,124,2,0.0161290322580645,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Yamba,Cameroon,Africa,6.4666667,11.55,42,0,0.0,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",exact_count
+Abbala,Chad,Africa,14.12,15.31,54,1,0.019,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",approx_count: source-rounded frequency; ac derived as round(an x f)
+Boulala,Chad,Africa,12.88501,17.53792,44,1,0.0227272727272727,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Laka,Chad,Africa,7.8778,15.965,46,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Ngambay,Chad,Africa,8.983270000000001,16.31991,48,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Brazzaville,Congo,Africa,-4.266667,15.28333,104,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Manyanga,Congo,Africa,-4.9119,14.164,22,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Mbuti,Congo,Africa,1.85,29.966667,30,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Egyptian Arabs,Egypt,Africa,28.02,28.66,68,0,0.0,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",exact_count
+Afar,Ethiopia,Africa,11.60212,41.36039,152,2,0.0131578947368421,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Amhara,Ethiopia,Africa,9.869192,38.65951,152,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Amhara (phenotyped),Ethiopia,Africa,9.869192,38.65951,108,0,0.0,paper,23993196,"Jones et al. (2013) Am J Hum Genet. 93, 538",exact_count
+"Amhara, Tigray and Oromo",Ethiopia,Africa,15.0,32.0,80,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Anuak,Ethiopia,Africa,7.953241,34.41219,138,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Beta Israel (Ethiopian Jews),Ethiopia,Africa,12.6,37.466667,36,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Maale,Ethiopia,Africa,5.714812,36.64333,132,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Manjo,Ethiopia,Africa,7.266667,36.233333,80,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Nuer,Ethiopia,Africa,8.25,34.5833333,74,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Oromo,Ethiopia,Africa,7.83736,37.30817,152,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Shabo,Ethiopia,Africa,7.5612,35.4069,48,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Somali,Ethiopia,Africa,9.583,41.867,74,0,0.0,paper,19937006,"Ingram (2009) J Mol Evol. 69, 579",exact_count
+Somali (phenotyped),Ethiopia,Africa,9.583,41.867,188,4,0.0212765957446809,paper,19937006,"Ingram (2009) J Mol Evol. 69, 579, corrected Liebert",exact_count
+Suri,Ethiopia,Africa,6.997,35.5874,100,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Oromo (phenotyped),Ethiopia,Africa,7.83736,37.30817,150,0,0.0,paper,23993196,"Jones et al. (2013) Am J Hum Genet. 93, 538",exact_count
+Tigray,Ethiopia,Africa,13.49614,39.47353,88,0,0.0,paper,23993196,"Jones et al. (2013) Am J Hum Genet. 93, 538",exact_count
+Wolayta,Ethiopia,Africa,6.839148,37.761619,52,0,0.0,paper,23993196,"Jones et al. (2013) Am J Hum Genet. 93, 538",exact_count
+Akan,Ghana,Africa,7.946527,-1.023194,392,0,0.0,paper,19575818,"Torniainen et al. (2009) BMC Genet. 10, 31",exact_count
+Asante,Ghana,Africa,6.17,-0.55,70,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Builsa,Ghana,Africa,10.5270061,-1.2891036,42,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Bajun,Kenya,Africa,-3.21748,40.1191,10,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
+Boni,Kenya,Africa,-2.2144500000000003,40.48838,48,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Borana,Kenya,Africa,2.333056,38.015556,34,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Burji,Kenya,Africa,5.599722,37.783333,16,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Dikri Maasai,Kenya,Africa,0.39608000000000004,37.16299,2,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
+Elmolo,Kenya,Africa,2.833056,36.683333,32,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Gabra/Gabramigos,Kenya,Africa,3.316667,37.066667,82,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Garreh,Kenya,Africa,3.473056,39.243333,38,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Il'gwesi Maasai,Kenya,Africa,0.36666699999999997,37.144167,22,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Ilchamus Maasai,Kenya,Africa,0.513056,36.08,20,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Kikuyu,Kenya,Africa,-0.7189,37.14958,14,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Konso,Kenya,Africa,5.25,37.48333,24,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Luo,Kenya,Africa,-0.11472199999999999,34.531111,44,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Marakwet,Kenya,Africa,1.086111,35.256667,14,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Mumonyot Maasai,Kenya,Africa,0.43333299999999997,37.144167,14,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Nandi,Kenya,Africa,0.1066,35.18378,8,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Ogiek,Kenya,Africa,-0.36916699999999997,35.825556,22,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Orma,Kenya,Africa,-2.3858,40.43792,48,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Pare Kenya,Kenya,Africa,-3.483056,37.761389,36,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Pokomo,Kenya,Africa,-3.21748,40.1191,14,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
+Pokot,Kenya,Africa,0.683333,36.090278,28,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Purko Maasai,Kenya,Africa,0.683333,36.090278,2,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Rendille,Kenya,Africa,2.5061109999999998,37.581389,24,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Sabaot,Kenya,Africa,1.086111,35.256667,12,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Samburu,Kenya,Africa,1.09679,36.69799,18,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Sanye,Kenya,Africa,-2.366667,40.5,28,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Sengwer,Kenya,Africa,1.086111,35.256667,32,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Taita,Kenya,Africa,-3.403056,38.2875,20,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Tugen,Kenya,Africa,0.516389,35.850556,30,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Turkana,Kenya,Africa,0.48333299999999996,35.994722,26,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Wata,Kenya,Africa,3.316667,37.066667,44,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Yaaku,Kenya,Africa,0.44972199999999996,37.176111,28,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Bantu,Kenya (N.E.),Africa,3.317505,35.4892,24,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Bantu,Malawi,Africa,-13.9833333,33.7833333,310,0,0.0,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",exact_count
+Chewa,Malawi,Africa,-13.98,33.78,100,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Berber,Morocco,Africa,34.05,-3.7666667,154,21,0.136,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",approx_count: source-rounded frequency; ac derived as round(an x f)
+Moroccan,Morocco,Africa,34.025,-6.02,180,32,0.18,paper,17701907,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Moroccan,Morocco,Africa,34.025,-6.02,24,5,0.21,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Saharawi,Morocco,Africa,34.025,-6.02,114,30,0.26,paper,17701907,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Saharawi,Morocco,Africa,34.025,-6.02,22,5,0.23,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Berber Amizmiz (High-Atlas),Morocco,Africa,29.0,-8.233597,78,11,0.14,paper,15806398,"Myles et al.  (2005) Hum Genet. 117, 34",approx_count: source-rounded frequency; ac derived as round(an x f)
+Berber Moyen-Atlas (Mid-Atlas),Morocco,Africa,33.124988,-4.840603,66,11,0.16,paper,15806398,"Myles et al.  (2005) Hum Genet. 117, 34",approx_count: source-rounded frequency; ac derived as round(an x f)
+Makua,Mosambique,Africa,-15.15,39.36,28,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Nyanja,Mosambique,Africa,-14.92,34.1,22,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Shangaan,Mosambique,Africa,-24.35,32.89,46,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Tswa,Mosambique,Africa,-21.91,34.89,36,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+Yao,Mosambique,Africa,-12.81,35.75,30,0,0.0,paper,27402285,"Pinto et al. (2016) Am J Phys Anthropol. 161, 436",exact_count
+"Mozambique (Maputo, Ronga Bantu)",Mozambique,Africa,-25.966667,31.583333,94,1,0.010638,paper,15928901,"Coelho et al. (2005) Hum Genet. 117, 329",approx_count: source-rounded frequency; ac derived as round(an x f)
+Sena,Mozambique,Africa,-17.44,35.05,136,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+!Xuun,Namibia,Africa,-19.047,18.776,38,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Damara,Namibia,Africa,-20.35,16.229,68,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Haiǁom,Namibia,Africa,-20.35,16.229,80,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Herero,Namibia,Africa,-21.5,17.04,42,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Herero (southwestern Bantu speakers),Namibia,Africa,-22.56088,17.0658,28,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Himba,Namibia,Africa,-18.839,13.942,32,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Ju/’hoansi,Namibia,Africa,-19.5985,20.5037,40,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Nama,Namibia,Africa,-22.56088,17.0658,44,3,0.068,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",approx_count: source-rounded frequency; ac derived as round(an x f)
+Nama,Namibia,Africa,-24.693,17.545,50,1,0.02,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+San,Namibia,Africa,-25.602,18.1933,14,0,0.0,paper,15114531,"Jones et al. (2015) Hum Genet. 134, 917",small_n
+San,Namibia,Africa,-25.602,18.1933,34,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+San (CEPH),Namibia,Africa,-21.0,20.0,10,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
+Wambo,Namibia,Africa,-17.628,16.578,16,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",small_n
+ǁXo,Namibia,Africa,-17.964,23.39,38,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Shuwa Arabs,Nigeria,Africa,12.34,14.19,106,9,0.085,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",approx_count: source-rounded frequency; ac derived as round(an x f)
+Yoruba,Nigeria,Africa,7.2333333,3.4666667,50,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Yoruba,Nigeria,Africa,8.0,4.0,52,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Sao Tome,São Tomé and Príncipe,Africa,0.336767,6.727799,284,13,0.04577464,paper,15928901,"Coelho et al. (2005) Hum Genet. 117, 329",approx_count: source-rounded frequency; ac derived as round(an x f)
+Mandjak,Senegal,Africa,12.986,-15.88,114,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Wolof,Senegal,Africa,14.687,-17.453,138,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Somali,Somalia,Africa,2.067,45.367,158,5,0.03,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+!Xhosa,South Africa,Africa,-31.5,29.0,42,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+!Xun/Khoe,South Africa,Africa,-28.68333,24.03333,22,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Askham Coloured,South Africa,Africa,-26.9833,20.783,40,2,0.05,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Bantu,South Africa,Africa,-26.2,28.0833333,16,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",small_n
+Colesberg Coloured,South Africa,Africa,-30.6913,25.0703,40,2,0.05,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Karretjie,South Africa,Africa,-30.6913,25.0703,40,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Khomani,South Africa,Africa,-26.9833,20.783,40,1,0.025,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Mixed (for example with Europeans),South Africa,Africa,-33.9166667,18.4166667,124,27,0.218,paper,19575818,"Torniainen et al. (2009) BMC Genet. 10, 31",approx_count: source-rounded frequency; ac derived as round(an x f)
+Sotho-Tswana,South Africa,Africa,-28.549164,27.670858,32,0,0.0,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+South Africans,South Africa,Africa,-25.71,28.23,40,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+South Bantu (CEPH-HGDP),South Africa,Africa,-25.625,24.25,16,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
+Venda,South Africa,Africa,-22.94564,30.48497,36,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Wellington Coloured,South Africa,Africa,-33.6405,19.0097,40,7,0.17500000000000002,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Xhosa,South Africa,Africa,-34.162688,20.660042,218,0,0.0,paper,19575818,"Torniainen et al. (2009) BMC Genet. 10, 31",exact_count
+Zulu,South Africa,Africa,-27.907889,30.958517,50,2,0.04,paper,24704072,"Breton et al. (2014) Curr Biol. 24, 852",exact_count
+Nilotes,South Sudan,Africa,4.0,31.0,96,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Ama,Sudan,Africa,20.0,30.0,4,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Beja Banuamir,Sudan,Africa,15.457,36.4001,12,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Beja Hadandawa,Sudan,Africa,15.457,36.4001,22,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Beni Amer,Sudan,Africa,18.0,36.0,74,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Beni Amer,Sudan,Africa,19.616,37.216,154,1,0.006,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",approx_count: source-rounded frequency; ac derived as round(an x f)
+Copts,Sudan,Africa,15.0,32.0,78,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Darfurians,Sudan,Africa,13.0,25.0,98,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Dinka,Sudan,Africa,8.5,28.5,18,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Dinka,Sudan,Africa,12.862807,30.217636,68,0,0.0,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",exact_count
+Dunglawi,Sudan,Africa,20.0,30.0,12,0,0.0,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",small_n
+Fulani,Sudan,Africa,11.0,24.0,78,21,0.2692,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",approx_count: source-rounded frequency; ac derived as round(an x f)
+Fulani,Sudan,Africa,11.08,24.96,88,42,0.48,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Gaali,Sudan,Africa,15.588,32.534,20,0,0.0,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",exact_count
+Gaalien-Arabs,Sudan,Africa,16.0,33.0,80,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Halfawien-Nubians,Sudan,Africa,21.0,31.0,78,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Jaali,Sudan,Africa,16.691,33.434,172,1,0.006,paper,17120047|26054462,"Ingram et al. (2007) Hum Genet. 120, 779 , corrected Jones et al. (2015) Hum Genet. 134, 917",approx_count: source-rounded frequency; ac derived as round(an x f)
+Koalib,Sudan,Africa,20.0,30.0,2,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Liguri/Logorik,Sudan,Africa,20.0,30.0,2,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Mahas,Sudan,Africa,15.588,32.534,30,0,0.0,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",exact_count
+Mahas-Nubians,Sudan,Africa,19.0,30.0,78,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Masalit,Sudan,Africa,20.0,30.0,2,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Nuba,Sudan,Africa,11.0,29.0,80,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Nuer,Sudan,Africa,8.0,32.0,10,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Nyimang,Sudan,Africa,12.45,30.75,12,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
+Rashaayda,Sudan,Africa,15.35,36.3,104,0,0.0,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",exact_count
+Shaigi,Sudan,Africa,20.0,30.0,18,0,0.0,paper,17120047|26054462,"Ingram et al. (2007) Hum Genet. 120, 779,corr Jones et al (2015) Hum Genet. 134, 917",small_n
+Shillook,Sudan,Africa,9.536944,31.656111,16,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Shokrya-Arabs,Sudan,Africa,15.0,35.0,80,1,0.0125,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Shwaiga-Arabs,Sudan,Africa,18.0,31.0,76,0,0.0,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",exact_count
+Sudanese Arabs,Sudan,Africa,19.88,30.55,92,0,0.0,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",exact_count
+Akie,Tanzania,Africa,-5.285556,37.383056,28,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Burunge,Tanzania,Africa,-5.23333,35.91667,36,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Chagga,Tanzania,Africa,-5.38,38.05,92,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
+Datoga,Tanzania,Africa,-3.7,35.168333,8,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Dorobo,Tanzania,Africa,-6.369028,34.888822,20,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Fiome,Tanzania,Africa,-4.423889,35.680278,22,0,0.0,paper,17159977,"Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Hadza,Tanzania,Africa,-3.683333,35.166667,40,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Iraqw,Tanzania,Africa,-3.516667,35.378889,52,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Maasai (Tanzania),Tanzania,Africa,-2.26667,34.85,38,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Mbugu,Tanzania,Africa,-4.8450500000000005,38.42697,60,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Mbugwe,Tanzania,Africa,-3.785,35.8525,24,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Pare Tanzania,Tanzania,Africa,-8.566389,38.266389,20,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Rangi,Tanzania,Africa,-4.305833,35.651389,70,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Sambaa,Tanzania,Africa,-4.8450500000000005,38.42697,6,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",small_n
+Sandawe,Tanzania,Africa,-5.0,35.75,62,0,0.0,paper,17159977|24630847,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31",exact_count
+Bantu,Uganda,Africa,0.4333333,32.9833333,44,0,0.0,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",exact_count
+Nkoya,Zambia,Africa,-14.971,24.796,32,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Tonga,Zambia,Africa,-17.671,26.488,34,0,0.0,paper,24704073,"Macholdt et al. (2014) Curr Biol. 24, 875",exact_count
+Pashtuns/Afghans,Afghanistan,Asia,33.56,68.36,32,2,0.0625,present_paper,29063188,present paper,exact_count
+Tadjiks,Afghanistan,Asia,36.1277778,68.7086111,80,6,0.075,thesis,,present paper,exact_count
+Tadjiks,Afghanistan,Asia,36.1277778,68.7086111,28,7,0.25,present_paper,29063188,present paper,exact_count
+Uzbeks,Afghanistan,Asia,35.4986111,67.6391667,30,1,0.033330000000000005,thesis,,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Uzbeks,Afghanistan,Asia,35.4986111,67.6391667,54,13,0.240740740740741,present_paper,29063188,present paper,exact_count
+Armenians,Armenia,Asia,40.069099,45.038189,88,1,0.011,thesis,,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Armenians,Armenia,Asia,40.069099,45.038189,102,18,0.17647058823529402,present_paper,29063188,present paper,exact_count
+Azeri,Azerbaijan,Asia,40.143105,47.576927,80,1,0.0125,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Cambodian,Cambodia,Asia,11.55,104.9166667,22,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Dai,China,Asia,24.880182,102.832861,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Daur,China,Asia,43.825652,87.616961,20,1,0.05,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Han,China,Asia,34.861786,104.208347,90,0,0.0,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Han,China,Asia,34.861786,104.208347,200,0,0.0,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Han,China,Asia,25.65102,115.51665,20,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Han (coord da Floyd. Coriell),China,Asia,25.65102,115.51665,20,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Hezhen,China,Asia,47.7,132.5,20,0,0.0,paper,15114531,"Xu et al. (2010) Scand J Gastroentero. 45, 168",exact_count
+Hezhen,China,Asia,47.7,132.5,154,0,0.0,paper,18042517,"Xu et al. (2010) Scand J Gastroentero. 45, 168",exact_count
+Kazak,China,Asia,43.9,81.3,188,9,0.0478723,paper,18042517,"Xu et al. (2010) Scand J Gastroentero. 45, 168",approx_count: source-rounded frequency; ac derived as round(an x f)
+Lahu,China,Asia,24.880182,102.832861,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Man,China,Asia,40.2,123.2,130,0,0.0,paper,18042517,"Sun et al. (2007) Asia Pac J Clin Nutr. 16, 598",exact_count
+Miaozu,China,Asia,26.647661,106.630154,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Mongols,China,Asia,29.2,119.7,20,2,0.1,paper,15114531,"Xu et al. (2010) Scand J Gastroentero. 45, 168",exact_count
+Mongols,China,Asia,29.2,119.7,164,4,0.024392399999999998,paper,18042517,"Xu et al. (2010) Scand J Gastroentero. 45, 168",approx_count: source-rounded frequency; ac derived as round(an x f)
+Naxi,China,Asia,26.855059,100.22776,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Oroqen,China,Asia,53.5,131.0,20,0,0.0,paper,15114531,"Xu et al. (2010) Scand J Gastroentero. 45, 168",exact_count
+Oroqen,China,Asia,53.5,131.0,90,1,0.011111111100000001,paper,18042517,"Xu et al. (2010) Scand J Gastroentero. 45, 168",exact_count
+She,China,Asia,27.08812,119.64777,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Tibetans (Nagqu),China,Asia,31.483333,92.066667,418,0,0.0,paper,22572735,"Peng et al. (2012) J Hum Genet. 57, 394",exact_count
+Tibetans (Shigatse),China,Asia,29.266666999999998,88.883333,572,0,0.0,paper,22572735,"Peng et al. (2012) J Hum Genet. 57, 394",exact_count
+Tu,China,Asia,36.617144,101.778228,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Tujia,China,Asia,28.228225,112.938794,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Uygur,China,Asia,43.825645,87.616823,20,1,0.05,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Xibo,China,Asia,41.805982,123.426351,18,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",small_n
+Yizu,China,Asia,29.552106,103.765568,20,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Georgians,Georgia,Asia,42.31689,43.351631,106,8,0.0754716981132075,present_paper,29063188,present paper,CORRECTED: stored freq 0.0754716981132075 = exact 8/106 (table N=108; no-calls).
+Andaman and Nicobar Islands,India,Asia,12.5,92.8,68,1,0.015,paper,21836184,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249",approx_count: source-rounded frequency; ac derived as round(an x f)
+Central,India,Asia,23.84,79.45,358,20,0.056,paper,21836184,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249",approx_count: source-rounded frequency; ac derived as round(an x f)
+Dawoodi Bohra (Gujarat),India,Asia,22.258843,71.192694,100,11,0.11,paper,19809480,"Easwaarkanth et al. (2009) Eur J Hum Genet. 18, 354",exact_count
+Dawoodi Bohra (Tamil Nadu),India,Asia,11.127122,78.656894,124,17,0.137,paper,19809480,"Easwaarkanth et al. (2009) Eur J Hum Genet. 18, 354",approx_count: source-rounded frequency; ac derived as round(an x f)
+East,India,Asia,20.797222,85.023889,620,11,0.018000000000000002,paper,21836184,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249",approx_count: source-rounded frequency; ac derived as round(an x f)
+Indian Shia,India,Asia,27.570589,80.098187,142,13,0.095,paper,19809480,"Easwaarkanth et al. (2009) Eur J Hum Genet. 18, 354",approx_count: source-rounded frequency; ac derived as round(an x f)
+Indian Sunni,India,Asia,27.570589,80.098187,164,17,0.10200000000000001,paper,19809480,"Easwaarkanth et al. (2009) Eur J Hum Genet. 18, 354",approx_count: source-rounded frequency; ac derived as round(an x f)
+Iranian Shia,India,Asia,17.047762,80.098187,98,4,0.041,paper,19809480,"Easwaarkanth et al. (2009) Eur J Hum Genet. 18, 354",approx_count: source-rounded frequency; ac derived as round(an x f)
+Mappla,India,Asia,11.127122,78.656894,124,2,0.016,paper,19809480,"Easwaarkanth et al. (2009) Eur J Hum Genet. 18, 354",approx_count: source-rounded frequency; ac derived as round(an x f)
+North,India,Asia,30.75,76.78,580,92,0.159,paper,21836184,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249",approx_count: source-rounded frequency; ac derived as round(an x f)
+North,India,Asia,28.6,77.2,120,24,0.2,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+North (Lucknow),India,Asia,26.846511,80.946683,154,30,0.19480509999999998,paper,19889824,"Babu et al. (2010) Am J Clin Nutr. 91, 140",approx_count: source-rounded frequency; ac derived as round(an x f)
+North East,India,Asia,27.48,95.0,278,2,0.007,paper,21836184,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249",approx_count: source-rounded frequency; ac derived as round(an x f)
+South,India,Asia,12.966667,77.566667,1728,147,0.085,paper,21836184,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249",approx_count: source-rounded frequency; ac derived as round(an x f)
+South,India,Asia,13.0833333,80.2833333,102,12,0.11764705882352901,present_paper,29063188,present paper,exact_count
+South-Indian (Bangalore),India,Asia,12.971602,77.594561,152,10,0.0657894,paper,19889824,"Babu et al. (2010) Am J Clin Nutr. 91, 140",approx_count: source-rounded frequency; ac derived as round(an x f)
+West,India,Asia,24.58,73.68,936,199,0.213,paper,21836184,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249",approx_count: source-rounded frequency; ac derived as round(an x f)
+Japanese,Japan,Asia,35.65,138.58,62,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Japanese from Osaka,Japan,Asia,36.205618,138.241656,84,0,0.0,present_paper,29063188,present paper,exact_count
+Khalka,Mongolia,Asia,47.380101,99.046642,114,3,0.0263157894736842,present_paper,29063188,present paper,exact_count
+Mongols,Mongolia,Asia,47.9166667,106.9166667,52,2,0.0384615384615385,present_paper,29063188,present paper,exact_count
+Nepalese,Nepal,Asia,28.394908,84.123631,38,13,0.342105263157895,present_paper,29063188,present paper,exact_count
+Tharu,Nepal,Asia,28.831522,80.897455,80,14,0.17500000000000002,present_paper,29063188,present paper,exact_count
+Balochi,Pakistan,Asia,30.209572,67.019672,50,18,0.36,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Balti,Pakistan,Asia,35.952035,74.593192,46,0,0.0,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Baluch,Pakistan,Asia,28.49092,65.093911,38,13,0.34,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Brahui,Pakistan,Asia,30.209572,67.019672,50,17,0.34,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Brahui,Pakistan,Asia,30.209572,67.019672,60,16,0.27,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Burusho,Pakistan,Asia,35.952035,74.593192,50,5,0.1,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Burusho,Pakistan,Asia,35.952035,74.593192,60,1,0.02,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Hazara,Pakistan,Asia,28.47849,65.64355,24,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Hazara,Pakistan,Asia,30.209572,67.019672,50,4,0.08,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Hazara,Pakistan,Asia,30.209572,67.019672,25,1,0.04,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",CORRECTED: stored freq 0.04 = exact 1/25 (table N=28; no-calls).
+Kalash,Pakistan,Asia,35.839377999999996,71.780041,50,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Kalash,Pakistan,Asia,35.838625,71.780883,60,0,0.0,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Kalash,Pakistan,Asia,35.78472, 71.68,32,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Kashmiri,Pakistan,Asia,33.886664,73.935978,40,5,0.12,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Makrani,Pakistan,Asia,30.209572,67.019672,50,17,0.34,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Makrani Baluch,Pakistan,Asia,26.270902,68.033975,58,10,0.17,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Mohannes,Pakistan,Asia,26.0,68.0,58,16,0.28,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Parsi,Pakistan,Asia,26.0,68.0,58,8,0.14,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Pathan,Pakistan,Asia,32.667476,69.859741,50,15,0.30000000000000004,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Pathan,Pakistan,Asia,32.667476,69.859741,56,17,0.30000000000000004,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Sindhi,Pakistan,Asia,24.893501,67.028062,50,16,0.32,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Sindhi,Pakistan,Asia,24.893501,67.028062,56,23,0.41,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Daghestans mixed,Russia,Asia,42.826,47.123,46,6,0.13,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Druss,Russia,Asia,42.826,47.123,34,4,0.12,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Nenets,Russia,Asia,66.0,49.0,178,13,0.073033,paper,23237395,"Khabarova et al. (2012) Int J Circumpol Heal. 71, 1",approx_count: source-rounded frequency; ac derived as round(an x f)
+Nog,Russia,Asia,42.826,47.123,40,3,0.07,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+North-Yakuts,Russia,Asia,70.774202,146.185738,22,3,0.13636363636363602,present_paper,29063188,present paper,exact_count
+Ob-Ugric,Russia,Asia,65.0,68.0,40,1,0.03,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Udmurts,Russia,Asia,56.833333,53.183316,60,20,0.33,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Yakuts,Russia,Asia,62.033333,129.733331,110,6,0.0545454545454545,present_paper,29063188,present paper,exact_count
+Yakuts,Russia,Asia,62.033333,129.733333,50,3,0.06,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Han-Chinese,Singapore,Asia,35.861786,104.208348,98,4,0.0408163265306122,present_paper,29063188,present paper,exact_count
+South Korean,South Korea,Asia,35.566,127.0,46,0,0.0,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Arabs,"Syria, Iraq, Lebanon, West Bank",Asia,33.0,40.0,40,5,0.13,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Kazakh,Uzbekistan,Asia,40.129722,63.45611111111111,166,26,0.1566265,paper,21740154,"Heyer et al. (2011) Hum Biol. 83, 379",approx_count: source-rounded frequency; ac derived as round(an x f)
+Tajiko-Uzbek,Uzbekistan,Asia,39.76571388888889,64.421275,200,20,0.1,paper,21740154,"Heyer et al. (2011) Hum Biol. 83, 379",exact_count
+Uzbeks,Uzbekistan,Asia,41.377491,64.585261,76,3,0.0394736842105263,present_paper,29063188,present paper,exact_count
+Papuan,Papua New Guinea,AustalAsia,-5.092566,140.711092,34,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Melanesian (NAN),Solomon Islands,AustralAsia,-6.053585,150.0,44,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Belarusians,Belarus,Europe,53.709631,27.953446,100,23,0.23,present_paper,29063188,present paper,exact_count
+British,England (Central),Europe,52.707303,-2.755327,1368,1038,0.759,paper,18797476,"Davey Smith et al. (2009) Eur J Hum Genet. 17, 357",approx_count: source-rounded frequency; ac derived as round(an x f)
+British,England (Northern),Europe,53.992123,-1.541815,2336,1754,0.751,paper,18797476,"Davey Smith et al. (2009) Eur J Hum Genet. 17, 357",approx_count: source-rounded frequency; ac derived as round(an x f)
+British,England (Southeastern),Europe,51.22,-0.5700000000000001,1894,1322,0.6980000000000001,paper,18797476,"Davey Smith et al. (2009) Eur J Hum Genet. 17, 357",approx_count: source-rounded frequency; ac derived as round(an x f)
+Estonians,Estonia,Europe,59.047778,26.4025,628,323,0.514,paper,17143950,"Lember (2006) World J Gastroentero. 12, 7329.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Finns,Finland,Europe,65.0,28.0,1876,1079,0.5750000000000001,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Saami,Finland,Europe,68.258009,26.193792,60,10,0.17,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Scandinavians,Finland and Sweden,Europe,60.0,16.0,360,293,0.8150000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
+"Finns, eastern",Finns,Europe,65.0,29.0,154,85,0.55,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+"Finns, western",Finns,Europe,64.0,24.0,308,191,0.62,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Basques,France,Europe,43.395495,-1.454917,48,32,0.667,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Basques,France,Europe,43.395495,-1.454917,170,112,0.66,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+French,France,Europe,46.231819,2.21821,58,25,0.431,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+French,France,Europe,46.231819,2.21821,34,12,0.34,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Germans,Germany,Europe,51.165691,10.451526,60,33,0.55,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Sorbs,Germany,Europe,51.259172,14.310992,64,32,0.5,present_paper,29063188,present paper,exact_count
+Greeks,Greece,Europe,39.072309,21.834089,200,18,0.09,paper,19107920,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Greeks,Greece,Europe,39.072309,21.834089,120,18,0.15,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Hungarian,Hungary,Europe,46.25,20.1666667,220,137,0.622,paper,19156157,"Nagy et al. (2011) Am J Phys Anthr. 145, 262.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Hungarian,Hungary,Europe,46.25,20.1666667,362,130,0.359116,paper,21484758,"Nagy et al. (2011) Am J Phys Anthr. 145, 262.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Irish,Ireland,Europe,53.332721,-7.999693,68,65,0.9558823529411761,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Central,Italy,Europe,41.9,12.4833333,196,22,0.112,paper,19107920,"Anagnostou et al. (2009) Am J Hum Biol. 21, 217",approx_count: source-rounded frequency; ac derived as round(an x f)
+Central,Italy,Europe,41.9,12.48,440,62,0.14,paper,29479923,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",approx_count: source-rounded frequency; ac derived as round(an x f)
+Central-North,Italy,Europe,43.7666667,11.25,412,55,0.133,paper,19107920,"Anagnostou et al. (2009) Am J Hum Biol. 21, 217",approx_count: source-rounded frequency; ac derived as round(an x f)
+Italians,Italy,Europe,42.215003,13.913056,134,17,0.126856,paper,15928901,"Coelho et al. (2005) Hum Genet. 117, 329",approx_count: source-rounded frequency; ac derived as round(an x f)
+Italians (from rome),Italy,Europe,41.9035,12.4793,36,3,0.0833333333333333,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+North Italian,Italy,Europe,45.698264,9.67727,28,10,0.357,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
+North-Eastern,Italy,Europe,45.6,12.27,438,104,0.23700000000000002,paper,19107920,"Anagnostou et al. (2009) Am J Hum Biol. 21, 217",approx_count: source-rounded frequency; ac derived as round(an x f)
+Northern,Italy,Europe,45.7,10.0,1832,421,0.23,paper,29479923,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",approx_count: source-rounded frequency; ac derived as round(an x f)
+S. European*,Italy,Europe,41.9,12.483,66,6,0.091,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",approx_count: source-rounded frequency; ac derived as round(an x f)
+Sardinian,Italy,Europe,39.2166667,9.1166667,306,22,0.07200000000000001,paper,19107920,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
+Sardinian,Italy,Europe,39.2166667,9.1166667,56,4,0.07100000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
+Sardinian,Italy,Europe,39.22,9.12,42,8,0.18,paper,29479923,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",approx_count: source-rounded frequency; ac derived as round(an x f)
+South Italians,Italy,Europe,39.3,16.25,200,10,0.05,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Southern,Italy,Europe,39.3,16.25,375,30,0.08,paper,19107920,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",CORRECTED: stored freq 0.08 = exact 30/375 (table N=378; no-calls).
+Southern,Italy,Europe,39.3,16.25,310,56,0.18,paper,29479923,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",approx_count: source-rounded frequency; ac derived as round(an x f)
+Tuscan,Italy,Europe,43.566331,10.98024,16,1,0.063,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f); small_n
+Tyroleans Bozen,Italy,Europe,46.498316,11.354708,80,12,0.15,present_paper,29063188,present paper,exact_count
+Tyroleans Gadertal,Italy,Europe,46.7166667,11.9166667,76,32,0.421052631578947,present_paper,29063188,present paper,exact_count
+Tyroleans Vinschgau,Italy,Europe,46.6333333,10.7666667,102,37,0.362745098039216,present_paper,29063188,present paper,exact_count
+Macedonians,Macedonia,Europe,41.608637,21.745304,100,24,0.24,present_paper,29063188,present paper,exact_count
+N. European,Mixed,Europe,54.0,15.0,110,68,0.618,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",approx_count: source-rounded frequency; ac derived as round(an x f)
+Dutch,Netherlands,Europe,51.82,5.86,92,55,0.598,paper,26728963,"Hassan et al. (2016) BMC Res Notes. 9, 8",approx_count: source-rounded frequency; ac derived as round(an x f)
+Frisians,Netherlands,Europe,53.2013,5.799935,58,47,0.8103448275862071,present_paper,29063188,present paper,exact_count
+Norwegians,Norway,Europe,60.472025,8.468945,88,74,0.840909090909091,present_paper,29063188,present paper,exact_count
+Ashkenazi-Jews,Poland,Europe,52.25,21.0,96,8,0.0833333,thesis,,"Mulcare (2006) PhD thesis, UCL",approx_count: source-rounded frequency; ac derived as round(an x f)
+Polish,Poland,Europe,51.919438,19.145136,400,184,0.46,paper,21152447,"Płoszaj et al. (2011) Cent Eur J Biol. 6, 176.",exact_count
+Polish,Poland,Europe,51.919438,19.145136,446,132,0.295964,paper,21389736,"Płoszaj et al. (2011) Cent Eur J Biol. 6, 176.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Central/northern Portuguese,Portugal,Europe,40.203,-8.4103,894,359,0.4016,paper,27577176,"Manco et al. (2017) Eur J Clin Nutr. 71, 21",approx_count: source-rounded frequency; ac derived as round(an x f)
+Portuguese,Portugal,Europe,39.399872,-8.224454,96,42,0.4375,present_paper,29063188,present paper,exact_count
+Portuguese-Centre,Portugal,Europe,40.28154,-7.50487,140,55,0.393,paper,23327608,"Manco et al. (2012) Ann Hum Biol. 40, 205.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Portuguese-North,Portugal,Europe,41.551781,-8.418422,180,66,0.3666666666,paper,15928901,"Manco et al. (2012) Ann Hum Biol. 40, 205.",exact_count
+Portuguese-North,Portugal,Europe,41.551781,-8.418422,128,49,0.383,paper,23327608,"Manco et al. (2012) Ann Hum Biol. 40, 205.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Portuguese-South,Portugal,Europe,38.51701,-7.828637,130,35,0.269,paper,23327608,"Manco et al. (2012) Ann Hum Biol. 40, 205.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Romanians,Romania,Europe,45.94317,24.966812,118,20,0.169491525423729,present_paper,29063188,present paper,exact_count
+Seklers,Romania (Eastern Trasylvania),Europe,45.86391,25.78694,130,52,0.4,paper,21484758,"Nagy et al. (2011) Am J Phys Anthr. 145, 262.",exact_count
+Erzya,Russia,Europe,54.212315,43.584157,60,16,0.27,paper,17701907,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Erzya,Russia,Europe,54.212315,43.584157,42,6,0.14285714285714302,present_paper,29063188,present paper,exact_count
+Moksha,Russia,Europe,54.236944,44.068397,60,17,0.28,paper,17701907,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Moksha,Russia,Europe,54.236944,44.068397,32,13,0.40625000000000006,present_paper,29063188,present paper,exact_count
+Russian,Russia,Europe,55.7522222,37.6155556,50,12,0.24,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Russian (Coriell),RUSSIA,Europe,55.75222,37.61556,14,3,0.21428571428571402,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
+Russians (Northwest),Russia,Europe,64.533333,40.533333,298,116,0.38926099999999997,paper,19882877,"Khabarova et al. (2009) World J Gastroentero. 15, 1849",approx_count: source-rounded frequency; ac derived as round(an x f)
+Russians Perm,Russia,Europe,58.013847,56.248655,46,11,0.239130434782609,present_paper,29063188,present paper,exact_count
+Komi,Russia (Komi republic),Europe,63.863054,54.831269,20,3,0.15,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Adygei,Russian (Caucasus),Europe,44.600007,40.083327,34,4,0.11800000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
+British,Scotland,Europe,56.000777,-3.783521,1032,845,0.8190000000000001,paper,18797476,"Davey Smith et al. (2009) Eur J Hum Genet. 17, 357",approx_count: source-rounded frequency; ac derived as round(an x f)
+Catalans,Spain,Europe,41.591159,1.520862,58,15,0.25862068965517204,present_paper,29063188,present paper,exact_count
+Spanish,Spain,Europe,40.511541,-3.7024749999999997,1718,663,0.3859138,paper,20951014,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Spanish,Spain,Europe,40.511541,-3.7024749999999997,62,25,0.40322580645161304,present_paper,29063188,present paper,exact_count
+Northern European (Coriell),Sweden,Europe,59.85,17.63,72,48,0.6666666666666671,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",CORRECTED: stored freq 0.6666666666666671 = exact 48/72 (table N=74; no-calls).
+Sami,Sweden,Europe,67.865508,20.873047,58,17,0.29310344827586204,present_paper,29063188,present paper,"CORRECTED 2026-09-03: reported freq 0.2931034483 = exact ratio 17/58, not 18/60. Table N=60 total chromosomes; 2 no-calls for rs4988235 implied. Source Liebert 2017 Supp Table 3 row 386 (present paper). | CORRECTED: stored freq 0.29310344827586204 = exact 17/58 (table N=60; no-calls)."
+Swedes,Sweden,Europe,60.027205,15.006519,784,578,0.737244897959184,paper,17327935,present paper,exact_count
+Swedes,Sweden,Europe,60.027205,15.006519,72,56,0.777777777777778,present_paper,29063188,present paper,CORRECTED: stored freq 0.777777777777778 = exact 56/72 (table N=74; no-calls).
+Northern European ancestry,UK,Europe,51.511202,-0.11969199999999999,102,76,0.7450980392156861,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Orcadian (Orkney Islands),UK,Europe,59.041749,-3.149807,32,22,0.6880000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
+Ukrainians,Ukraine,Europe,48.379433,31.16558,92,20,0.21739130434782603,thesis,,present paper,exact_count
+Ukrainians,Ukraine,Europe,48.379433,31.16558,74,19,0.256756756756757,present_paper,29063188,present paper,exact_count
+Greek-Cypriots,Cyprus,Middle East,34.707217,33.022598,120,1,0.00833333333333333,present_paper,29063188,present paper,exact_count
+Iranians,Iran,Middle East,32.427908,53.688046,40,4,0.1,paper,17701907,"present paper, Mulcare (2006) PhD thesis, UCL",CORRECTED: stored freq 0.1 = exact 4/40 (table N=42; no-calls).
+Iranians,Iran,Middle East,32.427908,53.688046,40,4,0.1,paper,18179885,"present paper, Mulcare (2006) PhD thesis, UCL",CORRECTED: stored freq 0.1 = exact 4/40 (table N=42; no-calls).
+Iranians,Iran,Middle East,32.427908,53.688046,154,5,0.0324675324675325,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Qashqai,Iran,Middle East,29.616538,52.533901,20,1,0.05,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+Ashkenazi-Jews,Israel,Middle East,32.067,34.767,192,18,0.09375000000000001,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",exact_count
+Bedouin Arabs,Israel,Middle East,32.067,34.767,302,5,0.016556291,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",exact_count
+Bedouin Israeli,Israel,Middle East,32.067,34.767,38,1,0.026000000000000002,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",approx_count: source-rounded frequency; ac derived as round(an x f)
+Druze,Israel,Middle East,32.067,34.767,28,1,0.036000000000000004,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",approx_count: source-rounded frequency; ac derived as round(an x f)
+Iraqi Jews,Israel,Middle East,32.067,34.767,192,7,0.036458,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",approx_count: source-rounded frequency; ac derived as round(an x f)
+Moroccan,Israel,Middle East,32.067,34.767,192,18,0.09375000000000001,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",exact_count
+Urban Arabs,Israel,Middle East,32.067,34.767,162,0,0.0,paper,17120047,present paper,exact_count
+Urban Arabs,Israel,Middle East,32.067,34.767,84,2,0.023809,present_paper,29063188,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Palestinian Arabs,Israel/PAA,Middle East,31.9,35.2,36,0,0.0,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",exact_count
+Palestinians,Israel/PAA,Middle East,31.5,34.46667,44,1,0.0227272727272727,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Jordanian,Jordan,Middle East,31.95,35.933,112,6,0.054,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Jordanian,Jordan,Middle East,30.585245,36.239368,46,0,0.0,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",exact_count
+Ajman,Kurwait,Middle East,28.826989,48.00102,74,0,0.001,paper,25384145,"Hill et al. (2013) Am J Phys Anthr. 152, 140",approx_count: source-rounded frequency; ac derived as round(an x f)
+Kuwaiti,Kuwait,Middle East,29.311718,47.481649,66,2,0.0303030303030303,present_paper,29063188,present paper,exact_count
+Mutran,Kuwait,Middle East,29.242839,47.941615,58,0,0.0,paper,25384145,"Hill et al. (2013) Am J Phys Anthr. 152, 140",exact_count
+Lebanese,Lebanon,Middle East,33.88894,35.49442,48,2,0.0416666666666667,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Arabs of Northern Oman,Oman,Middle East,23.884702,57.011168,684,9,0.013000000000000001,paper,23256641,"Al-Abri et al. (2012) Hum Biol. 84, 271",approx_count: source-rounded frequency; ac derived as round(an x f)
+Dhofaris Arabs of Southern Oman,Oman,Middle East,18.397035,54.434214,420,0,0.0,paper,23256641,"Al-Abri et al. (2012) Hum Biol. 84, 271",exact_count
+Omani,Oman,Middle East,23.532986,58.504111,104,3,0.028846153000000003,paper,24044061,"Al-Abri et al. (2013) Oman Med J. 28, 341",exact_count
+Bedouin,Saudi Arabia,Middle East,23.0,45.0,94,0,0.0,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",exact_count
+Central,Saudi Arabia,Middle East,24.711723,46.724081,180,0,0.0,paper,17911653,"Imtiaz et al. (2007) J Med Genet. 44, e89",exact_count
+Eastern,Saudi Arabia,Middle East,22.29545,50.679377,164,0,0.0,paper,17911653,"Imtiaz et al. (2007) J Med Genet. 44, e89",exact_count
+Northern,Saudi Arabia,Middle East,29.887356,39.320624,164,1,0.006097560976,paper,17911653,"Imtiaz et al. (2007) J Med Genet. 44, e89",exact_count
+Southern,Saudi Arabia,Middle East,17.491734,44.132291,184,0,0.0,paper,17911653,"Imtiaz et al. (2007) J Med Genet. 44, e89",exact_count
+Western,Saudi Arabia,Middle East,21.416667,39.816667,172,1,0.005813953488,paper,17911653,"Imtiaz et al. (2007) J Med Genet. 44, e89",exact_count
+Arabs,Saudi Arabia,Middle East,23.0,45.0,248,1,0.004,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Assyrians,Syria,Middle East,33.5,36.3,80,3,0.038,thesis,,"Mulcare (2006) PhD thesis, UCL",approx_count: source-rounded frequency; ac derived as round(an x f)
+Syrians,Syria,Middle East,34.802153,38.996676,140,3,0.0214285714285714,present_paper,29063188,present paper,exact_count
+Anatolian-Turks,Turkey,Middle East,38.988379,31.334517,98,3,0.0306122448979592,thesis,,present paper,exact_count
+Anatolian-Turks,Turkey,Middle East,38.988379,31.334517,116,9,0.0775862068965517,present_paper,29063188,present paper,exact_count
+Yemen (judeo-yemen),Yemen,Middle East,15.35472,44.20667,46,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Yemeni (Sana'a University),Yemen,Middle East,15.352031,44.207457,478,1,0.002,paper,23256641,"Al-Abri et al. (2012) Hum Biol. 84, 271",approx_count: source-rounded frequency; ac derived as round(an x f)
+Yemeni_Hadramaut,Yemen,Middle East,16.930414,49.365315,166,3,0.0180722891566265,present_paper,29063188,present paper,exact_count
+Yemeni_Sena,Yemen,Middle East,15.352031,44.207457,68,10,0.14705882352941202,present_paper,29063188,present paper,exact_count
+Yemenis 1,Yemen,Middle East,13.32,44.18,86,0,0.0,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",exact_count
+Yemenis 2,Yemen,Middle East,14.82,43.0,132,0,0.0,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",exact_count
+Yemenis 3,Yemen,Middle East,15.7,43.6,68,0,0.0,paper,25401983,"Priehodová et al, (2014) Hum Biol. 86, 7",exact_count
+Yemenis 4,Yemen,Middle East,15.93,48.74,80,3,0.038,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",approx_count: source-rounded frequency; ac derived as round(an x f)
+Yemenis 5,Yemen,Middle East,12.5,53.85,130,6,0.046,paper,25401983,"Priehodová et al. (2014) Hum Biol. 86, 7",approx_count: source-rounded frequency; ac derived as round(an x f)
