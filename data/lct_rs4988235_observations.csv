@@ -108,7 +108,7 @@ Bantu,Kenya (N.E.),Africa,3.317505,35.4892,24,0,0.0,paper,15114531,"Bersaglieri 
 Bantu,Malawi,Africa,-13.9833333,33.7833333,310,0,0.0,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",exact_count
 Chewa,Malawi,Africa,-13.98,33.78,100,0,0.0,paper,26054462,"Jones et al. (2015) Hum Genet. 134, 917",exact_count
 Berber,Morocco,Africa,34.05,-3.7666667,154,21,0.136,paper,15106124,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102",approx_count: source-rounded frequency; ac derived as round(an x f)
-Moroccan,Morocco,Africa,34.025,-6.02,180,32,0.18,paper,17701907,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
+Moroccan,Morocco,Africa,34.025,-6.02,180,31,0.1722222222222222,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count: genotype-derived from Enattah 2007 Table 2 (CC62 CT25 TT3 N=90); T=31/180
 Moroccan,Morocco,Africa,34.025,-6.02,24,5,0.21,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
 Saharawi,Morocco,Africa,34.025,-6.02,114,30,0.26,paper,17701907,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
 Saharawi,Morocco,Africa,34.025,-6.02,22,5,0.23,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
@@ -266,14 +266,14 @@ Nepalese,Nepal,Asia,28.394908,84.123631,38,13,0.342105263157895,present_paper,29
 Tharu,Nepal,Asia,28.831522,80.897455,80,14,0.17500000000000002,present_paper,29063188,present paper,exact_count
 Balochi,Pakistan,Asia,30.209572,67.019672,50,18,0.36,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
 Balti,Pakistan,Asia,35.952035,74.593192,46,0,0.0,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
-Baluch,Pakistan,Asia,28.49092,65.093911,38,13,0.34,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Baluch,Pakistan,Asia,28.49092,65.093911,38,12,0.3157894736842105,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count: genotype-derived from Enattah 2007 Table 2 (CC10 CT6 TT3 N=19); T=12/38
 Brahui,Pakistan,Asia,30.209572,67.019672,50,17,0.34,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
 Brahui,Pakistan,Asia,30.209572,67.019672,60,16,0.27,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Burusho,Pakistan,Asia,35.952035,74.593192,50,5,0.1,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
 Burusho,Pakistan,Asia,35.952035,74.593192,60,1,0.02,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Hazara,Pakistan,Asia,28.47849,65.64355,24,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
 Hazara,Pakistan,Asia,30.209572,67.019672,50,4,0.08,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
-Hazara,Pakistan,Asia,30.209572,67.019672,25,1,0.04,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",CORRECTED: stored freq 0.04 = exact 1/25 (table N=28; no-calls).
+Hazara,Pakistan,Asia,30.209572,67.019672,28,1,0.0357142857142857,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615","CORRECTED v3: original Enattah 2007 Table 2 genotype row COMPLETE (CC13 CT1 TT0 N=14); AN=28, T=1. v2 an=25 no-call inference unsupported."
 Kalash,Pakistan,Asia,35.839377999999996,71.780041,50,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
 Kalash,Pakistan,Asia,35.838625,71.780883,60,0,0.0,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
 Kalash,Pakistan,Asia,35.78472,71.68,32,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
@@ -286,10 +286,10 @@ Pathan,Pakistan,Asia,32.667476,69.859741,50,15,0.30000000000000004,paper,1511453
 Pathan,Pakistan,Asia,32.667476,69.859741,56,17,0.30000000000000004,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Sindhi,Pakistan,Asia,24.893501,67.028062,50,16,0.32,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
 Sindhi,Pakistan,Asia,24.893501,67.028062,56,23,0.41,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
-Daghestans mixed,Russia,Asia,42.826,47.123,46,6,0.13,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Daghestans mixed,Russia,Asia,42.826,47.123,46,5,0.1086956521739130,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count: genotype-derived from Enattah 2007 Table 2 (CC19 CT3 TT1 N=23); T=5/46
 Druss,Russia,Asia,42.826,47.123,34,4,0.12,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Nenets,Russia,Asia,66.0,49.0,178,13,0.073033,paper,23237395,"Khabarova et al. (2012) Int J Circumpol Heal. 71, 1",approx_count: source-rounded frequency; ac derived as round(an x f)
-Nog,Russia,Asia,42.826,47.123,40,3,0.07,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+Nog,Russia,Asia,42.826,47.123,40,5,0.125,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count: genotype-derived from Enattah 2007 Table 2 (CC15 CT5 TT0 N=20); T=5/40
 North-Yakuts,Russia,Asia,70.774202,146.185738,22,3,0.13636363636363602,present_paper,29063188,present paper,exact_count
 Ob-Ugric,Russia,Asia,65.0,68.0,40,1,0.03,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Udmurts,Russia,Asia,56.833333,53.183316,60,20,0.33,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
@@ -311,8 +311,8 @@ Estonians,Estonia,Europe,59.047778,26.4025,628,323,0.514,paper,17143950,"Lember 
 Finns,Finland,Europe,65.0,28.0,1876,1079,0.5750000000000001,paper,18179885,"Enattah et al. (2008) Am J Hum Genet. 82, 57",approx_count: source-rounded frequency; ac derived as round(an x f)
 Saami,Finland,Europe,68.258009,26.193792,60,10,0.17,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Scandinavians,Finland and Sweden,Europe,60.0,16.0,360,293,0.8150000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
-"Finns, eastern",Finns,Europe,65.0,29.0,154,85,0.55,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
-"Finns, western",Finns,Europe,64.0,24.0,308,191,0.62,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
+"Finns, eastern",Finns,Europe,65.0,29.0,154,83,0.5389610389610390,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count: genotype-derived from Enattah 2007 Table 2 (CC18 CT35 TT24 N=77); T=83/154
+"Finns, western",Finns,Europe,64.0,24.0,308,190,0.6168831168831169,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count: genotype-derived from Enattah 2007 Table 2 (CC25 CT68 TT61 N=154); T=190/308
 Basques,France,Europe,43.395495,-1.454917,48,32,0.667,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Basques,France,Europe,43.395495,-1.454917,170,112,0.66,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 French,France,Europe,46.231819,2.21821,58,25,0.431,paper,15114531,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
@@ -336,7 +336,7 @@ S. European*,Italy,Europe,41.9,12.483,66,6,0.091,paper,17120047,"Ingram et al. (
 Sardinian,Italy,Europe,39.2166667,9.1166667,306,22,0.07200000000000001,paper,19107920,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
 Sardinian,Italy,Europe,39.2166667,9.1166667,56,4,0.07100000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
 Sardinian,Italy,Europe,39.22,9.12,42,8,0.18,paper,29479923,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",approx_count: source-rounded frequency; ac derived as round(an x f)
-South Italians,Italy,Europe,39.3,16.25,200,10,0.05,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
+South Italians,Italy,Europe,39.3,16.25,200,11,0.055,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count: genotype-derived from Enattah 2007 Table 2 (CC89 CT11 TT0 N=100); T=11/200
 Southern,Italy,Europe,39.3,16.25,375,30,0.08,paper,19107920,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",CORRECTED: stored freq 0.08 = exact 30/375 (table N=378; no-calls).
 Southern,Italy,Europe,39.3,16.25,310,56,0.18,paper,29479923,"Zadro et al.  (2017) Minerva Gastrenterol e Dietol. 63, 264",approx_count: source-rounded frequency; ac derived as round(an x f)
 Tuscan,Italy,Europe,43.566331,10.98024,16,1,0.063,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f); small_n
@@ -382,7 +382,7 @@ Orcadian (Orkney Islands),UK,Europe,59.041749,-3.149807,32,22,0.6880000000000001
 Ukrainians,Ukraine,Europe,48.379433,31.16558,92,20,0.21739130434782603,thesis,,present paper,exact_count
 Ukrainians,Ukraine,Europe,48.379433,31.16558,74,19,0.256756756756757,present_paper,29063188,present paper,exact_count
 Greek-Cypriots,Cyprus,Middle East,34.707217,33.022598,120,1,0.00833333333333333,present_paper,29063188,present paper,exact_count
-Iranians,Iran,Middle East,32.427908,53.688046,40,4,0.1,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",CORRECTED: stored freq 0.1 = exact 4/40 (table N=42; no-calls).
+Iranians,Iran,Middle East,32.427908,53.688046,42,4,0.0952380952380952,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615","CORRECTED v3: original Enattah 2007 Table 2 genotype row COMPLETE (CC17 CT4 TT0 N=21); AN=42, T=4. v2 an=40 no-call inference unsupported."
 Iranians,Iran,Middle East,32.427908,53.688046,154,5,0.0324675324675325,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
 Qashqai,Iran,Middle East,29.616538,52.533901,20,1,0.05,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
 Ashkenazi-Jews,Israel,Middle East,32.067,34.767,192,18,0.09375000000000001,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",exact_count
