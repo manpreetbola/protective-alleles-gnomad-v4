@@ -69,7 +69,8 @@ def sha256(path: Path) -> str:
 
 
 def load(path: Path) -> tuple[list[dict[str, str]], str]:
-    text = path.read_text(encoding="utf-8", newline="")
+    with path.open(encoding="utf-8", newline="") as fh:  # Path.read_text has no newline arg before 3.13
+        text = fh.read()
     eol = "\r\n" if "\r\n" in text else "\n"
     with path.open(encoding="utf-8", newline="") as fh:
         rows = list(csv.DictReader(fh))
@@ -198,8 +199,9 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(ex_rows)
 
-    # --- write changelog ---
-    CHANGELOG.write_text("\n".join(log) + "\n", encoding="utf-8")
+    # --- write changelog (explicit LF; write_text would translate to CRLF on Windows) ---
+    with CHANGELOG.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(log) + "\n")
 
     # --- verify ---
     assert len(rows) == 425
