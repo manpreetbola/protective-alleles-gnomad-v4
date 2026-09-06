@@ -276,7 +276,7 @@ Hazara,Pakistan,Asia,30.209572,67.019672,50,4,0.08,paper,15114531,"Enattah et al
 Hazara,Pakistan,Asia,30.209572,67.019672,25,1,0.04,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",CORRECTED: stored freq 0.04 = exact 1/25 (table N=28; no-calls).
 Kalash,Pakistan,Asia,35.839377999999996,71.780041,50,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
 Kalash,Pakistan,Asia,35.838625,71.780883,60,0,0.0,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
-Kalash,Pakistan,Asia,35.78472, 71.68,32,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
+Kalash,Pakistan,Asia,35.78472,71.68,32,0,0.0,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
 Kashmiri,Pakistan,Asia,33.886664,73.935978,40,5,0.12,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Makrani,Pakistan,Asia,30.209572,67.019672,50,17,0.34,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
 Makrani Baluch,Pakistan,Asia,26.270902,68.033975,58,10,0.17,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
@@ -301,7 +301,7 @@ Arabs,"Syria, Iraq, Lebanon, West Bank",Asia,33.0,40.0,40,5,0.13,paper,18179885,
 Kazakh,Uzbekistan,Asia,40.129722,63.45611111111111,166,26,0.1566265,paper,21740154,"Heyer et al. (2011) Hum Biol. 83, 379",approx_count: source-rounded frequency; ac derived as round(an x f)
 Tajiko-Uzbek,Uzbekistan,Asia,39.76571388888889,64.421275,200,20,0.1,paper,21740154,"Heyer et al. (2011) Hum Biol. 83, 379",exact_count
 Uzbeks,Uzbekistan,Asia,41.377491,64.585261,76,3,0.0394736842105263,present_paper,29063188,present paper,exact_count
-Papuan,Papua New Guinea,AustalAsia,-5.092566,140.711092,34,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
+Papuan,Papua New Guinea,AustralAsia,-5.092566,140.711092,34,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
 Melanesian (NAN),Solomon Islands,AustralAsia,-6.053585,150.0,44,0,0.0,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
 Belarusians,Belarus,Europe,53.709631,27.953446,100,23,0.23,present_paper,29063188,present paper,exact_count
 British,England (Central),Europe,52.707303,-2.755327,1368,1038,0.759,paper,18797476,"Davey Smith et al. (2009) Eur J Hum Genet. 17, 357",approx_count: source-rounded frequency; ac derived as round(an x f)
@@ -319,7 +319,7 @@ French,France,Europe,46.231819,2.21821,58,25,0.431,paper,15114531,"Enattah et al
 French,France,Europe,46.231819,2.21821,34,12,0.34,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Germans,Germany,Europe,51.165691,10.451526,60,33,0.55,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
 Sorbs,Germany,Europe,51.259172,14.310992,64,32,0.5,present_paper,29063188,present paper,exact_count
-Greeks,Greece,Europe,39.072309,21.834089,200,18,0.09,paper,19107920,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
+Greeks,Greece,Europe,39.072309,21.834089,200,18,0.09,paper,19107920,"Anagnostou et al. (2009) Am J Hum Biol. 21, 217",exact_count
 Greeks,Greece,Europe,39.072309,21.834089,120,18,0.15,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
 Hungarian,Hungary,Europe,46.25,20.1666667,220,137,0.622,paper,19156157,"Nagy et al. (2011) Am J Phys Anthr. 145, 262.",approx_count: source-rounded frequency; ac derived as round(an x f)
 Hungarian,Hungary,Europe,46.25,20.1666667,362,130,0.359116,paper,21484758,"Nagy et al. (2011) Am J Phys Anthr. 145, 262.",approx_count: source-rounded frequency; ac derived as round(an x f)
@@ -359,9 +359,9 @@ Portuguese-North,Portugal,Europe,41.551781,-8.418422,128,49,0.383,paper,23327608
 Portuguese-South,Portugal,Europe,38.51701,-7.828637,130,35,0.269,paper,23327608,"Manco et al. (2012) Ann Hum Biol. 40, 205.",approx_count: source-rounded frequency; ac derived as round(an x f)
 Romanians,Romania,Europe,45.94317,24.966812,118,20,0.169491525423729,present_paper,29063188,present paper,exact_count
 Seklers,Romania (Eastern Trasylvania),Europe,45.86391,25.78694,130,52,0.4,paper,21484758,"Nagy et al. (2011) Am J Phys Anthr. 145, 262.",exact_count
-Erzya,Russia,Europe,54.212315,43.584157,60,16,0.27,paper,17701907,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Erzya,Russia,Europe,54.212315,43.584157,60,16,0.27,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Erzya,Russia,Europe,54.212315,43.584157,42,6,0.14285714285714302,present_paper,29063188,present paper,exact_count
-Moksha,Russia,Europe,54.236944,44.068397,60,17,0.28,paper,17701907,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Moksha,Russia,Europe,54.236944,44.068397,60,17,0.28,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",approx_count: source-rounded frequency; ac derived as round(an x f)
 Moksha,Russia,Europe,54.236944,44.068397,32,13,0.40625000000000006,present_paper,29063188,present paper,exact_count
 Russian,Russia,Europe,55.7522222,37.6155556,50,12,0.24,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",exact_count
 Russian (Coriell),RUSSIA,Europe,55.75222,37.61556,14,3,0.21428571428571402,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",small_n
@@ -371,19 +371,18 @@ Komi,Russia (Komi republic),Europe,63.863054,54.831269,20,3,0.15,paper,17701907,
 Adygei,Russian (Caucasus),Europe,44.600007,40.083327,34,4,0.11800000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
 British,Scotland,Europe,56.000777,-3.783521,1032,845,0.8190000000000001,paper,18797476,"Davey Smith et al. (2009) Eur J Hum Genet. 17, 357",approx_count: source-rounded frequency; ac derived as round(an x f)
 Catalans,Spain,Europe,41.591159,1.520862,58,15,0.25862068965517204,present_paper,29063188,present paper,exact_count
-Spanish,Spain,Europe,40.511541,-3.7024749999999997,1718,663,0.3859138,paper,20951014,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
+Spanish,Spain,Europe,40.511541,-3.7024749999999997,1718,663,0.3859138,paper,20951014,"Agueda et al. (2010) Caclif Tissue Int. 87, 14",approx_count: source-rounded frequency; ac derived as round(an x f)
 Spanish,Spain,Europe,40.511541,-3.7024749999999997,62,25,0.40322580645161304,present_paper,29063188,present paper,exact_count
 Northern European (Coriell),Sweden,Europe,59.85,17.63,72,48,0.6666666666666671,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",CORRECTED: stored freq 0.6666666666666671 = exact 48/72 (table N=74; no-calls).
 Sami,Sweden,Europe,67.865508,20.873047,58,17,0.29310344827586204,present_paper,29063188,present paper,"CORRECTED 2026-09-03: reported freq 0.2931034483 = exact ratio 17/58, not 18/60. Table N=60 total chromosomes; 2 no-calls for rs4988235 implied. Source Liebert 2017 Supp Table 3 row 386 (present paper). | CORRECTED: stored freq 0.29310344827586204 = exact 17/58 (table N=60; no-calls)."
-Swedes,Sweden,Europe,60.027205,15.006519,784,578,0.737244897959184,paper,17327935,present paper,exact_count
+Swedes,Sweden,Europe,60.027205,15.006519,784,578,0.737244897959184,paper,17327935,"Almon et al. (2007) Scand J Gastroenterol. 42, 165",exact_count
 Swedes,Sweden,Europe,60.027205,15.006519,72,56,0.777777777777778,present_paper,29063188,present paper,CORRECTED: stored freq 0.777777777777778 = exact 56/72 (table N=74; no-calls).
 Northern European ancestry,UK,Europe,51.511202,-0.11969199999999999,102,76,0.7450980392156861,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
 Orcadian (Orkney Islands),UK,Europe,59.041749,-3.149807,32,22,0.6880000000000001,paper,15114531,"Bersaglieri et al. (2004) Am J Hum Genet. 74, 1111",approx_count: source-rounded frequency; ac derived as round(an x f)
 Ukrainians,Ukraine,Europe,48.379433,31.16558,92,20,0.21739130434782603,thesis,,present paper,exact_count
 Ukrainians,Ukraine,Europe,48.379433,31.16558,74,19,0.256756756756757,present_paper,29063188,present paper,exact_count
 Greek-Cypriots,Cyprus,Middle East,34.707217,33.022598,120,1,0.00833333333333333,present_paper,29063188,present paper,exact_count
-Iranians,Iran,Middle East,32.427908,53.688046,40,4,0.1,paper,17701907,"present paper, Mulcare (2006) PhD thesis, UCL",CORRECTED: stored freq 0.1 = exact 4/40 (table N=42; no-calls).
-Iranians,Iran,Middle East,32.427908,53.688046,40,4,0.1,paper,18179885,"present paper, Mulcare (2006) PhD thesis, UCL",CORRECTED: stored freq 0.1 = exact 4/40 (table N=42; no-calls).
+Iranians,Iran,Middle East,32.427908,53.688046,40,4,0.1,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",CORRECTED: stored freq 0.1 = exact 4/40 (table N=42; no-calls).
 Iranians,Iran,Middle East,32.427908,53.688046,154,5,0.0324675324675325,present_paper,29063188,"present paper, Mulcare (2006) PhD thesis, UCL",exact_count
 Qashqai,Iran,Middle East,29.616538,52.533901,20,1,0.05,paper,17701907,"Enattah et al. (2007) Am J Hum Genet. 81, 615",exact_count
 Ashkenazi-Jews,Israel,Middle East,32.067,34.767,192,18,0.09375000000000001,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",exact_count
@@ -392,7 +391,7 @@ Bedouin Israeli,Israel,Middle East,32.067,34.767,38,1,0.026000000000000002,paper
 Druze,Israel,Middle East,32.067,34.767,28,1,0.036000000000000004,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",approx_count: source-rounded frequency; ac derived as round(an x f)
 Iraqi Jews,Israel,Middle East,32.067,34.767,192,7,0.036458,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",approx_count: source-rounded frequency; ac derived as round(an x f)
 Moroccan,Israel,Middle East,32.067,34.767,192,18,0.09375000000000001,paper,23415628,"Raz et al. (2013) Gene. 519, 67.",exact_count
-Urban Arabs,Israel,Middle East,32.067,34.767,162,0,0.0,paper,17120047,present paper,exact_count
+Urban Arabs,Israel,Middle East,32.067,34.767,162,0,0.0,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",exact_count
 Urban Arabs,Israel,Middle East,32.067,34.767,84,2,0.023809,present_paper,29063188,present paper,approx_count: source-rounded frequency; ac derived as round(an x f)
 Palestinian Arabs,Israel/PAA,Middle East,31.9,35.2,36,0,0.0,paper,17120047,"Ingram et al. (2007) Hum Genet. 120, 779",exact_count
 Palestinians,Israel/PAA,Middle East,31.5,34.46667,44,1,0.0227272727272727,paper,24630847,"Ranciaro et al. (2014) Am J Hum Genet. 94, 496",exact_count
