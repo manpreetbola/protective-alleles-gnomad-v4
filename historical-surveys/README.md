@@ -40,6 +40,8 @@ countries, no year column), matching on sample size and citation:
 
 Detail: [`docs/OVERLAP_CHECK.md`](docs/OVERLAP_CHECK.md).
 
+The finding tested rather than asserted: [`docs/ASCERTAINMENT_TEST.md`](docs/ASCERTAINMENT_TEST.md). The sampling frame explains more variance in the reported frequency than the country does (eta-squared 0.56 against 0.42, permutation p = 0.0008), and it does so on the sickle-cell rows alone. Phenotype explains almost nothing. A counterexample inside one frame is kept in the record.
+
 ## The data
 
 | file | what it holds |
