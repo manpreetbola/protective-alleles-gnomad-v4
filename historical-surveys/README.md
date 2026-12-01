@@ -40,6 +40,8 @@ countries, no year column), matching on sample size and citation:
 
 Detail: [`docs/OVERLAP_CHECK.md`](docs/OVERLAP_CHECK.md).
 
+Where the quantitative record actually begins, before 1925: [`docs/ORIGINS_1800-1925.md`](docs/ORIGINS_1800-1925.md). The first place-level counts of people are malaria spleen rates from 1900, the first per-person genetic measurement is a blood group table of 100 people in 1910, and the first sickling frequency comparison is 1923.
+
 The finding tested rather than asserted: [`docs/ASCERTAINMENT_TEST.md`](docs/ASCERTAINMENT_TEST.md). The sampling frame explains more variance in the reported frequency than the country does (eta-squared 0.58 against 0.46 on 39 rows, permutation p = 0.0004), and the era explains almost nothing (0.08, p = 0.07), and it does so on the sickle-cell rows alone. Phenotype explains almost nothing. A counterexample inside one frame is kept in the record.
 
 ## The data
@@ -50,6 +52,7 @@ The finding tested rather than asserted: [`docs/ASCERTAINMENT_TEST.md`](docs/ASC
 | `data/sources.csv` | the 14 papers, with the pages each row came from |
 | `data/leads.csv` | rows reported by search agents that are not yet verified on a page image |
 | `data/modern_verified.csv` | five 1970-2020 rows verified against their open-access full texts, with the caveat each one carries |
+| `data/pre1925_origins.json` | thirteen pre-1925 sources with their counts, the sequence from 1892 to 1923 |
 
 Every row names its sampling frame as one of `population`, `schoolchildren`, `defined community`,
 `selected family or village`, `hospital or clinic`. The frame is the most important column in the file.

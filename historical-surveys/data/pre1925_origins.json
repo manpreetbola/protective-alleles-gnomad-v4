@@ -1,0 +1,119 @@
+[
+  {
+    "year": 1892,
+    "place": "Vienna",
+    "country": "Austria",
+    "n": "20 cases",
+    "measure": "case-level red and white cell counts, spleen and liver size",
+    "source": "Monti A, Berggrun E. Die chronische Anaemie im Kindesalter. Leipzig: F.C.W. Vogel, 1892, ch. IV, pp. 52-77",
+    "kind": "case series"
+  },
+  {
+    "year": 1900,
+    "place": "Municipalities north of Calcutta",
+    "country": "India",
+    "n": "over 5,000",
+    "measure": "spleen rate 11.2 to 68.1 per cent by place",
+    "source": "Rogers L. Indian Medical Gazette 35(9), September 1900, pp. 345-346",
+    "kind": "spleen survey"
+  },
+  {
+    "year": 1901,
+    "place": "Vienna",
+    "country": "Austria",
+    "n": "22",
+    "measure": "isoagglutination, three groups, no per-group counts",
+    "source": "Landsteiner K. Wiener klinische Wochenschrift 14 (1901), pp. 1132-1134",
+    "kind": "serology"
+  },
+  {
+    "year": 1908,
+    "place": "Ceylon, nine provinces",
+    "country": "Ceylon",
+    "n": "92,258",
+    "measure": "spleen rate by province",
+    "source": "Ross R. The Prevention of Malaria, 1910, p. 133, reproducing the Ceylon spleen census",
+    "kind": "spleen survey"
+  },
+  {
+    "year": 1908,
+    "place": "Mauritius",
+    "country": "Mauritius",
+    "n": "31,022",
+    "measure": "spleen rate, average spleen 2.54",
+    "source": "Ross R. Report on the Prevention of Malaria in Mauritius, 1908, p. 70",
+    "kind": "spleen survey"
+  },
+  {
+    "year": 1909,
+    "place": "Naples",
+    "country": "Italy",
+    "n": "33",
+    "measure": "clinical and haematological differentiation, kala-azar",
+    "source": "Pianese G. 1909, offprint from Atti della R. Accademia Medico-Chirurgica di Napoli",
+    "kind": "case series"
+  },
+  {
+    "year": 1910,
+    "place": "Baltimore",
+    "country": "USA",
+    "n": "100",
+    "measure": "isoagglutination groups I-IV, 10, 40, 7, 43",
+    "source": "Bulletin of the Johns Hopkins Hospital 21(228), March 1910, pp. 63-70",
+    "kind": "serology"
+  },
+  {
+    "year": 1910,
+    "place": "Chicago",
+    "country": "USA",
+    "n": "1",
+    "measure": "sickle-shaped corpuscles, 2,570,000 red cells, 40 per cent haemoglobin",
+    "source": "Herrick JB. Arch Intern Med. 1910;6(5):517-521",
+    "kind": "case report"
+  },
+  {
+    "year": 1910,
+    "place": "Palermo",
+    "country": "Italy",
+    "n": "8",
+    "measure": "splenic anaemia with Leishmania, per-case counts",
+    "source": "Cannata S. La Pediatria, 1910",
+    "kind": "case series"
+  },
+  {
+    "year": 1914,
+    "place": "Cyprus, island-wide school census",
+    "country": "Cyprus",
+    "n": "9,178",
+    "measure": "spleen rate, average spleen 1.78",
+    "source": "Ross R. Report on the Prevention of Malaria in Cyprus, 1914, pp. 15-16",
+    "kind": "spleen survey"
+  },
+  {
+    "year": 1914,
+    "place": "Kurunegala, Ceylon",
+    "country": "Ceylon",
+    "n": "435",
+    "measure": "spleen rate by quarter of the town",
+    "source": "Parasitology 7(2), June 1914, p. 146",
+    "kind": "spleen survey"
+  },
+  {
+    "year": 1919,
+    "place": "Macedonian front, Salonika",
+    "country": "Greece",
+    "n": "about 8,000",
+    "measure": "ABO blood group percentages, 500 to 1,000 per race",
+    "source": "The Lancet, 18 October 1919, pp. 675-679",
+    "kind": "serology"
+  },
+  {
+    "year": 1923,
+    "place": "not stated in the return",
+    "country": "USA",
+    "n": "300 or more white and a similar number of negroes",
+    "measure": "latent sickling 13 times in negroes, never in whites",
+    "source": "Sydenstricker, Mulherin and Houseal, August 1923 survey",
+    "kind": "sickling survey"
+  }
+]
