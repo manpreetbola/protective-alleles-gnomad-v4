@@ -56,3 +56,16 @@ ten heaviest files, and `build` prints files taken and duplicates skipped per ro
 followed from measuring: priority order instead of alphabetical, `.venv`/`site-packages`/`node_modules`/
 `.git`/`target`/`__pycache__` excluded, de-duplication by sha256 with the first copy winning, and a query
 cap of `--per-file` chunks so no single document can fill the answer.
+
+## 2026-12-01 — a deficient count read from the wrong column
+
+Gelpi 1967's Table 1 distributes DCPIP decolorization times across eight columns. The first read took the
+**over 120 minutes** column as the deficient count and produced 35 of 329 males, 10.6 per cent. The paper
+states 0.23 overall, 0.35 for oasis males, 0.44 for Qatif males and 0.07 for non-oasis males. None of them
+reproduced. The methods give the reason: the upper limit of normal is **20 minutes**, so deficient is every
+column above it. With that reading all four figures reproduce exactly.
+
+**Changed:** a table's deficient count is whatever the paper's own methods define as abnormal, and the check
+that the columns were read on the right axis is the paper's own summary figures. When a paper states a
+frequency, arithmetic against it is free and it catches a wrong column immediately. Our own arithmetic was
+self-consistent on the wrong column and would never have caught it alone.
