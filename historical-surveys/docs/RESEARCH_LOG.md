@@ -48,3 +48,22 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:34` **[target-2 WHO IRIS]** 1966 survey document holds two leads → a survey of 700 with a thalassaemia trait frequency of 3.7 per cent, and a series of 1,100 individuals examined; both need the page read before any row
 - `2026-11-30 23:35` **[target-5 Shodhganga]** three routes tried, all blocked → plain request, OAI-PMH and the JSON API each return the same 7,541-byte page titled 'Making sure you're not a bot!', a proof-of-work wall
 - `2026-11-30 23:35` **[target-5 Shodhganga]** recorded as blocked for scripted access → alternatives for Indian theses: NDLTD, OpenAlex, and thesis titles indexed in PubMed
+- `2026-11-30 23:38` **[channel-huggingface]** search 'thalassemia': 1 datasets → Chollanot/cbc-thalassemia-model
+- `2026-11-30 23:38` **[channel-huggingface]** search 'thalassaemia': 0 datasets → none
+- `2026-11-30 23:38` **[channel-huggingface]** search 'hemoglobinopathy': 0 datasets → none
+- `2026-11-30 23:38` **[channel-huggingface]** search 'allele frequency': 4 datasets → plantcad/maize-allele-frequency-raw-data, plantcad/maize-allele-frequency, emarro/maize-allele-frequency-20k-val, plantcad/maize-allele-frequency-test
+- `2026-11-30 23:38` **[channel-huggingface]** search 'gnomad': 8 datasets → songlab/deprecated-full-gnomad, songlab/gnomad, maxall4/hg_38_plus_gnomAD_variant_doped_v2, maxall4/human_genome_gnomAD_doped_sequences_v3, maxall4/human_genome_gnomAD_doped_sequences_v3.1, maxall4/human_genome_gnomad_primate_doped_sequences_v4
+- `2026-11-30 23:38` **[channel-github]** search 'thalassemia dataset': 15 repos → whlowe-ctrl/thal_and_heartdisease, HumayraAOishee/Thalassemia-Dataset, sanavi-rahane/Predicting-Alpha-Thalassemia-disease, rufan1mustafayevi-cpu/thalassemiaab-app
+- `2026-11-30 23:38` **[channel-github]** search 'haemoglobinopathy data': 0 repos → none
+- `2026-11-30 23:38` **[channel-github]** search 'allele frequency dataset': 11 repos → fenglin0/benchmarking_variant_callers, cjbattey/LinckBattey2017_MAF_clustering, k96nb01/R_HLA_allele_fequencies, mlebeur/merlin
+- `2026-11-30 23:39` **[target-5 Shodhganga]** wayback CDX failed → HTTPError https://web.archive.org/cdx/search/cdx?url=shodhganga.inflib
+- `2026-11-30 23:39` **[target-5 Shodhganga]** wayback CDX → 11 rows from url=shodhganga.inflibnet.ac.in&matchType=domain&output=json&
+- `2026-11-30 23:40` **[target-5 theses]** OpenAlex dissertations for 'thalassaemia carrier survey': 329 total → 8 returned
+- `2026-11-30 23:40` **[target-5 theses]** OpenAlex dissertations for 'thalassemia trait frequency India': 309 total → 8 returned
+- `2026-11-30 23:40` **[target-5 theses]** OpenAlex dissertations for 'sickle cell trait survey district': 536 total → 8 returned
+- `2026-11-30 23:40` **[target-5 theses]** CORE search answers → 5254523 hits
+- `2026-11-30 23:40` **[target-5 theses]** the wall was bypassed through aggregators → OpenAlex `filter=type:dissertation` returns 329 dissertations for 'thalassaemia carrier survey', 309 for 'thalassemia trait frequency India', 536 for 'sickle cell trait survey district', keyless
+- `2026-11-30 23:40` **[target-5 theses]** earliest dissertation surfaced → 1957, 'The explanation of the distribution of the sickle cell gene in West Africa', and a 1986 thesis on thalassaemias in Papua New Guinea
+- `2026-11-30 23:40` **[target-5 theses]** CORE answers without a key → relevant items on alpha-thalassaemia screening in Malaysia and carrier screening in extended families
+- `2026-11-30 23:40` **[channel-huggingface]** not a source of historical data → one thalassemia model dataset, maize allele-frequency sets, and gnomAD mirrors; songlab/gnomad is useful for verification, not for history
+- `2026-11-30 23:40` **[channel-github]** 15 'thalassemia dataset' repos, all machine-learning toys on CBC counts → no historical data there
