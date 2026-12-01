@@ -312,7 +312,7 @@ def document_stats(corpus: pathlib.Path) -> dict[str, dict]:
     stats: dict[str, dict] = {}
     if not corpus.is_dir():
         return stats
-    caption = re.compile(r"(?im)^\s*(?:table|tabla|tableau)\s*[0-9IVX]+\b")
+    caption = re.compile(r"(?im)^\s*(?:table|tabla|tableau)\s*[0-9IVX]")
     for path in sorted(corpus.iterdir()):
         if path.suffix.lower() != ".txt":
             continue
