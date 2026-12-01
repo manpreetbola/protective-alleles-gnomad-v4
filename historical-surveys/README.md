@@ -40,6 +40,8 @@ countries, no year column), matching on sample size and citation:
 
 Detail: [`docs/OVERLAP_CHECK.md`](docs/OVERLAP_CHECK.md).
 
+The campaign to reach what the indexed web does not hold: [`PLAN.md`](PLAN.md), with the live log at [`docs/RESEARCH_LOG.md`](docs/RESEARCH_LOG.md).
+
 Where the quantitative record actually begins, before 1925: [`docs/ORIGINS_1800-1925.md`](docs/ORIGINS_1800-1925.md). The first place-level counts of people are malaria spleen rates from 1900, the first per-person genetic measurement is a blood group table of 100 people in 1910, and the first sickling frequency comparison is 1923.
 
 The finding tested rather than asserted: [`docs/ASCERTAINMENT_TEST.md`](docs/ASCERTAINMENT_TEST.md). The sampling frame explains more variance in the reported frequency than the country does (eta-squared 0.58 against 0.46 on 39 rows, permutation p = 0.0004), and the era explains almost nothing (0.08, p = 0.07), and it does so on the sickle-cell rows alone. Phenotype explains almost nothing. A counterexample inside one frame is kept in the record.
