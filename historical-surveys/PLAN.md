@@ -70,23 +70,26 @@ re-ranked by yield and the campaign continues down the list.
 
 ## Tooling, and how a new binary gets to run
 
-- `tools/ocrscan` and `tools/memstate` are Rust, no dependencies, built with `cargo build --release` on
-  Windows. They were compiled before this host stopped executing new binaries, and they still run.
+- `tools/ocrscan` and `tools/memstate` are Rust, no dependencies, built with `cargo build --release`.
 - `tools/backlogrank` is the ranking engine, Rust, no dependencies. It is the live tool.
-- **Building is not running.** The Windows toolchain at `C:\Users\Bola\.cargo\bin` compiles cleanly, and
-  Smart App Control then refuses to execute anything newly compiled: CodeIntegrity event 3077, policy
-  `0283ac0f`. A byte-for-byte copy of an older trusted binary runs under a new name in the same folder, so
-  the gate is binary reputation and not path. No rebuild, rename or relocation changes that.
-- **So a new Rust tool is built and run inside WSL.** Rust 1.100 lives at `~/.cargo/bin` in Ubuntu 26.04.
-  There is no C toolchain and no sudo, so link with the musl target, which uses the bundled `rust-lld`:
+- **Build on Windows and run on Windows.** Verified 2026-12-01 00:46 with a fresh unsigned release build from
+  both the repo path and the vault path.
+- **The execution gate exists and did not reproduce.** At 00:09 the same class of new binary was refused:
+  "An Application Control policy has blocked this file", CodeIntegrity 3077, policy `0283ac0f`, and a Rust
+  DLL through `ctypes` was refused with `WinError 4551`. Twenty minutes later the same binaries ran with Smart
+  App Control still `VerifiedAndReputablePolicyState = 1` and no policy event in the log. **The cause of the
+  block lifting is not established, and signing is not it: the binaries that run are `NotSigned`.**
+- **So the rule is: try native, and if a fresh build is refused, wait and retry before changing the approach.**
+  Do not rewrite a tool in another language on the strength of one block; that is what happened here and it
+  cost an hour.
+- **The fallback that works regardless is a musl build in WSL**, no C toolchain and no sudo needed:
 
   ```bash
   RUSTFLAGS="-C linker=rust-lld -C link-self-contained=yes" \
     cargo build --release --target x86_64-unknown-linux-musl
   ```
 
-  The binary lands at `target/x86_64-unknown-linux-musl/release/backlogrank` and runs inside WSL. The build
-  and run are not a script in the repo; they are two commands and the flags matter.
+  The ELF lands at `target/x86_64-unknown-linux-musl/release/backlogrank` and runs inside WSL.
 - **Proof that the two implementations agree.** `scripts/rank_backlog.py` is the cross-check. On 2026-12-01
   both engines ranked the 105 triaged lines with **zero differences** in rank, score, handle, line and
   component string. The Rust tool is authoritative; the Python one is the differential test.

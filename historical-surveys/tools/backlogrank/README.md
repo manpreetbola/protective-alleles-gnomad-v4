@@ -6,33 +6,32 @@ one line at a time, and one document at a time.
 The number it prints is a priority, not a measurement. Every component is named and printed beside the
 score, so the ordering can be argued with instead of trusted. Run `backlogrank --explain` for the table.
 
-## How it gets to run on this host
+## Building, and the execution gate on this host
 
-Building is not running here. The Windows toolchain at `C:\Users\Bola\.cargo\bin` compiles this crate
-cleanly, and Smart App Control then refuses to execute the result: CodeIntegrity event 3077, policy
-`0283ac0f`. A byte-for-byte copy of an older trusted binary runs under a new name in the same folder, so the
-gate is binary reputation and not path. Rebuild, rename and relocation all change nothing.
+`cargo build --release` on Windows works and the binary runs natively. That is the default and it was
+verified on 2026-12-01 at 00:46 with a fresh unsigned build, from both the repo path and the vault path.
 
-So the build happens inside WSL, where the binary is an ELF file and the policy does not apply. WSL has no C
-toolchain and no sudo, so the musl target is the one that links: it uses the `rust-lld` that ships with the
-Rust toolchain.
+It has not always worked. At 00:09 the same class of freshly built binary was refused with
+"An Application Control policy has blocked this file": CodeIntegrity event 3077, policy `0283ac0f`, logged
+against `powershell.exe` loading the exe, and a Rust DLL loaded through `ctypes` was refused the same way
+with `WinError 4551`. About twenty minutes later the same binaries ran, with Smart App Control still reading
+`VerifiedAndReputablePolicyState = 1` and no policy event in the log. **The cause of the block lifting is not
+established.** Signing was tested and is not the explanation either: the binaries that run are `NotSigned`.
+
+**The rule that follows is to try native first.** If a fresh build is refused, wait a few minutes and retry
+before changing anything, and do not rewrite the tool in another language on the strength of one block.
+
+**The fallback that always works is a musl build in WSL.** It needs no C toolchain and no sudo, because the
+musl target links with the `rust-lld` that ships with Rust:
 
 ```bash
-# build (inside WSL, from this directory)
 RUSTFLAGS="-C linker=rust-lld -C link-self-contained=yes" \
   cargo build --release --target x86_64-unknown-linux-musl
-
-# run (inside WSL, from historical-surveys/)
-./tools/backlogrank/target/x86_64-unknown-linux-musl/release/backlogrank \
-  --backlog ../../../research/corpus/era_backlog.csv \
-  --data data \
-  --corpus ../../../research/corpus/who \
-  --out ../../../research/corpus/rank_queue.tsv \
-  --top 8
 ```
 
-Windows paths become `/mnt/c/...` inside WSL. Passing paths relative to the working directory means nothing
-needs translating.
+The binary lands at `target/x86_64-unknown-linux-musl/release/backlogrank` and runs inside WSL. Windows paths
+become `/mnt/c/...` there; relative paths need no translation. `build-and-run.sh` does the WSL build and run
+in one step.
 
 ## The Python cross-check
 
