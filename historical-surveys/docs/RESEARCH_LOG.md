@@ -34,3 +34,7 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:20` **[target-2 WHO IRIS]** Edington and Lehmann 1956 read in full from the WHO TEXT bundle → 19024 characters, 4 numeric statements
 - `2026-11-30 23:20` **[target-2 WHO IRIS]** explicit percentages in Edington and Lehmann 1956 → ['27.9 %', '45.7%', '20.3 %']
 - `2026-11-30 23:20` **[target-2 WHO IRIS]** populations named in the article → ['Ewe', 'Ga', 'Gold Coast', 'Accra']
+- `2026-11-30 23:25` **[tooling]** ocrscan built and installed in the repo → Rust 1.97, no dependencies, 220 KB release binary, compiles in under 10 seconds
+- `2026-11-30 23:25` **[tooling]** first corpus scan → 18 files, 1,185,188 bytes, 103 candidate lines, under a second
+- `2026-11-30 23:25` **[target-2 WHO IRIS]** the corpus scan surfaced an Israeli lead → handle 10665/123881: thalassaemia concentrated in a few oriental Jewish communities, with an Israeli survey of marriage systems and consanguinity
+- `2026-11-30 23:25` **[campaign]** year bands set → before 2000 extracting, 2000-2010 and 2010-2020 queued

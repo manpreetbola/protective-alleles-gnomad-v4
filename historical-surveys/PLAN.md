@@ -73,3 +73,16 @@ because that is where the data nobody has actually sits.
 - No row enters the dataset without being read at its source.
 - No invented number, page or link, ever.
 - A classified document is not a target. The public document that cites it is.
+
+## The year bands
+
+The campaign runs one era per task, in order, the same way the earlier sweep ran one language slice at a
+time. Each band finishes with an extraction report before the next opens.
+
+| band | what it covers | state |
+|---|---|---|
+| before 2000 | WHO IRIS OCR documents, journal surveys, theses, print compilations | **extracting** |
+| 2000-2010 | national programme reports, early web databases, screening evaluations | queued |
+| 2010-2020 | registry publications, open-data releases, systematic reviews with tables | queued |
+
+The pre-2000 band is the one that cannot be reached through modern indexing, which is why it runs first.
