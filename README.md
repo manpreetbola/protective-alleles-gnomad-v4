@@ -16,6 +16,7 @@ Context: a public 22 Aug 2026 note on mapping naturally occurring alleles in gno
 
 | File | What it is |
 |---|---|
+| `historical-surveys/` | **second dataset.** 33 historical haemoglobinopathy survey rows from 14 papers, 1925-1965, with pages, quotes and the check against what the atlas already holds |
 | `data/protective_alleles.csv` | 3 variants: joint AC, AN, AF, homozygotes |
 | `data/ancestry_af.csv` | Same, split by 10 genetic ancestry groups (no XX/XY) |
 | `figures/hbb_rs334_ancestry.png` | HBB rs334 AF by ancestry |
