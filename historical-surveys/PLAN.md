@@ -57,13 +57,17 @@ own Gold Coast surveys among the Ewe and Ga.
 
 ## The next three steps, which are always written down
 
-1. Work Table 1's 97 rows against the atlas the way `docs/OVERLAP_CHECK.md` does: the G6PD rows have a
-   phenotype entity already (`phenotype:g6pd-deficiency`), the thalassaemia rows have none, so decide
-   whether the Sardinian G6PD rows add anything to what the atlas already holds for Italy.
-2. Take the next document in `research/corpus/rank_docs.tsv`: 10665/260451, *Community genetics services
-   in Europe* (1991, 28 table captions, 3 queued lines). Describe its table structure before extracting.
-3. Work down the 105 queued lines. Each one is either a row with a printed denominator, a lead to chase
-   at its own paper, or a `NO_CARRIER_TERM` correction. The count reaching zero closes the pre-2000 band.
+1. **Read the eight primary documents' tables, not their queued lines.** The pre-2000 tail is 33 `TO_READ`
+   lines in eight authors' own surveys: Siniscalco 1966 (11), Angastiniotis on Cyprus (6), Sangani and
+   Sukumaran Bombay (4), Kruatrachue Thailand 1969 (4), G6PD in relation to altitude 1980 (3), Edozien Nigeria
+   1964 (3), Kruatrachue 1970 (1), G6PD in Saudi Arabia 1967 (1). The line queue points into a document; the
+   row source is the document's table. In a primary paper the percentage-bearing lines are usually methods
+   and discussion, so reading down the line list is the wrong instrument.
+2. **Then open the 2000-2010 band by measuring it, not by guessing.** Its sources are national programme
+   reports, early web databases and screening evaluations. Map reachability for each before any extraction,
+   the same way target 2 was mapped, and file the backlog with its state before reading a single table.
+3. **The thalassaemia proposal stays in `drafts/`** until the row count from primary papers is large enough
+   to be worth a maintainer's time. The 45 Siniscalco rows are the start of that count, not the case for it.
 
 When a target finishes, the next unopened target becomes the work. When all seven are mapped, the map is
 re-ranked by yield and the campaign continues down the list.

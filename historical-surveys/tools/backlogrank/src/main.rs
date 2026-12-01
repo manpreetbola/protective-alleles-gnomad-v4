@@ -1,4 +1,4 @@
-//! backlogrank: order the era backlog by how much a row from it would add.
+﻿//! backlogrank: order the era backlog by how much a row from it would add.
 //!
 //! The campaign measures its own backlog before touching any external index, but a count is not a queue.
 //! This reads `era_backlog.csv` (one line per OCR line that carries a printed rate and a capitalised
@@ -121,7 +121,7 @@ fn main() {
     let mut out = PathBuf::new();
     let mut top = 15usize;
     let mut explain = false;
-    let mut state = String::from("UNEXTRACTED");
+    let mut state = String::from("TO_READ");
 
     let mut i = 0;
     while i < args.len() {
@@ -828,3 +828,4 @@ fn parse_csv(text: &str) -> Vec<Vec<String>> {
     }
     rows
 }
+

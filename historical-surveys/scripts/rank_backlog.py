@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """rank_backlog: order the era backlog by how much a row from it would add.
 
 The campaign measures its own backlog before touching any external index, but a count is not a queue.
@@ -341,7 +341,7 @@ def main() -> int:
     parser.add_argument("--out", default=None)
     parser.add_argument("--top", type=int, default=15)
     parser.add_argument("--corpus", default=None)
-    parser.add_argument("--state", default="UNEXTRACTED", help="state to rank; 'all' ranks every row")
+    parser.add_argument("--state", default="TO_READ", help="state to rank; 'all' ranks every row")
     parser.add_argument("--explain", action="store_true")
     args = parser.parse_args()
 
@@ -452,3 +452,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
