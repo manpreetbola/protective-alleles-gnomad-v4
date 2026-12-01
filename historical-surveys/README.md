@@ -40,7 +40,7 @@ countries, no year column), matching on sample size and citation:
 
 Detail: [`docs/OVERLAP_CHECK.md`](docs/OVERLAP_CHECK.md).
 
-The finding tested rather than asserted: [`docs/ASCERTAINMENT_TEST.md`](docs/ASCERTAINMENT_TEST.md). The sampling frame explains more variance in the reported frequency than the country does (eta-squared 0.56 against 0.42, permutation p = 0.0008), and it does so on the sickle-cell rows alone. Phenotype explains almost nothing. A counterexample inside one frame is kept in the record.
+The finding tested rather than asserted: [`docs/ASCERTAINMENT_TEST.md`](docs/ASCERTAINMENT_TEST.md). The sampling frame explains more variance in the reported frequency than the country does (eta-squared 0.58 against 0.46 on 39 rows, permutation p = 0.0004), and the era explains almost nothing (0.08, p = 0.07), and it does so on the sickle-cell rows alone. Phenotype explains almost nothing. A counterexample inside one frame is kept in the record.
 
 ## The data
 
@@ -49,6 +49,7 @@ The finding tested rather than asserted: [`docs/ASCERTAINMENT_TEST.md`](docs/ASC
 | `data/surveys.csv` | 33 rows, 19 columns: place, population, year, phenotype, n examined, n affected, printed percentage, test method, source, page, quote, link, language, verification route, sampling frame, overlap verdict, notes |
 | `data/sources.csv` | the 14 papers, with the pages each row came from |
 | `data/leads.csv` | rows reported by search agents that are not yet verified on a page image |
+| `data/modern_verified.csv` | five 1970-2020 rows verified against their open-access full texts, with the caveat each one carries |
 
 Every row names its sampling frame as one of `population`, `schoolchildren`, `defined community`,
 `selected family or village`, `hospital or clinic`. The frame is the most important column in the file.
