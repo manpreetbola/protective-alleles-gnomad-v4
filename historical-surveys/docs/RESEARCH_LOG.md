@@ -72,3 +72,8 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:47` **[tooling]** measured recall defect → the three duplicate MAP CSVs score 0.824 together and crowd out the WHO tables; dedupe and raise the chunk limit before relying on it for the corpus
 - `2026-11-30 23:49` **[target-2 WHO IRIS]** 1966 Indian review mined for its survey citations → six leads with denominators: Calcutta 700 Bengalis at 3.7 per cent (1957), Vancouver Sikhs 5 of 80 (1956) and 38 of 79 in families, Khartoum 31 Indian subjects at 32 per cent (1962), 1,100 in 25 Andhra villages (1964, unpublished at the time), 512 anaemic children at Agra (1960-61)
 - `2026-11-30 23:49` **[target-2 WHO IRIS]** all six recorded as SECONDARY → read inside the WHO review, primaries not yet opened; filed in data/india_1966_review_leads.csv
+- `2026-11-30 23:50` **[target-2 WHO IRIS]** PubMed for Siddoo 1956 Sikhs Vancouver thalassaemia: 2 records → 13293196, 13284664
+- `2026-11-30 23:51` **[target-2 WHO IRIS]** PubMed for Chatterjea 1957 Calcutta thalassaemia: 46 records → 6779484, 4791521, 4774804, 5161569
+- \2026-11-30 23:51\ **[target-2 WHO IRIS]** the Vancouver Sikh primary is found → Siddoo et al., Thalassemia in Sikhs, Blood 1956;11:197-210, PMID 13293196
+- \2026-11-30 23:51\ **[target-2 WHO IRIS]** a second 1956 Canadian record surfaced beside it → Mediterranean anaemia in Chinese Canadians, CMAJ 1956;74:124-130, PMID 13284664
+- \2026-11-30 23:51\ **[target-2 WHO IRIS]** Chatterjea 1957 not yet pinned → 46 PubMed records under that author, none matching 1957 Calcutta; next query needs the journal and volume, not the author alone
