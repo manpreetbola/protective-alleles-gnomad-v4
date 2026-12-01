@@ -454,9 +454,9 @@ file,handle,year,title,line,place_tokens,snippet,state
 10665_261788.txt,10665/261788,1978,Nutritional anaemia — a major controllable public health problem,323,Venezuela; India; Burma; Thailand,"37% in Venezuela, 57-80% in India, 82% in Burma, and 84% in Thailand. However,",NO_CARRIER_TERM
 10665_261788.txt,10665/261788,1978,Nutritional anaemia — a major controllable public health problem,574,Absorption,reference dose. Absorption of the supplement at 400% of the absorption of the reference,NO_CARRIER_TERM
 10665_261989.txt,10665/261989,1980,Dengue haemorrhagic fever — a public health problem and a field for research*,944,Thai,"occurs in 1% of the Thai population, the absence of such cases among DHF/DSS cases was",NO_CARRIER_TERM
-10665_262019.txt,10665/262019,1980,Frequency of glucose-6-phosphate dehydrogenase deficiency in relation to altitude: a malar,53,Malaria,had reached 20.7 per 1000. Malaria was most frequent,TO_READ
-10665_262019.txt,10665/262019,1980,Frequency of glucose-6-phosphate dehydrogenase deficiency in relation to altitude: a malar,58,Twelve,7.66%o (7). Twelve percent of newborns were found to,TO_READ
-10665_262019.txt,10665/262019,1980,Frequency of glucose-6-phosphate dehydrogenase deficiency in relation to altitude: a malar,133,Group,thalassaemic persons in Group II (0.94%o) was higher,TO_READ
+10665_262019.txt,10665/262019,1980,Frequency of glucose-6-phosphate dehydrogenase deficiency in relation to altitude: a malar,53,Malaria,had reached 20.7 per 1000. Malaria was most frequent,EXTRACTED
+10665_262019.txt,10665/262019,1980,Frequency of glucose-6-phosphate dehydrogenase deficiency in relation to altitude: a malar,58,Twelve,7.66%o (7). Twelve percent of newborns were found to,EXTRACTED
+10665_262019.txt,10665/262019,1980,Frequency of glucose-6-phosphate dehydrogenase deficiency in relation to altitude: a malar,133,Group,thalassaemic persons in Group II (0.94%o) was higher,EXTRACTED
 10665_262352.txt,10665/262352,1970,Viral hepatitis and tests for the Australia (hepatitis-associated) antigen and antibody*,163,Down,(30%) was found in patients with Down's syndrome,NO_CARRIER_TERM
 10665_262352.txt,10665/262352,1970,Viral hepatitis and tests for the Australia (hepatitis-associated) antigen and antibody*,167,Australia,(20%). The possible relationship of the Australia,NO_CARRIER_TERM
 10665_262352.txt,10665/262352,1970,Viral hepatitis and tests for the Australia (hepatitis-associated) antigen and antibody*,345,Tween,"deoxycholate or 1% Tween 80-ether for 1 hour,",NO_CARRIER_TERM
@@ -598,10 +598,10 @@ file,handle,year,title,line,place_tokens,snippet,state
 10665_265748.txt,10665/265748,1956,Sickle-cell trait and malaria in Africa,157,East African,a rate of 45.7%. As a result of inoculating highly immune East African,SECONDARY
 10665_265773.txt,10665/265773,1956,The influence of malarial infection of the placenta on the incidence of prematurity*,113,Although,"34 (14.4 %) from 239 non-infected mothers of the same parities. Although,",NO_CARRIER_TERM
 10665_266436.txt,10665/266436,1967,Glucose-6-phosphate dehydrogenase deficiency in Saudi Arabia,375,Kirkman,"from 1.5% to 11.7% of normal (Kirkman et al., 1965).",TO_READ
-10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,12,Thalassaemia,"30 %-50 %. Thalassaemia, which is lethal in the",TO_READ
-10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,63,Thus,high frequency between 2.5% and 2.9%. Thus up,TO_READ
-10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,71,Blood,at intervals of 0.02%. Blood samples were studied,TO_READ
-10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,217,Malaria,Malaria infections < 15 % Malaria infections >15 %,TO_READ
+10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,12,Thalassaemia,"30 %-50 %. Thalassaemia, which is lethal in the",EXTRACTED
+10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,63,Thus,high frequency between 2.5% and 2.9%. Thus up,EXTRACTED
+10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,71,Blood,at intervals of 0.02%. Blood samples were studied,EXTRACTED
+10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,217,Malaria,Malaria infections < 15 % Malaria infections >15 %,EXTRACTED
 10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,7,American Negroes,lytic anaemia in 10% of American Negroes and the,TO_READ
 10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,69,Krebs; Ringer,50%o) and sufficient Krebs-Ringer phosphate buffer,TO_READ
 10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,71,Whatman,of 20% KOH soaked in a fold of No. 1 Whatman,TO_READ
