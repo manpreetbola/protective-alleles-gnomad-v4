@@ -26,3 +26,14 @@ Six Indian rows were read inside the 1966 WHO review and filed. They are second-
 
 **Changed:** a row read inside another paper is labelled `SECONDARY` and cannot enter the dataset until its
 own paper is opened.
+
+## 2026-12-01 — a harvest threshold reported as a backlog
+
+The era's backlog was reported as **957 unextracted candidate lines**. That number was produced by the
+harvest rule, which kept any line carrying a printed percentage and a capitalised token. Measured against a
+carrier vocabulary, **105** of those lines carry a haemoglobinopathy term in the line or in their document's
+own title. The other 852 are budget reports, staffing tables and general public-health text.
+
+**Changed:** a count becomes a queue only after a relevance test. `scripts/triage_backlog.py` marks the
+lines no carrier row can come from, and `scripts/rank_backlog.py` orders what is left by relevance first.
+The 957 stays in the log as what was measured; the 105 is what the work is.
