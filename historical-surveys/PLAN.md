@@ -21,7 +21,7 @@ campaign moves on.
 | # | target | what it holds | state |
 |---|---|---|---|
 | 1 | Mourant, Kopec and Domaniewska-Sobczak, *The Distribution of the Human Blood Groups and Other Polymorphisms*, 1954 / 1958 / 1976 | blood group frequencies tabulated by population worldwide, the largest pre-digital compilation in the field | **restricted**: two archive.org scans, OCR present, borrowing restricted; full-text snippets searchable |
-| 2 | WHO IRIS document series, 1970-2000 | haemoglobinopathy and carrier-screening reports, mimeographed technical documents | **open, first tables extracted**: 137 documents harvested with OCR, and the 1985 working group report yields Tables 2A and 2B |
+| 2 | WHO IRIS document series, 1970-2000 | haemoglobinopathy and carrier-screening reports, mimeographed technical documents | **open, queue measured**: 137 documents harvested with OCR; 105 unextracted carrier lines across 26 documents after triage; Tables 2A and 2B of the 1985 report and Table 1 of Siniscalco 1966 already extracted |
 | 3 | International Histocompatibility Workshop proceedings, 1980s-1990s | HLA frequencies by population, printed in full | map |
 | 4 | Retired databases: Genome Database (GDB), HGVbase, JSNP, early ALFRED releases | variant and frequency tables that were switched off | **partial**: gdb.org and JSNP have Wayback snapshots, hgvbase.org does not |
 | 5 | Thesis repositories: Shodhganga, EThOS, NDLTD and national equivalents | district-level carrier surveys never published as papers | **bypassed**: the site is walled, but OpenAlex `type:dissertation` (329 hits) and CORE answer keyless and index the same theses |
@@ -29,7 +29,10 @@ campaign moves on.
 | 7 | FTP-era and CD-ROM datasets, ministry statistical yearbooks still mirrored | national screening totals | map |
 
 State vocabulary: `map` (reachability being checked), `open` (copy reachable, extraction possible),
-`blocked` (named, not reachable), `extracting`, `done`.
+`blocked` (named, not reachable), `extracting`, `done`. For backlog lines: `UNEXTRACTED`,
+`TO_READ` (opened, page not yet read), `NO_CARRIER_TERM` (neither the line nor its document title
+carries a haemoglobinopathy term, so no carrier row can come from it), `EXTRACTED`, `SECONDARY`
+(read inside another paper, its own paper not yet opened), `MISMATCH`.
 
 ## The log discipline
 
@@ -54,12 +57,27 @@ own Gold Coast surveys among the Ewe and Ga.
 
 ## The next three steps, which are always written down
 
-1. Run the reachability map on targets 1 to 4 and record each result the moment it is known.
-2. Open the first target that comes back `open` and describe its table structure before extracting.
-3. Extract only after the structure is described, one table at a time, each row logged as it is read.
+1. Work Table 1's 97 rows against the atlas the way `docs/OVERLAP_CHECK.md` does: the G6PD rows have a
+   phenotype entity already (`phenotype:g6pd-deficiency`), the thalassaemia rows have none, so decide
+   whether the Sardinian G6PD rows add anything to what the atlas already holds for Italy.
+2. Take the next document in `research/corpus/rank_docs.tsv`: 10665/260451, *Community genetics services
+   in Europe* (1991, 28 table captions, 3 queued lines). Describe its table structure before extracting.
+3. Work down the 105 queued lines. Each one is either a row with a printed denominator, a lead to chase
+   at its own paper, or a `NO_CARRIER_TERM` correction. The count reaching zero closes the pre-2000 band.
 
 When a target finishes, the next unopened target becomes the work. When all seven are mapped, the map is
 re-ranked by yield and the campaign continues down the list.
+
+## Tooling, and the one that cannot run
+
+- `tools/ocrscan` and `tools/memstate` are Rust, no dependencies, built with `cargo build --release`.
+- `scripts/rank_backlog.py` is the ranking engine, and it is **Python on purpose**. A Rust version of it
+  was written and built cleanly on 2026-12-01 and could not be executed: Smart App Control refuses every
+  newly compiled binary on this host (CodeIntegrity event 3077, policy `0283ac0f`), while a byte-for-byte
+  copy of an older trusted binary runs under a new name. The gate is binary reputation, not path, so no
+  rebuild, rename or relocation gets a new Rust tool to run. Python is already trusted. Use it.
+- `scripts/who_fetch.py` resolves a WHO IRIS handle to its item, downloads the ORIGINAL PDF, and renders
+  a page to PNG. `scripts/triage_backlog.py` marks lines that cannot yield a carrier row.
 
 ## The connection rule
 
