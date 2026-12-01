@@ -38,3 +38,8 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:25` **[tooling]** first corpus scan → 18 files, 1,185,188 bytes, 103 candidate lines, under a second
 - `2026-11-30 23:25` **[target-2 WHO IRIS]** the corpus scan surfaced an Israeli lead → handle 10665/123881: thalassaemia concentrated in a few oriental Jewish communities, with an Israeli survey of marriage systems and consanguinity
 - `2026-11-30 23:25` **[campaign]** year bands set → before 2000 extracting, 2000-2010 and 2010-2020 queued
+- `2026-11-30 23:29` **[campaign]** WHO harvest finished → 137 documents downloaded, 3 without a text bundle, 17.46 MB of OCR
+- `2026-11-30 23:29` **[tooling]** full corpus scan → 137 files, 2,432 candidate lines
+- `2026-11-30 23:29` **[target-2 WHO IRIS]** the 1985 working group report carries the global tables → HMG/WG/85.8, handle 10665/59294, Tables 2A and 2B on pages 16 and 17
+- `2026-11-30 23:29` **[target-2 WHO IRIS]** Table 2A read from the page image → 178.2 million beta-haemoglobinopathy heterozygotes worldwide: S 75.6, C 10.3, beta-thal 58.6, E 33.7 (millions)
+- `2026-11-30 23:29` **[target-2 WHO IRIS]** Table 2B read from the page image → 965 million alpha+ thalassaemia carriers, 22 per cent of the world population heterozygous

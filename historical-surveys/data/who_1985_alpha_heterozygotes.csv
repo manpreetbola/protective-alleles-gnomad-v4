@@ -1,0 +1,7 @@
+region,population_millions,alpha_plus_millions,alpha_zero_millions,HbCS_millions,total_millions,percent_heterozygous,table,page,source,verification
+AFRICA,475,154,-,-,154,30,Table 2B,Page 17,"WHO HMG/WG/85.8, 1985",read from the page image; the table's own footnote says these estimates are much less reliable than the beta ones
+AMERICA,637,20,+,-,> 20,> 3,Table 2B,Page 17,"WHO HMG/WG/85.8, 1985",read from the page image; the table's own footnote says these estimates are much less reliable than the beta ones
+ASIA,"2,664",820,7.7,4.3,832,31,Table 2B,Page 17,"WHO HMG/WG/85.8, 1985",read from the page image; the table's own footnote says these estimates are much less reliable than the beta ones
+EUROPE,754,+,+,+,+,+,Table 2B,Page 17,"WHO HMG/WG/85.8, 1985",read from the page image; the table's own footnote says these estimates are much less reliable than the beta ones
+OCEANIA,23,+,+,-,+,+,Table 2B,Page 17,"WHO HMG/WG/85.8, 1985",read from the page image; the table's own footnote says these estimates are much less reliable than the beta ones
+WORLD,"4,553",965,7.7,4.3,"ca 1,000",22,Table 2B,Page 17,"WHO HMG/WG/85.8, 1985",read from the page image; the table's own footnote says these estimates are much less reliable than the beta ones
