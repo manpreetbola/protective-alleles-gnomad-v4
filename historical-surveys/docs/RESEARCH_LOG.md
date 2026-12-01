@@ -67,3 +67,6 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:40` **[target-5 theses]** CORE answers without a key → relevant items on alpha-thalassaemia screening in Malaysia and carrier screening in extended families
 - `2026-11-30 23:40` **[channel-huggingface]** not a source of historical data → one thalassemia model dataset, maize allele-frequency sets, and gnomAD mirrors; songlab/gnomad is useful for verification, not for history
 - `2026-11-30 23:40` **[channel-github]** 15 'thalassemia dataset' repos, all machine-learning toys on CBC counts → no historical data there
+- `2026-11-30 23:47` **[tooling]** seven research skills installed from K-Dense-AI/scientific-agent-skills → autoskill, consciousness-council, citation-management, bgpt-paper-search, exa-search, experimental-design, exploratory-data-analysis; each carries its source line in the frontmatter
+- `2026-11-30 23:47` **[tooling]** semantic memory built → `scripts/semantic_index.py`, bge-small via fastembed, 2,550 chunks from 68 files in 116 seconds, 8.9 MB in memory/semantic.db
+- `2026-11-30 23:47` **[tooling]** measured recall defect → the three duplicate MAP CSVs score 0.824 together and crowd out the WHO tables; dedupe and raise the chunk limit before relying on it for the corpus
