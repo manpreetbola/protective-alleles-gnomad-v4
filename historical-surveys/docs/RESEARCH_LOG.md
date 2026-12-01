@@ -74,6 +74,6 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:49` **[target-2 WHO IRIS]** all six recorded as SECONDARY → read inside the WHO review, primaries not yet opened; filed in data/india_1966_review_leads.csv
 - `2026-11-30 23:50` **[target-2 WHO IRIS]** PubMed for Siddoo 1956 Sikhs Vancouver thalassaemia: 2 records → 13293196, 13284664
 - `2026-11-30 23:51` **[target-2 WHO IRIS]** PubMed for Chatterjea 1957 Calcutta thalassaemia: 46 records → 6779484, 4791521, 4774804, 5161569
-- 2026-11-30 23:51\ **[target-2 WHO IRIS]** the Vancouver Sikh primary is found → Siddoo et al., Thalassemia in Sikhs, Blood 1956;11:197-210, PMID 13293196
-- 2026-11-30 23:51\ **[target-2 WHO IRIS]** a second 1956 Canadian record surfaced beside it → Mediterranean anaemia in Chinese Canadians, CMAJ 1956;74:124-130, PMID 13284664
-- 2026-11-30 23:51\ **[target-2 WHO IRIS]** Chatterjea 1957 not yet pinned → 46 PubMed records under that author, none matching 1957 Calcutta; next query needs the journal and volume, not the author alone
+- 2026-11-30 23:51 **[target-2 WHO IRIS]** the Vancouver Sikh primary is found → Siddoo et al., Thalassemia in Sikhs, Blood 1956;11:197-210, PMID 13293196
+- 2026-11-30 23:51 **[target-2 WHO IRIS]** a second 1956 Canadian record surfaced beside it → Mediterranean anaemia in Chinese Canadians, CMAJ 1956;74:124-130, PMID 13284664
+- 2026-11-30 23:51 **[target-2 WHO IRIS]** Chatterjea 1957 not yet pinned → 46 PubMed records under that author, none matching 1957 Calcutta; next query needs the journal and volume, not the author alone
