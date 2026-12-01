@@ -77,3 +77,9 @@ reads the tail of this file to see what has been tried and what came back.
 - 2026-11-30 23:51 **[target-2 WHO IRIS]** the Vancouver Sikh primary is found → Siddoo et al., Thalassemia in Sikhs, Blood 1956;11:197-210, PMID 13293196
 - 2026-11-30 23:51 **[target-2 WHO IRIS]** a second 1956 Canadian record surfaced beside it → Mediterranean anaemia in Chinese Canadians, CMAJ 1956;74:124-130, PMID 13284664
 - 2026-11-30 23:51 **[target-2 WHO IRIS]** Chatterjea 1957 not yet pinned → 46 PubMed records under that author, none matching 1957 Calcutta; next query needs the journal and volume, not the author alone
+- `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf search 'thalassemia': 2654 items → 5908866, 5908838, 5908824, 5908808
+- `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf search 'thalassaemia': 2654 items → 5908866, 5908838, 5908824, 5908808
+- `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf search 'haemoglobinopathies': 1940 items → 5935454, 5935362, 5924130, 5919928
+- `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf 'thalassemia AND 1950:1979[dp]': 0 items → none
+- `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf 'haemoglobinopathy AND 1950:1979[dp]': 0 items → none
+- `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf 'sickle cell AND 1940:1969[dp]': 0 items → none
