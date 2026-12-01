@@ -43,3 +43,6 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:29` **[target-2 WHO IRIS]** the 1985 working group report carries the global tables → HMG/WG/85.8, handle 10665/59294, Tables 2A and 2B on pages 16 and 17
 - `2026-11-30 23:29` **[target-2 WHO IRIS]** Table 2A read from the page image → 178.2 million beta-haemoglobinopathy heterozygotes worldwide: S 75.6, C 10.3, beta-thal 58.6, E 33.7 (millions)
 - `2026-11-30 23:29` **[target-2 WHO IRIS]** Table 2B read from the page image → 965 million alpha+ thalassaemia carriers, 22 per cent of the world population heterozygous
+- `2026-11-30 23:34` **[target-2 WHO IRIS]** 1969 Thailand province table recovered → Table 1 p.460: 542 examined, 152 malaria-positive, Hb E 30 (5.5%), beta-thalassaemia 100 (18.5%), alpha-thalassaemia 69 (12.7%)
+- `2026-11-30 23:34` **[target-2 WHO IRIS]** Thailand caveat recorded → the paper's summary gives thalassaemia at 3.2 to 10.6 per cent of the population against 18.5 in the table, so the rows are phenotype counts from a malaria-endemic survey and not carrier frequencies
+- `2026-11-30 23:34` **[target-2 WHO IRIS]** 1966 survey document holds two leads → a survey of 700 with a thalassaemia trait frequency of 3.7 per cent, and a series of 1,100 individuals examined; both need the page read before any row
