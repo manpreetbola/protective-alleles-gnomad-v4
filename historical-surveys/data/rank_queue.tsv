@@ -1,34 +1,5 @@
 rank	score	year	handle	line	file	components	pct	n_examined	place_tokens	snippet
-1	88	1966	10665/262935	620	10665_262935.txt	topic=30 doctopic=20 rate=6 place=25 subgroup=15 era=7 clinical=-15			Further	of haemoglobin A2 in about 4% of the cases. Further
-2	77	1967	10665/266436	375	10665_266436.txt	doctopic=20 rate=10 place=25 subgroup=15 era=7	1.5		Kirkman	from 1.5% to 11.7% of normal (Kirkman et al., 1965).
-3	73	1964	10665/267092	71	10665_267092.txt	doctopic=20 rate=6 place=25 subgroup=15 era=7			Whatman	of 20% KOH soaked in a fold of No. 1 Whatman
-4	73	1966	10665/262935	693	10665_262935.txt	doctopic=20 rate=6 place=25 subgroup=15 era=7			Red	b Red cell fragility is expressed here as the concentration of NaCI required to produce 50 % haemolysis.
-5	71	1970	10665/262424	90	10665_262424.txt	doctopic=20 rate=6 place=25 subgroup=15 era=5			Naunurai	compared with 2 Y/7-5% in adults (Naunurai &
-6	67	1966	10665/262935	689	10665_262935.txt	topic=30 doctopic=20 rate=10 era=7	0.7		Haemoglobin	Haemoglobin At N 157 2.329 0.392 0.031 3.37 0.7 %
-7	63	1966	10665/262935	675	10665_262935.txt	topic=30 doctopic=20 rate=6 era=7			Haemoglobin	Haemoglobin N 157 13.33 1.513 0.121 12.43 27 %
-8	63	1966	10665/262935	683	10665_262935.txt	topic=30 doctopic=20 rate=6 era=7			Mean	Mean corpuscular haemoglobin N 157 29.53 3.854 0.308 25.70 16 %
-9	63	1966	10665/262935	685	10665_262935.txt	topic=30 doctopic=20 rate=6 era=7			Mean	Mean corpuscular haemoglobin N 156 31.46 2.859 0.229 30.37 35 %
-10	63	1969	10665/266683	12	10665_266683.txt	topic=30 doctopic=20 rate=6 era=7			Thalassaemia	30 %-50 %. Thalassaemia, which is lethal in the
-11	63	1980	10665/262019	133	10665_262019.txt	topic=30 doctopic=20 rate=10 era=3	0.94		Group	thalassaemic persons in Group II (0.94%o) was higher
-12	58	1964	10665/267092	7	10665_267092.txt	doctopic=20 rate=6 place=25 subgroup=15 era=7 clinical=-15			American Negroes	lytic anaemia in 10% of American Negroes and the
-13	58	1964	10665/267092	69	10665_267092.txt	doctopic=20 rate=6 place=25 era=7			Krebs; Ringer	50%o) and sufficient Krebs-Ringer phosphate buffer
-14	58	1966	10665/262935	677	10665_262935.txt	doctopic=20 rate=6 place=25 era=7			Red	Red cell number N 157 4.543 0.545 0.043 4.77 34 %
-15	58	1966	10665/262935	679	10665_262935.txt	doctopic=20 rate=6 place=25 era=7			Hematocrit	Hematocrit N 156 42.56 3.571 0.286 40.96 32 %
-16	58	1966	10665/262935	687	10665_262935.txt	doctopic=20 rate=6 place=25 era=7			Red	Red cell fragility b N 127 0.413 0.024 0.002 0.378 7 %
-17	58	1966	10665/262935	820	10665_262935.txt	doctopic=20 rate=6 place=25 era=7			Szeinberg	as high as 70% have been recorded (Szeinberg,
-18	58	1980	10665/262019	58	10665_262019.txt	doctopic=20 rate=10 place=25 era=3	7.66		Twelve	7.66%o (7). Twelve percent of newborns were found to
-19	52	1990	10665/261244	474	10665_261244.txt	doctopic=20 rate=6 place=25 era=1			Forty	Forty families (20%) had experienced an unfavourable
-20	52	1990	10665/261244	610	10665_261244.txt	doctopic=20 rate=6 place=25 era=1			Cet	s'eleve souvent a 20-30% de leurs revenus. Cet
-21	37	1969	10665/266683	63	10665_266683.txt	doctopic=20 rate=10 era=7	2.5		Thus	high frequency between 2.5% and 2.9%. Thus up
-22	37	1969	10665/266683	71	10665_266683.txt	doctopic=20 rate=10 era=7	0.02		Blood	at intervals of 0.02%. Blood samples were studied
-23	37	1990	10665/261244	370	10665_261244.txt	doctopic=20 rate=6 place=25 era=1 clinical=-15			Transfusion	Transfusion alone accounted for 20-30% ofthe income
-24	34	1986	10665/48031	120	10665_48031.txt	rate=6 place=25 era=3			Entre; Gusqu; Depuis	Entre 1973 et 1977, la proportion de sujets porteurs mise en évidence par les examens a été forte Gusqu'à 25%) parce que la population cible se composait essentiellement de proches de personnes atteintes. Depuis l'introduction du diagnostic
-25	34	1986	10665/48031	167	10665_48031.txt	rate=6 place=25 era=3			Chypriotes	importance puisqu'une enquête de 1979 a montré qu'environ 3% des couples à risque disposés à se marier se sont effectivement séparés et que cette proportion n'a pas augmenté de façon appréciable depuis; grossesses évitées ou volontairement 
-26	33	1966	10665/262935	681	10665_262935.txt	doctopic=20 rate=6 era=7			Mean	Mean corpuscular volume N 156 93.33 9.828 0.787 85.19 21 %
-27	33	1969	10665/266683	217	10665_266683.txt	doctopic=20 rate=6 era=7			Malaria	Malaria infections < 15 % Malaria infections >15 %
-28	33	1980	10665/262019	53	10665_262019.txt	doctopic=20 rate=10 era=3	20.7		Malaria	had reached 20.7 per 1000. Malaria was most frequent
-29	28	1986	10665/48031	45	10665_48031.txt	place=25 era=3			Pour; Les; Puis; Association; Tous; Comme; Centre	Pour les splénectomies, il fallait désormais, avalflt toute intervention, que les enfants aiemt été vus par un pédiatre, ce qui est un progrès considérable car, dans les années soix.a nte, leurs familles les présentaient directement au chir
-30	28	1986	10665/48031	49	10665_48031.txt	place=25 era=3			Pour; Ministre; Etat; Nicosie; Centre; Association; Les	part des malades a entratné une forte augmentation des besoins en sang. Pour reconstituer les réserves de banques de sang, il a été demandé aux familles des malades de trouver des donneurs et un système de dons bénévoles a été mis en place 
-31	28	1986	10665/48031	118	10665_48031.txt	place=25 era=3			Jus; Centre	pensaires prénatals et le groupe cible s'est trouvé élargi. En 1978, un laboratoire spécial pour la thalassémie a été créé et le nombre; des sujets examinés s'est accru rapidement. L'introduction du certificat prénuptial, en 1983, a été sui
-32	28	1986	10665/48031	215	10665_48031.txt	place=25 era=3			Chypre	J'incidence du gène thalassémique, varient d'un pays à l'autre. C'est pourquoi il appartient à chaque pays de fixer les modalités particulières de son plan de lutte et de les adapter aux besoins spécifiques de sa population. Un certain nomb
-33	27	1990	10665/261244	12	10665_261244.txt	doctopic=20 rate=6 era=1			Seven	families. Seven mothers with no healthy children and27 with only one healthy child had been sterilized; 90%
+1	77	1967	10665/266436	375	10665_266436.txt	doctopic=20 rate=10 place=25 subgroup=15 era=7	1.5		Kirkman	from 1.5% to 11.7% of normal (Kirkman et al., 1965).
+2	73	1964	10665/267092	71	10665_267092.txt	doctopic=20 rate=6 place=25 subgroup=15 era=7			Whatman	of 20% KOH soaked in a fold of No. 1 Whatman
+3	58	1964	10665/267092	7	10665_267092.txt	doctopic=20 rate=6 place=25 subgroup=15 era=7 clinical=-15			American Negroes	lytic anaemia in 10% of American Negroes and the
+4	58	1964	10665/267092	69	10665_267092.txt	doctopic=20 rate=6 place=25 era=7			Krebs; Ringer	50%o) and sufficient Krebs-Ringer phosphate buffer
