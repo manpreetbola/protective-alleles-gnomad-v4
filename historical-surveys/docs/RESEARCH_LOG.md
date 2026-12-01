@@ -84,3 +84,4 @@ reads the tail of this file to see what has been tried and what came back.
 - `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf 'haemoglobinopathy AND 1950:1979[dp]': 0 items → none
 - `2026-11-30 23:52` **[channel-bookshelf]** Bookshelf 'sickle cell AND 1940:1969[dp]': 0 items → none
 - `2026-11-30 23:54` **[target-2 WHO IRIS]** the era's backlog measured, not guessed → 957 unextracted candidate lines carrying a percentage and a place name, across 97 of 137 harvested documents; filed in research/corpus/era_backlog.csv with state UNEXTRACTED
+- `2026-11-30 23:55` **[campaign]** mistake logged in the skill and in docs/MISTAKES.md → chased PubMed while 957 lines sat unextracted in the corpus; the rule now is measure the local backlog before opening any external index
