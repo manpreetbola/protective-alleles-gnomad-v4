@@ -289,7 +289,7 @@ fn add_vocab_file(path: &Path, vocab: &mut HashSet<String>) {
             let cell = cell.trim().to_ascii_lowercase();
             ["country", "place", "population", "province", "region", "sub_region", "city", "location"]
                 .iter()
-                .any(|key| cell == *key || cell.starts_with(&format!("{key}_")))
+                .any(|key| cell == *key)
         })
         .map(|(number, _)| number)
         .collect();
@@ -828,4 +828,5 @@ fn parse_csv(text: &str) -> Vec<Vec<String>> {
     }
     rows
 }
+
 

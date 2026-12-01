@@ -1,4 +1,4 @@
-# The archive campaign: plan, state and next steps
+﻿# The archive campaign: plan, state and next steps
 
 This file is the durable plan. It is updated as work happens, and every update is committed. A session
 that starts cold reads this file, then `docs/RESEARCH_LOG.md`, and knows exactly where the work stands.
@@ -21,7 +21,7 @@ campaign moves on.
 | # | target | what it holds | state |
 |---|---|---|---|
 | 1 | Mourant, Kopec and Domaniewska-Sobczak, *The Distribution of the Human Blood Groups and Other Polymorphisms*, 1954 / 1958 / 1976 | blood group frequencies tabulated by population worldwide, the largest pre-digital compilation in the field | **restricted**: two archive.org scans, OCR present, borrowing restricted; full-text snippets searchable |
-| 2 | WHO IRIS document series, 1970-2000 | haemoglobinopathy and carrier-screening reports, mimeographed technical documents | **open, queue measured**: 137 documents harvested with OCR; 105 unextracted carrier lines across 26 documents after triage; Tables 2A and 2B of the 1985 report and Table 1 of Siniscalco 1966 already extracted |
+| 2 | WHO IRIS document series, 1970-2000 | haemoglobinopathy and carrier-screening reports, mimeographed technical documents | **open, 33 lines to read**: 137 documents harvested with OCR; triaged by document into 33 TO_READ lines in 8 authors' own surveys, 68 SECONDARY leads and 856 NO_CARRIER_TERM; Tables 2A and 2B of the 1985 report and Table 1 of Siniscalco 1966 extracted, and the Sardinian rows audited against the atlas |
 | 3 | International Histocompatibility Workshop proceedings, 1980s-1990s | HLA frequencies by population, printed in full | map |
 | 4 | Retired databases: Genome Database (GDB), HGVbase, JSNP, early ALFRED releases | variant and frequency tables that were switched off | **partial**: gdb.org and JSNP have Wayback snapshots, hgvbase.org does not |
 | 5 | Thesis repositories: Shodhganga, EThOS, NDLTD and national equivalents | district-level carrier surveys never published as papers | **bypassed**: the site is walled, but OpenAlex `type:dissertation` (329 hits) and CORE answer keyless and index the same theses |
@@ -52,7 +52,7 @@ written from memory at the end of a session.
 Edington and Lehmann, "Sickle-cell Trait and Malaria in Africa", *Bulletin of the World Health
 Organization* 1956, p. 837 (handle 10665/265748). Read in full from the WHO OCR text bundle, 19,024
 characters. It is a discussion piece, not a survey: four numeric statements, no carrier-frequency table.
-It does name the papers to chase next — Raper's Kampala examination of over 2,000 people, and Edington's
+It does name the papers to chase next â€” Raper's Kampala examination of over 2,000 people, and Edington's
 own Gold Coast surveys among the Ewe and Ga.
 
 ## The next three steps, which are always written down
@@ -125,3 +125,4 @@ time. Each band finishes with an extraction report before the next opens.
 | 2010-2020 | registry publications, open-data releases, systematic reviews with tables | queued |
 
 The pre-2000 band is the one that cannot be reached through modern indexing, which is why it runs first.
+

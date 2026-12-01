@@ -140,10 +140,10 @@ def load_vocab(paths: list[pathlib.Path]) -> set[str]:
                     header = next(reader, None)
                     if not header:
                         continue
+                    # exact column names only: a prefix match let the backlog teach itself
                     wanted = [
                         index for index, cell in enumerate(header)
                         if cell.strip().lower() in wanted_keys
-                        or any(cell.strip().lower().startswith(key + "_") for key in wanted_keys)
                     ]
                     if not wanted:
                         continue
@@ -293,8 +293,8 @@ def find_backlog(explicit: str | None) -> pathlib.Path:
     if explicit:
         return pathlib.Path(explicit)
     for candidate in (
+        REPO / "data" / "era_backlog.csv",
         VAULT / "research" / "corpus" / "era_backlog.csv",
-        REPO / "research" / "corpus" / "era_backlog.csv",
     ):
         if candidate.exists():
             return candidate
@@ -452,4 +452,6 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
 
