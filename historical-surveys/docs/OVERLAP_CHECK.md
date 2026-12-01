@@ -50,3 +50,21 @@ Thalassaemia trait is a phenotype, not a single variant, and the atlas already h
 The historical HbS rows are mostly a re-derivation. The thalassaemia rows are not in any atlas layer, and
 cannot be until a phenotype entity exists. The proposal is therefore a thalassaemia-trait phenotype layer
 built from this literature, with the sampling frame recorded per row.
+
+## Scale check at NCBI ClinVar, 2026-11-30
+
+Not a data source for the layer, but the number that shows the phenotype is a populated clinical object
+and not a niche. ClinVar record counts from the NCBI E-utilities `esearch`, db `clinvar`:
+
+| query | records |
+|---|---:|
+| `G6PD[gene]` | 1,180 |
+| `HBB[gene]` | 1,974 |
+| `HBA1[gene]` | 548 |
+| `HBA2[gene]` | 526 |
+| `thalassemia` | 3,641 |
+| `beta-thalassemia` | 738 |
+
+The atlas already carries a phenotype entity for G6PD deficiency, with 1,180 ClinVar records behind it.
+Thalassaemia has 3,641, and HBB alone has 1,974. The phenotype the atlas is missing is larger than the
+one it has.
