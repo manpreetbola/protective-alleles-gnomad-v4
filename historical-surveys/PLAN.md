@@ -24,7 +24,7 @@ campaign moves on.
 | 2 | WHO IRIS document series, 1970-2000 | haemoglobinopathy and carrier-screening reports, mimeographed technical documents | **open, first tables extracted**: 137 documents harvested with OCR, and the 1985 working group report yields Tables 2A and 2B |
 | 3 | International Histocompatibility Workshop proceedings, 1980s-1990s | HLA frequencies by population, printed in full | map |
 | 4 | Retired databases: Genome Database (GDB), HGVbase, JSNP, early ALFRED releases | variant and frequency tables that were switched off | **partial**: gdb.org and JSNP have Wayback snapshots, hgvbase.org does not |
-| 5 | Thesis repositories: Shodhganga, EThOS, NDLTD and national equivalents | district-level carrier surveys never published as papers | **checking**: site answers, REST path not found yet |
+| 5 | Thesis repositories: Shodhganga, EThOS, NDLTD and national equivalents | district-level carrier surveys never published as papers | **blocked**: proof-of-work bot wall on every route; use NDLTD, OpenAlex and PubMed for Indian theses |
 | 6 | Newspaper and gazette archives: Chronicling America, national library digitised press, government gazettes | screening programme results and announcements | map |
 | 7 | FTP-era and CD-ROM datasets, ministry statistical yearbooks still mirrored | national screening totals | map |
 
