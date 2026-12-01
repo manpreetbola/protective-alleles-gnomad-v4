@@ -597,14 +597,14 @@ file,handle,year,title,line,place_tokens,snippet,state
 10665_265082.txt,10665/265082,1985,Cystic fibrosis*,217,Approximately,associated morbidity or prolongs life. Approximately 50% of children with cystic fibrosis,NO_CARRIER_TERM
 10665_265748.txt,10665/265748,1956,Sickle-cell trait and malaria in Africa,157,East African,a rate of 45.7%. As a result of inoculating highly immune East African,SECONDARY
 10665_265773.txt,10665/265773,1956,The influence of malarial infection of the placenta on the incidence of prematurity*,113,Although,"34 (14.4 %) from 239 non-infected mothers of the same parities. Although,",NO_CARRIER_TERM
-10665_266436.txt,10665/266436,1967,Glucose-6-phosphate dehydrogenase deficiency in Saudi Arabia,375,Kirkman,"from 1.5% to 11.7% of normal (Kirkman et al., 1965).",TO_READ
+10665_266436.txt,10665/266436,1967,Glucose-6-phosphate dehydrogenase deficiency in Saudi Arabia,375,Kirkman,"from 1.5% to 11.7% of normal (Kirkman et al., 1965).",EXTRACTED
 10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,12,Thalassaemia,"30 %-50 %. Thalassaemia, which is lethal in the",EXTRACTED
 10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,63,Thus,high frequency between 2.5% and 2.9%. Thus up,EXTRACTED
 10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,71,Blood,at intervals of 0.02%. Blood samples were studied,EXTRACTED
 10665_266683.txt,10665/266683,1969,Haemoglobinopathies and malaria in Thailand.,217,Malaria,Malaria infections < 15 % Malaria infections >15 %,EXTRACTED
-10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,7,American Negroes,lytic anaemia in 10% of American Negroes and the,TO_READ
-10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,69,Krebs; Ringer,50%o) and sufficient Krebs-Ringer phosphate buffer,TO_READ
-10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,71,Whatman,of 20% KOH soaked in a fold of No. 1 Whatman,TO_READ
+10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,7,American Negroes,lytic anaemia in 10% of American Negroes and the,EXTRACTED
+10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,69,Krebs; Ringer,50%o) and sufficient Krebs-Ringer phosphate buffer,EXTRACTED
+10665_267092.txt,10665/267092,1964,Deficiency of glucose-6-phosphate dehydrogenase (G-6-PD) in Nigeria*,71,Whatman,of 20% KOH soaked in a fold of No. 1 Whatman,EXTRACTED
 10665_348406.txt,10665/348406,1991,"Forty-first Regional Committee for Europe: Lisbon, 10 - 14 September 1991: health of Europ",190,Births,countries as well. Births out of wedlock account for as many as 40% of all,NO_CARRIER_TERM
 10665_348406.txt,10665/348406,1991,"Forty-first Regional Committee for Europe: Lisbon, 10 - 14 September 1991: health of Europ",539,Region,"period (27 countries containing 60% of the Region's population), life",NO_CARRIER_TERM
 10665_348406.txt,10665/348406,1991,"Forty-first Regional Committee for Europe: Lisbon, 10 - 14 September 1991: health of Europ",542,Region,average representing almost the entire Region (99.6% of the population) was,NO_CARRIER_TERM

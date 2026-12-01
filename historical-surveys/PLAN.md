@@ -120,9 +120,10 @@ time. Each band finishes with an extraction report before the next opens.
 
 | band | what it covers | state |
 |---|---|---|
-| before 2000 | WHO IRIS OCR documents, journal surveys, theses, print compilations | **extracting** |
+| before 2000 | WHO IRIS OCR documents, journal surveys, theses, print compilations | **closed 2026-12-01**: the 957-line backlog is resolved with 0 left to read, 22 lines in extracted tables, 79 secondary leads, 856 with no carrier term |
 | 2000-2010 | national programme reports, early web databases, screening evaluations | queued |
 | 2010-2020 | registry publications, open-data releases, systematic reviews with tables | queued |
 
 The pre-2000 band is the one that cannot be reached through modern indexing, which is why it runs first.
+
 
