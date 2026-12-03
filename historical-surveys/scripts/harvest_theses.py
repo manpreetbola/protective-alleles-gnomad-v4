@@ -116,6 +116,7 @@ def main():
     ap.add_argument("--groups", nargs="+", default=["HLA", "THALASS", "SICKLE", "FAVISME"],
                     choices=sorted(GROUPS))
     ap.add_argument("--corpus", default=None, help="where the OCR text goes")
+    ap.add_argument("--out", default=None, help="queue csv name, default thesis_candidates.csv")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
 
@@ -132,7 +133,7 @@ def main():
         recs = [r for r in ex.map(lambda r: measure(r, corpus), list(items.values())) if r]
     print(f"harvested {len(recs)} of {len(items)} in {time.time() - t0:.0f}s")
 
-    out = os.path.join(here, "..", "queues", "thesis_candidates.csv")
+    out = os.path.join(here, "..", "queues", args.out or "thesis_candidates.csv")
     out = os.path.normpath(out)
     with open(out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS)
