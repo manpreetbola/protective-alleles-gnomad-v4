@@ -29,16 +29,22 @@ denominator in `data/`.
 
 | country | atlas rows | ledger G6PD rows |
 |---|---:|---:|
-| Nepal | 0 | 15 |
-| Lao PDR | 0 | 36 |
-| Thailand | 0 | 22 |
-| Malaysia | 0 | 30 |
+| Nepal | **0** | 15 |
+| Lao PDR | 1 | 36 |
+| Thailand | 20 | 22 |
+| Malaysia | 12 | 30 |
 | Ethiopia | 6 | 21 |
 | Oman | 3 | 12 |
 | Bulgaria | 1 | 12 |
 
-Five of those countries have **no G6PD rows in the atlas at all**. That is the cleanest contribution available
-and it needs no new entity, only a male-denominator rework where the source allows it.
+**Corrected 2026-12-02: an earlier version of this table said five of those countries had no atlas rows, which
+was wrong.** The counts as printed above are the right ones and they come from the atlas file itself, 1,749 rows
+across 100 countries. Only **Nepal** has none. For Laos, Thailand, Malaysia, Ethiopia, Oman and Bulgaria the
+contribution is depth at finer resolution than the layer carries, not a first appearance.
+
+That distinction matters for how the contribution is argued. A country with zero rows is a gap that can be
+stated in one sentence. A country with twenty rows and no district structure is an argument about resolution,
+which is the ledger's strongest evidence anyway.
 
 **3. The method reproduces what the atlas already has, which validates it.** The Sardinian audit found 43 of 52
 Siniscalco villages already in the layer, and every atlas row citing that paper accounted for by Table 1. A
@@ -73,9 +79,10 @@ be re-expressed at all.
 
 ## The one thing to do next
 
-Take the five atlas-empty countries, Nepal, Lao PDR, Thailand, Malaysia and Ethiopia, and build the male-denominator
-G6PD rows for each where the source prints them. That is a bounded set, it needs no new entity, and it is the
-only claim in this document that can land in the atlas as it stands.
+Assemble the **male-denominator** G6PD rows, which are the only ones already on the atlas's own terms. That set
+is built and written to `data/atlas_submission_g6pd_male.csv`: **38 rows**, from Laos (18), Ethiopia (10), Saudi
+Arabia (5), India (4) and Nepal (1). It needs no new entity, no reinterpretation and no rework, and Nepal is the
+one country in it with no atlas rows at all.
 
 Everything else waits on the thalassaemia entity or on more papers, and both of those are decisions rather than
 tasks.
