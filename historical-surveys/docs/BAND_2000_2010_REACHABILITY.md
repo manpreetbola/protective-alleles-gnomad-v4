@@ -79,3 +79,26 @@ Bulletin review, which is dead although `modell-almanac.net` survives.
 The band is not a corpus waiting to be OCR'd. It is a handful of open papers with real tables, one image-only
 report with the best country coverage, and a long tail of paywalled programme evaluations. Seven sources above
 could yield rows. That is a smaller band than 2000-2010 sounds, and it is the honest size of it.
+
+## The WHO-TIF 2008 report: what was taken and what was left
+
+Extracted to `data/who_tif_2008_se_asia.csv`, 21 rows:
+
+- **Viet Nam**, printed page 75: a 12,928-person ethnic-group survey, HbE from 44.7 per cent in the S'Tieng to
+  0 in the Dao, beta-thalassaemia from 9.3 per cent in the Dao to 0 in the Rac Lay. The lowland Kinh carry HbE
+  at 4.0 per cent where highland groups carry it at 25 to 45, which is the contrast a national average
+  destroys.
+- **Hong Kong SAR**, page 75: alpha-zero 2.2, alpha-plus 2.3, beta 3.5 per cent.
+- **Singapore**, page 76: 1,635 unrelated individuals, alpha 2.92, beta 0.93, HbE 0.64 per cent.
+
+**Not extracted, and why.** Page 76 carries a country table headed "Thalassaemia in Southeast Asia and South
+China" with ranges for alpha, beta, HbE and HbS by country: Cambodia, Guangxi 15/5, Hong Kong 2.2/3.6, Taiwan
+4/1.3, Indonesia 6-16/3-10/1-25, Laos, Malaysia 16/4.5/0.8-3.4, Myanmar 0.5-3.4/6-48, the Philippines,
+Singapore 2.92/0.93/0.64, Thailand 20-30/3.9/10-50, Viet Nam 2.5/1.5. It is the presenter's compilation of other
+papers' figures with no denominators and no sources, so it is an index of what to chase rather than data. The
+countries in it that the band has not yet covered are Indonesia, Malaysia, Myanmar, the Philippines, Cambodia,
+Laos, Taiwan and Guangxi.
+
+**One disagreement inside the report:** page 75 gives Hong Kong beta-thalassaemia at 3.5 per cent and page 76
+gives 3.6. Both are recorded where they appear; the report does not say which slide is later or what study
+each comes from.
