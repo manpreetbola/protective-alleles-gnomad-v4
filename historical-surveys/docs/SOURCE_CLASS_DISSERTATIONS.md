@@ -99,6 +99,42 @@ Two standard-error cells sit under a pen annotation. The digit was recovered by
 recomputing the standard error from the counts; the csv records the recomputed value and
 the notes column says which cell it is. No digit was guessed from the scan.
 
+## The second extraction, verified
+
+`scripts/extract_bienzle_1985_liberia.py` reads Table 6 from `IA41547201_0072`,
+*Beta-Thalassaemie und Sichelzell/Beta-Thalassaemie in Liberia (Westafrika)*, inaugural
+dissertation, 1985, printed page 27, PDF page index 30.
+
+Output: `data/liberia_1985_tribes.csv`, 12 rows, one per Liberian tribe, with n examined,
+the five printed genotype percentages, the carrier counts derived from n and the
+percentage, and the residual percentage the five columns leave unaccounted.
+
+Four checks, all independent of each other, all pass:
+
+- the twelve tribe sizes sum to **1,578**, the total the text states for the study
+- the derived heterozygote counts sum to **140 of 1,578 = 8.87 per cent**, and the text
+  states **8.9 per cent**
+- the homozygous beta-thalassaemia counts sum to **3**, and the text states the syndrome
+  occurred *dreimal*
+- the S/beta-thalassaemia counts sum to **4**, and the text states *viermal*
+
+This is the table the campaign wanted. Liberia was not in the ledger for 1970-1999, and
+the thesis reports more than a frequency: it reports a **significant negative Spearman rank
+correlation between the A/beta-thal frequency and the Hb AS frequency across the twelve
+tribes, p<0.05**. Two malaria-protective alleles trading off inside one country is the
+subject of this repository, measured by someone in 1985 and never indexed anywhere.
+
+## One refusal, and why it is in here
+
+`IA41538111_0018`, *Le Favisme en Corse*, 1969, is the obvious next source for
+`phenotype:g6pd-deficiency`. It is a refusal. The thesis reviews G6PD frequencies worldwide
+and reports family cases, and its own text states that **no statistic has been carried out
+on the deficiency in Corsica**. It has no denominator to give, and reading a page of it for
+a number would have meant quoting somebody else's country as if it were Corsica.
+
+A source class is not a source. The count of 4 favism theses is a count of candidates, and
+one of the four is a review.
+
 ## Routes that are blocked, measured
 
 These are recorded so a later session does not spend an hour rediscovering them.
