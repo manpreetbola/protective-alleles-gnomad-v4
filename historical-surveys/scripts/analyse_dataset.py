@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""analyse_dataset: what the ledger actually holds, after the extraction passes.
+
+Run this after every extraction round. It answers four questions and nothing else:
+
+1. How many rows, by phenotype, by country, and by whether a denominator is present.
+2. Which rows can support a frequency and which cannot, because a percentage without a denominator is a
+   statement about a place but not a measurement of it.
+3. Which rows are G6PD deficiency, the phenotype the atlas already has an entity for, and which are
+   beta-thalassaemia trait or HbE, the phenotypes it has no entity for.
+4. Where the rows come from, so a single paper cannot be mistaken for a literature.
+
+It writes `docs/BAND_ANALYSIS.md` and prints the same numbers.
+"""
+from __future__ import annotations
+
+import collections
+import csv
+import glob
+import pathlib
+
+HERE = pathlib.Path(__file__).resolve().parent
+DATA = HERE.parent / "data"
+OUT = HERE.parent / "docs" / "BAND_ANALYSIS.md"
+
+SKIP = {"era_backlog.csv"}
+CARRIER_PHENOTYPES = {
+    "beta-thalassaemia trait", "thalassaemia trait", "G6PD deficiency", "sickle-cell trait",
+    "HbE trait", "alpha-thalassaemia", "alpha-thalassaemia (alpha-zero)", "alpha-thalassaemia (alpha-plus)",
+    "delta-beta thalassaemia or HPFH", "HbD Punjab", "G6PD deficiency with beta-thalassaemia trait",
+}
+
+
+def load() -> list[dict]:
+    rows = []
+    for path in sorted(glob.glob(str(DATA / "*.csv"))):
+        name = pathlib.Path(path).name
+        if name in SKIP or "backup" in name:
+            continue
+        with open(path, encoding="utf-8", newline="") as handle:
+            for row in csv.DictReader(handle):
+                row["_file"] = name
+                rows.append(row)
+    return rows
+
+
+def number(row: dict, *keys: str) -> float | None:
+    for key in keys:
+        value = (row.get(key) or "").strip()
+        if value:
+            try:
+                return float(value.replace(",", ""))
+            except ValueError:
+                continue
+    return None
+
+
+def phenotype(row: dict) -> str:
+    return (row.get("phenotype") or row.get("measure") or "").strip()
+
+
+def main() -> int:
+    rows = load()
+    carriers = [r for r in rows if phenotype(r) in CARRIER_PHENOTYPES]
+    others = [r for r in rows if r not in carriers]
+
+    print(f"rows loaded           {len(rows)}")
+    print(f"carrier phenotypes    {len(carriers)}")
+    print(f"other rows            {len(others)}  (leads, model inputs, non-carrier measures)")
+    print()
+
+    by_phenotype = collections.Counter(phenotype(r) for r in carriers)
+    print("by phenotype:")
+    for name, count in by_phenotype.most_common():
+        print(f"  {count:>4}  {name}")
+    print()
+
+    by_country = collections.Counter((r.get("country") or "?").strip() for r in carriers)
+    print(f"by country ({len(by_country)} countries):")
+    for name, count in by_country.most_common():
+        print(f"  {count:>4}  {name}")
+    print()
+
+    with_denominator = [r for r in carriers if number(r, "n_examined") and number(r, "n_examined") > 0]
+    with_count = [r for r in with_denominator if number(r, "n_affected") is not None]
+    pct_only = [r for r in carriers if not (number(r, "n_examined") and number(r, "n_examined") > 0)]
+    print("what each row can support:")
+    print(f"  {len(with_denominator):>4}  carry a denominator")
+    print(f"  {len(with_count):>4}  carry a denominator and an affected count")
+    print(f"  {len(pct_only):>4}  carry a percentage only, no denominator")
+    print()
+
+    by_source = collections.Counter(r["_file"] for r in carriers)
+    print("by source file:")
+    for name, count in by_source.most_common():
+        print(f"  {count:>4}  {name}")
+    print()
+
+    g6pd = [r for r in carriers if "G6PD" in phenotype(r)]
+    thal = [r for r in carriers if "thalassaemia" in phenotype(r).lower() and "G6PD" not in phenotype(r)]
+    hbe = [r for r in carriers if "HbE" in phenotype(r)]
+    print("by atlas relevance:")
+    print(f"  {len(g6pd):>4}  G6PD deficiency, an entity the atlas already has")
+    print(f"  {len(thal):>4}  beta or alpha thalassaemia, no atlas entity exists")
+    print(f"  {len(hbe):>4}  HbE trait, no atlas entity exists")
+    print()
+
+    valid = [r for r in with_denominator if number(r, "pct_printed", "pct_derived") is not None]
+    big = [r for r in valid if (number(r, "n_examined") or 0) >= 500]
+    print("size of the evidence:")
+    print(f"  {len(valid):>4}  have a denominator and a percentage")
+    print(f"  {len(big):>4}  of those have 500 or more examined")
+    print(f"  {sum(int(number(r, 'n_examined') or 0) for r in with_denominator):>6}  people examined in total, "
+          "summing every row and therefore double counting printed totals")
+    print()
+
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    lines = [
+        "# The ledger, analysed",
+        "",
+        f"Generated by `scripts/analyse_dataset.py` on the data on disk. **{len(rows)} rows in total, "
+        f"{len(carriers)} of them carrier frequencies.**",
+        "",
+        "## By phenotype",
+        "",
+        "| rows | phenotype |",
+        "|---:|---|",
+    ]
+    for name, count in by_phenotype.most_common():
+        lines.append(f"| {count} | {name} |")
+    lines += ["", "## By country", "", "| rows | country |", "|---:|---|"]
+    for name, count in by_country.most_common():
+        lines.append(f"| {count} | {name} |")
+    lines += [
+        "",
+        "## What each row can support",
+        "",
+        "| rows | state |",
+        "|---:|---|",
+        f"| {len(with_denominator)} | carry a denominator |",
+        f"| {len(with_count)} | carry a denominator and an affected count |",
+        f"| {len(pct_only)} | carry a percentage only, no denominator |",
+        "",
+        "A percentage with no denominator is still a place-level statement about a population, but it cannot "
+        "be turned into an allele count and it cannot be checked against the paper's own arithmetic. Those "
+        "rows are recorded and they are labelled.",
+        "",
+        "## By atlas relevance",
+        "",
+        "| rows | phenotype group |",
+        "|---:|---|",
+        f"| {len(g6pd)} | G6PD deficiency, the atlas already has `phenotype:g6pd-deficiency` |",
+        f"| {len(thal)} | thalassaemia trait, no atlas entity exists |",
+        f"| {len(hbe)} | HbE trait, no atlas entity exists |",
+        "",
+        "## Where the rows come from",
+        "",
+        "| rows | source file |",
+        "|---:|---|",
+    ]
+    for name, count in by_source.most_common():
+        lines.append(f"| {count} | {name} |")
+    lines += [
+        "",
+        "## The honest reading",
+        "",
+        f"{len(carriers)} carrier rows from {len(by_source)} files, over {len(by_country)} countries. "
+        f"{len(big)} of them rest on 500 or more people examined. The rest are smaller strata and should be "
+        "read as such.",
+        "",
+        "A single paper can dominate a country. India's rows come largely from one 2010 school screening and "
+        "one 2010 village study, so an Indian national figure computed from this ledger would be a figure "
+        "about those two studies, not about India.",
+    ]
+    OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"written to {OUT}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
