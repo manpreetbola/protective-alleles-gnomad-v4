@@ -64,3 +64,30 @@ papers do not print. So the honest state is:
 Do not present any G6PD row as new until its denominator is male. The atlas will reject a both-sex denominator
 as a different measurement, and it would be right to. The thalassaemia rows have no such problem: they are new
 by construction and they only need an entity, not a re-derivation.
+
+---
+
+# Correction, added the same day: the Gelpi question is three papers, not one
+
+After the analysis above was written, the atlas's Saudi rows were read in full rather than counted. There are
+**nine** of them, and they cite **two different Gelpi papers**:
+
+| atlas citation | rows | males | deficient |
+|---|---:|---:|---:|
+| Gelpi 1965, *Blood* 25:486-493 | 1 | 104 | 25 |
+| Gelpi 1967, *J Pediatr* 71(1):138-146 | 8 | 349 | 109 |
+
+The paper this ledger extracted is a **third** one: Gelpi 1967, *Bull Wld Hlth Org* 37(4):539-546, the
+cross-sectional survey of 329 males and 350 females across Qatif, Hasa, the Eastern and Western Provinces.
+
+**So the earlier statement that the atlas has one Bulgarian-style Gelpi row was wrong, and this is the correct
+version:** the atlas holds nine Saudi rows from two Gelpi papers, and does not hold the Bull WHO survey at all.
+
+That does not settle the overlap, and it would be wrong to record the ten Bull WHO rows as new on that basis.
+Same author, same year, same country, same oases, and the *J Pediatr* paper is about Saudi Arab **children**
+(PMID 4951179). The Bull WHO survey's subjects are described only as subjects, and the 1967 *J Pediatr* sample
+could easily be the same children reported under a different design.
+
+**The next action is therefore a comparison, not an extraction:** open PMID 4951179 and check whether its
+villages and sample sizes any of the Bull WHO localities. Until that is done, the only defensible label on the
+ten Saudi rows is `new relative to the atlas layer as it stands, subject to a same-author overlap check`.
