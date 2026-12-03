@@ -27,6 +27,20 @@ DATA = HERE.parent / "data"
 ATLAS = pathlib.Path(r"C:\Users\Bola\vault\genomeos\genomeos-upstream\data\raw\map_g6pd_surveys.csv")
 
 
+COUNTRY_ALIAS = {
+    "TH": "Thailand",
+    "Lao PDR": "Lao People's Democratic Republic",
+    "Viet Nam": "Vietnam",
+    "USA": "United States of America",
+    "UK": "United Kingdom",
+}
+
+
+def normalise(country: str) -> str:
+    country = (country or "").strip()
+    return COUNTRY_ALIAS.get(country, country)
+
+
 def load_ledger() -> list[dict]:
     rows = []
     for path in sorted(glob.glob(str(DATA / "*.csv"))):
@@ -72,7 +86,7 @@ def main() -> int:
     unmatched = []
     no_count = []
     for row in ledger:
-        country = (row.get("country") or "").strip()
+        country = normalise(row.get("country"))
         n = integer(row, "n_examined")
         d = integer(row, "n_affected")
         if n is None or d is None:

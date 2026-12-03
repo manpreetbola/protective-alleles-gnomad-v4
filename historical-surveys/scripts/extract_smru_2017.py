@@ -78,7 +78,7 @@ VERIFICATION = (
     "(Table 4) and 12,427 for G6PD screening (Table 2)"
 )
 
-COUNTRY = "TH"
+COUNTRY = "Thailand"
 YEAR = 2017
 
 POP = (
