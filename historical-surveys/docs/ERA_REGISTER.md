@@ -6,7 +6,7 @@ band table in PLAN.md, because the two had drifted.
 | era | rows | countries | files | what it is |
 |---|---:|---:|---:|---|
 | 1800-1924 | 0 | 0 | none | origins: where the quantitative record starts; plus 13 origin records in `pre1925_origins.json` |
-| 1925-1949 | 6 | 1 | surveys.csv (5), sources.csv (1) | early journal surveys, the pre-antibiotic literature |
+| 1925-1949 | 10 | 2 | surveys.csv (5), mustakallio_1937_finland_abo.csv (4), sources.csv (1) | early journal surveys, the pre-antibiotic literature |
 | 1950-1969 | 158 | 10 | siniscalco_1966_sardinia.csv (97), surveys.csv (30), sources.csv (14) | the WHO Bulletin years and the big national surveys |
 | 1970-1989 | 72 | 9 | tzschoppe_1975_mainz_hla.csv (21), liberia_1985_tribes.csv (12), tzoneva_1980_bulgaria.csv (12) | national programmes, the first screening evaluations |
 | 1990-1999 | 4 | 3 | emro_india_1970_1999.csv (2), greece_1970_1999.csv (2) | early web databases, registry papers |

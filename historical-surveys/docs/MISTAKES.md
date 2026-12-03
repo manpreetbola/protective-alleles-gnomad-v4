@@ -113,3 +113,19 @@ None of those rows are extracted data. One of them is a 1960 dissertation about 
 only files that carry extracted rows with a `row_id` and a source belong in `data/`. `register_eras.py`
 was right; the file was in the wrong place. Register recomputed after the move: 1970-1989 stands at 71
 rows, which is the 38 plus the 21 Tzschoppe rows and the 12 Liberia rows.
+
+## 2026-12-02 — a sideways table read as if it were upright
+
+Mustakallio 1937 prints Tabelle XXXV rotated ninety degrees on the page. The first read was taken
+from the page as rendered, and it produced an impossible table: A2 larger than the A total, a row of
+counts that did not sum to its own total, and percentages that belonged to a different column than the
+one they were read under. Every number in that first read looked like a number.
+
+**Changed:** a table that is printed sideways is rotated before it is read, and the render is checked
+against the row totals before any cell is recorded. Here the eight group columns sum to the row total
+in all four rows, which is what proved the column order, because the printed header alone does not
+distinguish A not subdivided from A2. A serological cross-check settled it: the A2 share of subtyped A
+came out between 18 and 26 per cent, which is where ABO serology puts it.
+
+The general form: a column order is part of the evidence, not part of the presentation. Fix it with
+arithmetic against a printed total before reading values down it.
