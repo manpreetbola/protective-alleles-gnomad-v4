@@ -1,4 +1,4 @@
-﻿# The archive campaign: plan, state and next steps
+# The archive campaign: plan, state and next steps
 
 This file is the durable plan. It is updated as work happens, and every update is committed. A session
 that starts cold reads this file, then `docs/RESEARCH_LOG.md`, and knows exactly where the work stands.
@@ -69,13 +69,13 @@ own Gold Coast surveys among the Ewe and Ga.
 
 - `tools/ocrscan` and `tools/memstate` are Rust, no dependencies, built with `cargo build --release`.
 - `tools/backlogrank` is the ranking engine, Rust, no dependencies. It is the live tool.
-- **Build on Windows and run on Windows.** Verified 2026-12-01 00:46 with a fresh unsigned release build from
-  both the repo path and the vault path.
-- **The execution gate exists and did not reproduce.** At 00:09 the same class of new binary was refused:
-  "An Application Control policy has blocked this file", CodeIntegrity 3077, policy `0283ac0f`, and a Rust
-  DLL through `ctypes` was refused with `WinError 4551`. Twenty minutes later the same binaries ran with Smart
-  App Control still `VerifiedAndReputablePolicyState = 1` and no policy event in the log. **The cause of the
-  block lifting is not established, and signing is not it: the binaries that run are `NotSigned`.**
+- **The execution gate is intermittent.** 2026-12-01 00:46: a fresh unsigned release build ran natively from
+  both the repo path and the vault path. 2026-12-02 20:41: `backlogrank.exe` and `ocrscan.exe` were refused with
+  "An Application Control policy has blocked this file", and only the older `memstate.exe` still ran. Same
+  binaries, opposite result, a day apart. Signing is not the variable: a self-signed certificate ran, and the
+  unsigned builds later also ran.
+- **Use the WSL musl build for anything that has to run.** It worked while native was blocked. `cargo build
+  --release` on Windows still compiles fine; the problem is only execution.
 - **So the rule is: try native, and if a fresh build is refused, wait and retry before changing the approach.**
   Do not rewrite a tool in another language on the strength of one block; that is what happened here and it
   cost an hour.

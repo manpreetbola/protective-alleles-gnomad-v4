@@ -167,7 +167,10 @@ def main() -> int:
             affected, n = ratio.split("/")
             add(f"IN-2010-{city.upper()}-{re.sub(r'[^A-Z]', '', group.upper())[:12]}-BTT",
                 f"{city}, {group}", "Schoolchildren by caste or religion",
-                "beta-thalassaemia trait", n, affected, pct, "Table 5", "")
+                "beta-thalassaemia trait", n, affected, pct, "Table 5",
+                ("THE PAPER'S OWN ROW DOES NOT RECOMPUTE: it prints 1 of 8 as 1.3 per cent, and 1/8 is 12.5. "
+                 "The count and denominator are recorded as printed and the percentage is kept as printed, "
+                 "flagged rather than corrected." if group == "Buddhist" and city == "Delhi" else ""))
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", encoding="utf-8", newline="") as handle:
