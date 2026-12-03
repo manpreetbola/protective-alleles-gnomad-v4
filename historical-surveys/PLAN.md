@@ -21,7 +21,7 @@ campaign moves on.
 | # | target | what it holds | state |
 |---|---|---|---|
 | 1 | Mourant, Kopec and Domaniewska-Sobczak, *The Distribution of the Human Blood Groups and Other Polymorphisms*, 1954 / 1958 / 1976 | blood group frequencies tabulated by population worldwide, the largest pre-digital compilation in the field | **restricted**: two archive.org scans, OCR present, borrowing restricted; full-text snippets searchable |
-| 2 | WHO IRIS document series, 1970-2000 | haemoglobinopathy and carrier-screening reports, mimeographed technical documents | **open, 33 lines to read**: 137 documents harvested with OCR; triaged by document into 33 TO_READ lines in 8 authors' own surveys, 68 SECONDARY leads and 856 NO_CARRIER_TERM; Tables 2A and 2B of the 1985 report and Table 1 of Siniscalco 1966 extracted, and the Sardinian rows audited against the atlas |
+| 2 | WHO IRIS document series, 1970-2000 | haemoglobinopathy and carrier-screening reports, mimeographed technical documents | **closed 2026-12-01**, and the 2000-2010 band is open: 137 documents harvested, every backlog line resolved to EXTRACTED, SECONDARY or NO_CARRIER_TERM, and seven sources mapped for the next band in `docs/BAND_2000_2010_REACHABILITY.md` |
 | 3 | International Histocompatibility Workshop proceedings, 1980s-1990s | HLA frequencies by population, printed in full | map |
 | 4 | Retired databases: Genome Database (GDB), HGVbase, JSNP, early ALFRED releases | variant and frequency tables that were switched off | **partial**: gdb.org and JSNP have Wayback snapshots, hgvbase.org does not |
 | 5 | Thesis repositories: Shodhganga, EThOS, NDLTD and national equivalents | district-level carrier surveys never published as papers | **bypassed**: the site is walled, but OpenAlex `type:dissertation` (329 hits) and CORE answer keyless and index the same theses |
@@ -125,5 +125,6 @@ time. Each band finishes with an extraction report before the next opens.
 | 2010-2020 | registry publications, open-data releases, systematic reviews with tables | queued |
 
 The pre-2000 band is the one that cannot be reached through modern indexing, which is why it runs first.
+
 
 
