@@ -132,7 +132,7 @@ def main():
         recs = [r for r in ex.map(lambda r: measure(r, corpus), list(items.values())) if r]
     print(f"harvested {len(recs)} of {len(items)} in {time.time() - t0:.0f}s")
 
-    out = os.path.join(here, "..", "data", "thesis_candidates.csv")
+    out = os.path.join(here, "..", "queues", "thesis_candidates.csv")
     out = os.path.normpath(out)
     with open(out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS)

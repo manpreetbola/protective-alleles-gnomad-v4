@@ -167,7 +167,7 @@ each reported **zero**. **120 of 120 downloaded, in 12 seconds on a warm cache a
 seconds cold**, 16.0 MB in total, into `research/corpus/theses/`. The texts stay on disk so
 a table can be re-read without a second download.
 
-The queue is `data/thesis_candidates.csv`, 120 rows, one per item, carrying character count,
+The queue is `queues/thesis_candidates.csv`, 120 rows, one per item, carrying character count,
 count of lines with a percentage sign, count of table captions, count of frequency words,
 count of denominator words and a crude score. The score is not a verdict; it is an ordering
 for reading. It puts a 1960 thalassotherapy dissertation at the top because that book prints

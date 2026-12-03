@@ -101,3 +101,15 @@ claim the proposal makes.
 **The rule this restores:** a number that cannot be reproduced by running something is a memory, not a
 measurement, and a script nobody has executed in a while is a file, not a tool. `python -m py_compile` catches
 this class in one second and had not been run on this directory.
+
+## 2026-12-02 — a work queue that counted itself as data
+
+The reading queue for the dissertation class was written to `data/thesis_candidates.csv`, and
+`register_eras.py` walks every csv in `data/` and counts rows by era. It took the queue at face value:
+1800-1924 went from 0 to 3, 1950-1969 from 158 to 189, 1970-1989 from 38 to 146, 1990-1999 from 4 to 8.
+None of those rows are extracted data. One of them is a 1960 dissertation about seawater therapy.
+
+**Changed:** a queue is not data. Candidate lists, harvest output and triage files go in `queues/`, and
+only files that carry extracted rows with a `row_id` and a source belong in `data/`. `register_eras.py`
+was right; the file was in the wrong place. Register recomputed after the move: 1970-1989 stands at 71
+rows, which is the 38 plus the 21 Tzschoppe rows and the 12 Liberia rows.
