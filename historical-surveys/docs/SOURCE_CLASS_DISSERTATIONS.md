@@ -10,8 +10,11 @@ archive.org holds **415,754 items** in `collection:(theses-and-dissertations)`, 
 a digitisation programme that filmed European medical and science dissertations, largely
 German and French, from the 1880s to the 1990s.
 
-None of them are lending-restricted. Each item carries `_djvu.txt` and `_djvu.xml` with
-`private` unset, and `https://archive.org/download/<id>/<id>_djvu.txt` returns 200.
+Across the whole collection **2,888 of the 415,754 items are lending-restricted**, 0.7 per
+cent, and inside the Leiden subset 50 of 237,350. Every item returned by the HLA,
+thalassaemia, sickle and favism searches below is unrestricted: all four searches returned
+**zero** restricted items. For those, `_djvu.txt` and `_djvu.xml` carry no `private` flag
+and `https://archive.org/download/<id>/<id>_djvu.txt` returns 200.
 
 ```powershell
 # the whole route, three calls
