@@ -82,3 +82,22 @@ property it was supposed to differ in.
 only a control once the difference it is meant to carry has been confirmed on the control itself.
 The re-run used a gutenberg item with no `access-restricted-item` and returned 200 with JSON, which
 is what made the 403 on the restricted volumes mean something.
+
+## 7. A script that did not run, and the number quoted from it anyway (2026-12-02)
+
+`scripts/ascertainment_test.py` had two module-level strings before its `from __future__ import annotations`,
+which Python rejects. The file had been syntactically load-bearing for weeks without ever executing, and the
+eta-squared figures it produces (0.583 for sampling frame against 0.462 for country) were quoted in the proposal
+and in conversation from an earlier run over 39 rows.
+
+The script was repaired by deleting the stray first docstring. It then printed, on the current 35 rows:
+
+    sampling_frame   eta2 = 0.551   p = 0.0008
+    country          eta2 = 0.415   p = 0.0078
+
+and on the thalassaemia rows alone, `country` at 0.729 against `frame` at 0.718, which is the opposite of the
+claim the proposal makes.
+
+**The rule this restores:** a number that cannot be reproduced by running something is a memory, not a
+measurement, and a script nobody has executed in a while is a file, not a tool. `python -m py_compile` catches
+this class in one second and had not been run on this directory.

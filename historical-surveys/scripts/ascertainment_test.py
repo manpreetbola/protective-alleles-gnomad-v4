@@ -1,4 +1,3 @@
-"""Reproduce the ascertainment test. Reads ../data/surveys.csv and prints the table."""
 """Apply the research-proof-engine to the ascertainment claim.
 
 CLAIM: across the historical haemoglobinopathy survey rows, the sampling frame explains a larger share of
