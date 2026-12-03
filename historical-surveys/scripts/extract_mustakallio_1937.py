@@ -131,7 +131,22 @@ def main():
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
         for x in recs:
-            w.writerow({k: x.get(k, "") for k in fields})
+            out_row = {
+                "row_id": x["row_id"], "country": x["country"], "place": x["place"],
+                "population": x["population"], "language_group": x["language_group"],
+                "year": x["year"],
+                "n_examined": x["n"], "n_O": x["o"], "n_A1": x["a1"],
+                "n_A_unsubdivided": x["au"], "n_A2": x["a2"], "n_B": x["b"],
+                "n_A1B": x["ab1"], "n_AB": x["ab"], "n_A2B": x["ab2"],
+                "n_A_total": x["a_total"], "n_AB_total": x["ab_total"],
+                "pct_O_printed": x["po"], "pct_A_printed": x["pa"],
+                "pct_B_printed": x["pb"], "pct_AB_printed": x["pab"],
+                "p_O": x["p"], "q_B": x["q"], "r_O": x["r"],
+                "source": x["source"], "page": x["page"], "link": x["link"],
+                "language": x["language"], "verification": x["verification"],
+                "sampling_frame": x["sampling_frame"], "notes": x["notes"],
+            }
+            w.writerow(out_row)
     print(f"\nwrote {out} with {len(recs)} rows")
 
     if failures:
