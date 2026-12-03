@@ -8,16 +8,14 @@ band table in PLAN.md, because the two had drifted.
 | 1800-1924 | 0 | 0 | none | origins: where the quantitative record starts; plus 13 origin records in `pre1925_origins.json` |
 | 1925-1949 | 6 | 1 | surveys.csv (5), sources.csv (1) | early journal surveys, the pre-antibiotic literature |
 | 1950-1969 | 158 | 10 | siniscalco_1966_sardinia.csv (97), surveys.csv (30), sources.csv (14) | the WHO Bulletin years and the big national surveys |
-| 1970-1989 | 12 | 1 | tzoneva_1980_bulgaria.csv (12) | national programmes, the first screening evaluations |
-| 1990-1999 | 0 | 0 | none | early web databases, registry papers |
+| 1970-1989 | 38 | 6 | tzoneva_1980_bulgaria.csv (12), thailand_1970_1999.csv (10), iran_1970_1999.csv (5) | national programmes, the first screening evaluations |
+| 1990-1999 | 4 | 3 | emro_india_1970_1999.csv (2), greece_1970_1999.csv (2) | early web databases, registry papers |
 | 2000-2009 | 236 | 8 | icmr_2012_india_cities.csv (134), alriyami_2001_oman.csv (38), dehshal_2013_iran_provinces.csv (29) | national programme reports and screening evaluations |
 | 2010-2019 | 331 | 8 | smru_2017_border.csv (77), madan_2010_india.csv (73), lao_2019_villages.csv (36) | registry publications, open-data releases |
 | 2020-2029 | 16 | 2 | nepal_2020_districts.csv (15), modern_verified.csv (1) | the current decade |
 | unknown | 48 | 11 | who_1985_beta_heterozygotes.csv, leads.csv, who_1985_alpha_heterozygotes.csv | no parseable year |
 
 ## Which eras are thin or empty
-
-**Eras with no carrier rows at all: 1990-1999.**
 
 The origins era holds no carrier frequencies by design: it is the record of where quantitative human variation data begins, 13 entries from 1892 to 1923, kept in `pre1925_origins.json` and described in `docs/ORIGINS_1800-1925.md`. Counting those as rows would overstate the ledger.
 
