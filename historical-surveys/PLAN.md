@@ -1,4 +1,4 @@
-# The archive campaign: plan, state and next steps
+﻿# The archive campaign: plan, state and next steps
 
 This file is the durable plan. It is updated as work happens, and every update is committed. A session
 that starts cold reads this file, then `docs/RESEARCH_LOG.md`, and knows exactly where the work stands.
@@ -52,25 +52,18 @@ written from memory at the end of a session.
 Edington and Lehmann, "Sickle-cell Trait and Malaria in Africa", *Bulletin of the World Health
 Organization* 1956, p. 837 (handle 10665/265748). Read in full from the WHO OCR text bundle, 19,024
 characters. It is a discussion piece, not a survey: four numeric statements, no carrier-frequency table.
-It does name the papers to chase next â€” Raper's Kampala examination of over 2,000 people, and Edington's
+It does name the papers to chase next Ã¢â‚¬â€ Raper's Kampala examination of over 2,000 people, and Edington's
 own Gold Coast surveys among the Ewe and Ga.
 
 ## The next three steps, which are always written down
 
-1. **Read the eight primary documents' tables, not their queued lines.** The pre-2000 tail is 33 `TO_READ`
-   lines in eight authors' own surveys: Siniscalco 1966 (11), Angastiniotis on Cyprus (6), Sangani and
-   Sukumaran Bombay (4), Kruatrachue Thailand 1969 (4), G6PD in relation to altitude 1980 (3), Edozien Nigeria
-   1964 (3), Kruatrachue 1970 (1), G6PD in Saudi Arabia 1967 (1). The line queue points into a document; the
-   row source is the document's table. In a primary paper the percentage-bearing lines are usually methods
-   and discussion, so reading down the line list is the wrong instrument.
-2. **Then open the 2000-2010 band by measuring it, not by guessing.** Its sources are national programme
-   reports, early web databases and screening evaluations. Map reachability for each before any extraction,
-   the same way target 2 was mapped, and file the backlog with its state before reading a single table.
-3. **The thalassaemia proposal stays in `drafts/`** until the row count from primary papers is large enough
-   to be worth a maintainer's time. The 45 Siniscalco rows are the start of that count, not the case for it.
-
-When a target finishes, the next unopened target becomes the work. When all seven are mapped, the map is
-re-ranked by yield and the campaign continues down the list.
+1. **Bring the 14 Gelpi male rows onto the atlas convention** and check them again, because those are the only
+   G6PD rows in the ledger that can meet the atlas on equal terms. If they do not match, Saudi Arabia gains
+   measured G6PD rows for an entity the atlas already supports.
+2. **Open the 2010-2020 band** by measuring it before extracting, the same way 2000-2010 was opened: a
+   reachability map first, then the extraction.
+3. **The thalassaemia proposal stays in `drafts/`** until the row count justifies it. 168 thalassaemia and 14
+   HbE rows from eight papers is the start of the case, not the case.
 
 ## Tooling, and how a new binary gets to run
 
@@ -125,6 +118,7 @@ time. Each band finishes with an extraction report before the next opens.
 | 2010-2020 | registry publications, open-data releases, systematic reviews with tables | queued |
 
 The pre-2000 band is the one that cannot be reached through modern indexing, which is why it runs first.
+
 
 
 
