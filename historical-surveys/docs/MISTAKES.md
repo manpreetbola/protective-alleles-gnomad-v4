@@ -69,3 +69,16 @@ column above it. With that reading all four figures reproduce exactly.
 that the columns were read on the right axis is the paper's own summary figures. When a paper states a
 frequency, arithmetic against it is free and it catches a wrong column immediately. Our own arithmetic was
 self-consistent on the wrong column and would never have caught it alone.
+
+## 2026-12-02 — a control test that could not fail
+
+Testing whether archive.org search-inside is blocked by a lending restriction, the first control
+items were picked with `NOT collection:(inlibrary)`, and the filter did not do what it looked like
+it did: both controls came back `access-restricted-item: true`. Both returned 403, and those two
+403s were briefly read as evidence. They were evidence of nothing, because the control shared the
+property it was supposed to differ in.
+
+**Changed:** before reading a control's result, check the control's own status field. A control is
+only a control once the difference it is meant to carry has been confirmed on the control itself.
+The re-run used a gutenberg item with no `access-restricted-item` and returned 200 with JSON, which
+is what made the 403 on the restricted volumes mean something.
