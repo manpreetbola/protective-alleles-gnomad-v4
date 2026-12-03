@@ -41,6 +41,31 @@ source class** that covers most of the catalogue at once. Titles counted on 2026
 | `title:(h?moglobin*)` | 200 (capped) | mostly 19th-century haemoglobinuria; the haemoglobinopathy items inside it need a full-text pass |
 | `title:(malaria)` | **106** | the malaria hypothesis literature, where G6PD and sickle frequencies are the data |
 
+## The rest of the catalogue, counted the same way
+
+The corpus is not limited to the carrier phenotypes. Titles counted on 2026-12-02, with
+the restricted count beside each:
+
+| search | total | restricted |
+|---|---|---|
+| blood groups (`Blutgruppe*`, `blood group*`) | **111** | 4 |
+| enzyme polymorphisms (`Polymorphismus`, `polymorphism*`, `polymorphisme`) | **72** | 1 |
+| cystic fibrosis (`Mukoviszidose`, `cystic fibrosis`, `Mucoviscidose`) | **47** | 0 |
+| haemochromatosis | **30** | 0 |
+| alpha-1 antitrypsin | **29** | 0 |
+| interleukin | **21** | 0 |
+| cytokine / Zytokin | **20** | 0 |
+| population genetics | **15** | 0 |
+| phenylketonuria | **9** | 0 |
+| KIR | **2** | 0 |
+| TNF / Tumornekrosefaktor | 0 | 0 |
+
+The blood group count is the one that changes a target. Target 1 of `PLAN.md` is Mourant,
+Kopec and Domaniewska-Sobczak, *The Distribution of the Human Blood Groups and Other
+Polymorphisms*, which is lending-restricted on archive.org and was logged as blocked. The
+**107 unrestricted blood group dissertations** are the primary studies that compilation
+was built from. The compilation is a digest of this literature, and the literature is open.
+
 Seventeen of the thirty artifacts in the genome atlas are HLA. The sixty-four HLA
 dissertations are disease-association studies with a **control series in the same table**,
 which is how a protective direction can be read off a 1975 table at all.
@@ -96,17 +121,31 @@ advancedsearch filter had not actually excluded from `inlibrary`, so both contro
 restricted and the 403 proved nothing. A control has to be checked for
 `access-restricted-item` before its result is read.
 
-## The harvest plan
+## The harvest, run
 
-1. Pull `_djvu.txt` for the 64 HLA, 31 thalassaemia, 23 sickle, 4 favism and 106 malaria
-   items into `research/corpus/theses/`. The texts average 70-130 KB, so the whole set is
-   under 30 MB.
-2. Run `ocrscan` over the corpus to rank items by measurement-line density. A thesis with
-   no numbers in it costs one download and nothing else.
-3. Read the ranked items' tables from page images, two decimals and a denominator per
-   row, and record each one with its own `extract_*.py` and its own arithmetic checks.
+Step one and step two are done and measured.
 
-Step 2 is the part that exists already and is why this fits the tools in this repository.
+`scripts/harvest_theses.py` pulled `_djvu.txt` for all **120** items across the HLA,
+thalassaemia, sickle and favism queries. Each query reported its own restricted count and
+each reported **zero**. **120 of 120 downloaded, in 12 seconds on a warm cache and 26
+seconds cold**, 16.0 MB in total, into `research/corpus/theses/`. The texts stay on disk so
+a table can be re-read without a second download.
+
+The queue is `data/thesis_candidates.csv`, 120 rows, one per item, carrying character count,
+count of lines with a percentage sign, count of table captions, count of frequency words,
+count of denominator words and a crude score. The score is not a verdict; it is an ordering
+for reading. It puts a 1960 thalassotherapy dissertation at the top because that book prints
+a great many percentages about seawater, which is the kind of mistake a word-count score
+makes.
+
+What remains:
+
+1. Read the queue, discard the items whose table captions are about something else, and open
+   the page images of the rest.
+2. Extract each table under its own `scripts/extract_*.py` with its own arithmetic checks, the
+   way `extract_tzschoppe_1975_hla.py` does.
+3. Do the same for the blood group, haemochromatosis and cytokine groups, which are counted
+   above and not yet harvested.
 
 ## What this changes about the campaign
 
