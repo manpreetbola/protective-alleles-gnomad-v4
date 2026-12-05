@@ -61,6 +61,18 @@ DESCRIPTOR = re.compile(
 SUFFIX = re.compile(r"\s+(district|governorate|province|prefecture|county|city|municipality|region)$",
                     re.IGNORECASE)
 
+#: Classes and types a population can legitimately occupy. A car rental, a substation and a motorway
+#: entrance all answered a place-name query, and every one of them would have entered as a coordinate.
+PLACE_CATEGORIES = {"place", "boundary", "natural"}
+PLACE_TYPES = {"administrative", "city", "town", "village", "hamlet", "suburb", "quarter",
+               "neighbourhood", "locality", "region", "island", "islet", "county", "state",
+               "province", "municipality", "district", "country", "archipelago", "city_district"}
+
+
+def is_place(hit: dict) -> bool:
+    return hit.get("category") in PLACE_CATEGORIES and hit.get("type") in PLACE_TYPES
+
+
 POPULATION_COLUMNS = ["population_id", "lat", "lon", "uncertainty_radius_km", "location_type",
                       "provenance", "biocultural_notice", "registry_version"]
 AUDIT_COLUMNS = ["population_id", "place", "country", "query", "status", "reason", "display_name",
@@ -100,7 +112,7 @@ def call(query: str, cache: dict) -> dict | None:
         "display_name": hit.get("display_name", ""),
         "boundingbox": hit.get("boundingbox"),
         "type": hit.get("type", ""),
-        "class": hit.get("class", ""),
+        "category": hit.get("category", ""),
     }
     return cache[query]
 
@@ -145,6 +157,11 @@ def main() -> int:
         population_id = f"lit-{slug(country)}-{slug(place)}"
         base = {"population_id": population_id, "place": place, "country": country}
 
+        if place.count(",") >= 3 or ":" in place:
+            audit.append({**base, "query": "", "status": "refused",
+                          "reason": "names a list of places, so it is not a point",
+                          "display_name": "", "bounding_box": "", "lat": "", "lon": "", "radius_km": ""})
+            continue
         if AGGREGATE.search(place):
             audit.append({**base, "query": "", "status": "refused",
                           "reason": "covers several places, so it is not a point",
@@ -156,7 +173,8 @@ def main() -> int:
         for core, is_parent in cores(place):
             for query in (f"{core}, {country}", core):
                 candidate = call(query, cache)
-                if candidate and candidate.get("boundingbox") and (box is None or inside(candidate, box)):
+                if (candidate and candidate.get("boundingbox") and is_place(candidate)
+                        and (box is None or inside(candidate, box))):
                     hit, used, parent = candidate, query, is_parent
                     break
             if hit:

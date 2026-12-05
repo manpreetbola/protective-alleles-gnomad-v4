@@ -1,5 +1,5 @@
 population_id,place,country,query,status,reason,display_name,bounding_box,lat,lon,radius_km
-lit-iraq-akre-district-dohuk-governorate,"Akre district, Dohuk governorate",Iraq,"Akre, Iraq",hit,,"Akre, Shawanm, تاخێ بەروشکا باشوور, دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.8473101|36.8489760|43.0341804|43.0350068,36.8481,43.0346,10.0
+lit-iraq-akre-district-dohuk-governorate,"Akre district, Dohuk governorate",Iraq,"Dohuk, Iraq",hit,,"دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.6942598|37.0142598|42.8324528|43.1524528,36.8543,42.9925,22.7
 lit-cyprus-alithinou-troodos-mountains,"Alithinou, Troodos mountains",Cyprus,"Alithinou, Cyprus",hit,,"Αληθινού, Alithinou, Σύμπλεγμα Κοινοτήτων Μαδαρής-Παπούτσας, Επαρχία Λευκωσίας, Κύπρος, 4860, Κύπρος - Kıbrıs",34.9266500|34.9666500|33.0090095|33.0490095,34.9466,33.0290,10.0
 lit-china-all-guangdong-guangdong-province,"All Guangdong, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
 lit-india-all-six-cities,All six cities,India,,refused,"covers several places, so it is not a point",,,,,
@@ -7,7 +7,7 @@ lit-iraq-baghdad-sheikh-omar-maternity-care-centre-centra,"Baghdad (Sheikh Omar 
 lit-india-bangalore,Bangalore,India,"Bangalore, India",hit,,"Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",12.8334905|13.1426196|77.4598797|77.7840639,12.9768,77.5901,24.5
 lit-iraq-bardarash-district-dohuk-governorate,"Bardarash district, Dohuk governorate",Iraq,"Bardarash, Iraq",hit,,"بەردەڕەش, ناحية مرکز قضاء بردرش, قضاء بردرش, محافظة نینوى, 40021, العراق",36.4626998|36.5426998|43.5489075|43.6289075,36.5027,43.5889,10.0
 lit-italy-cagliari-and-oristano-provinces-southern-sardini,"Cagliari and Oristano provinces, southern Sardinia",Italy,,refused,"covers several places, so it is not a point",,,,,
-lit-iraq-central-dohuk-district-dohuk-governorate,"Central Dohuk district, Dohuk governorate",Iraq,"Central Dohuk, Iraq",hit,,"محل اشتي وايرمن كهربائي وتبريد سيارات, Terozh, تاخێ پێشانگەهـ, دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.8430986|36.8431986|43.0357887|43.0358887,36.8431,43.0358,10.0
+lit-iraq-central-dohuk-district-dohuk-governorate,"Central Dohuk district, Dohuk governorate",Iraq,Central Dohuk,hit,,"دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.6942598|37.0142598|42.8324528|43.1524528,36.8543,42.9925,22.7
 lit-india-chandnimal-village-sundargarh-district-orissa,"Chandnimal village, Sundargarh district, Orissa",India,"Sundargarh, India",hit,,"Sundargarh, Odisha, India",21.5898658|22.5319420|83.5350501|85.3774166,22.0605,83.9359,108.2
 lit-china-chaozhou-guangdong-province,"Chaozhou, Guangdong Province",China,"Chaozhou, China",hit,,"潮州市, 广东省, 中国",23.4275751|24.2357618|116.3637500|117.2221356,23.6566,116.6204,62.5
 lit-cyprus-cyprus-military-hospital-and-random-adults,Cyprus (military hospital and random adults),Cyprus,"Cyprus, Cyprus",hit,,"Κύπρος - Kıbrıs, Κύπρος, Κύπρος - Kıbrıs",34.5624034|35.6959501|32.2692130|34.5885402,35.1294,33.2298,122.6
@@ -72,10 +72,10 @@ lit-india-latagaon-village-sundargarh-district-orissa,"Latagaon village, Sundarg
 lit-italy-lecce-puglia,"Lecce, Puglia",Italy,"Lecce, Italy",hit,,"Lecce, Puglia, Italia",39.7895944|40.5148674|17.7624640|18.5205121,40.1522,18.2261,51.5
 lit-cyprus-limassol,Limassol,Cyprus,"Limassol, Cyprus",hit,,"Λεμεσός, Δήμος Λεμεσού, Επαρχία Λεμεσού, Κύπρος, 3085, Κύπρος - Kıbrıs",34.5252901|34.8452901|32.8732657|33.1932657,34.6853,33.0333,23.0
 lit-india-ludhiana,Ludhiana,India,"Ludhiana, India",hit,,"Ludhiana, Ludhiana (West) Tahsil, Ludhiana, Punjab, 141001, India",30.7490157|31.0690157|75.6916010|76.0116010,30.9090,75.8516,23.4
-lit-malaysia-malaysia,Malaysia,Malaysia,"Malaysia, Malaysia",hit,,"Hewlett-Packard Malaysia Manufacturing Sdn Bhd, Persiaran Cassia Selatan 2, Taman Perindustrian Batu Kawan, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14110, Malaysia",5.2254441|5.2277146|100.4492642|100.4516625,5.2266,100.4505,10.0
+lit-malaysia-malaysia,Malaysia,Malaysia,Malaysia,hit,,Malaysia,0.8538205|8.3801468|98.7365109|119.4699634,4.5694,102.2657,1220.7
 lit-china-maoming-guangdong-province,"Maoming, Guangdong Province",China,"Maoming, China",hit,,"茂名市, 广东省, 中国",21.0338525|22.7070498|110.3210574|111.6782647,21.6657,110.9210,116.2
 lit-china-meizhou-guangdong-province,"Meizhou, Guangdong Province",China,"Meizhou, China",hit,,"梅州市, 广东省, 中国",23.3761763|24.9407118|115.3115968|116.9349306,24.2918,116.1171,119.6
-lit-turkey-mersin-area,Mersin area,Turkey,Mersin area,hit,,"Göksu Deltası Doğal Sit Alanı, Mersin, Akdeniz Bölgesi, Türkiye",36.2232899|36.3414610|33.9155849|34.0875204,36.2833,33.9861,10.1
+lit-turkey-mersin-area,Mersin area,Turkey,Mersin area,refused,no gazetteer hit inside the stated country,,,,,
 lit-china-mountain-area-total-guangdong-province,"Mountain Area total, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
 lit-india-mumbai,Mumbai,India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
 lit-india-mumbai-75-schools,"Mumbai, 75 schools",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
@@ -116,17 +116,17 @@ lit-china-shantou-guangdong-province,"Shantou, Guangdong Province",China,"Shanto
 lit-china-shanwei-guangdong-province,"Shanwei, Guangdong Province",China,"Shanwei, China",hit,,"汕尾市, 广东省, 中国",22.2114844|23.4754062|115.1088790|116.3867798,23.0124,115.5100,95.9
 lit-china-shaoguan-guangdong-province,"Shaoguan, Guangdong Province",China,"Shaoguan, China",hit,,"韶关市, 广东省, 中国",23.8898882|25.5200005|112.8466287|114.7446871,24.8309,113.8155,131.7
 lit-china-shenzhen-guangdong-province,"Shenzhen, Guangdong Province",China,"Shenzhen, China",hit,,"深圳市, 广东省, 中国",21.8213642|23.0165340|113.6805151|115.3890648,22.5446,114.0545,109.9
-lit-italy-sicily-palermo-agrigento-caltanissetta-siracusa-,"Sicily: Palermo, Agrigento, Caltanissetta, Siracusa, Catania, Messina",Italy,"Sicily: Palermo, Italy",hit,,"Italy Car Rent, Via Don Antonino Cataldo, Parco degli Ulivi, Carini, Palermo, Sicilia, 90044, Italia",38.1559412|38.1565481|13.2020078|13.2028624,38.1562,13.2024,10.0
-lit-iraq-sumel-district-dohuk-governorate,"Sumel district, Dohuk governorate",Iraq,"Sumel, Iraq",hit,,"Sumel Substation, مسێریک, ناحیەی ناوەندەکەی قەزای سێمێل, قەزای سێمێل, پارێزگای دھۆک, هەرێمی کوردستان, العراق",36.8670154|36.8682220|42.8282123|42.8305934,36.8676,42.8294,10.0
+lit-italy-sicily-palermo-agrigento-caltanissetta-siracusa-,"Sicily: Palermo, Agrigento, Caltanissetta, Siracusa, Catania, Messina",Italy,,refused,"names a list of places, so it is not a point",,,,,
+lit-iraq-sumel-district-dohuk-governorate,"Sumel district, Dohuk governorate",Iraq,"Dohuk, Iraq",hit,,"دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.6942598|37.0142598|42.8324528|43.1524528,36.8543,42.9925,22.7
 lit-india-sundargarh-district-orissa-all-kharia,"Sundargarh district, Orissa (All Kharia)",India,"Sundargarh, India",hit,,"Sundargarh, Odisha, India",21.5898658|22.5319420|83.5350501|85.3774166,22.0605,83.9359,108.2
 lit-india-sundargarh-district-orissa-dudh-kharia,"Sundargarh district, Orissa (Dudh Kharia)",India,"Sundargarh, India",hit,,"Sundargarh, Odisha, India",21.5898658|22.5319420|83.5350501|85.3774166,22.0605,83.9359,108.2
 lit-iraq-total-district-dohuk-governorate,"Total district, Dohuk governorate",Iraq,,refused,"covers several places, so it is not a point",,,,,
 lit-india-vadodara,Vadodara,India,"Vadodara, India",hit,,"Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",22.1373142|22.4573142|73.0342567|73.3542567,22.2973,73.1943,24.2
 lit-china-west-area-total-guangdong-province,"West Area total, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
-lit-greece-western-thrace-greece,"Western Thrace, Greece",Greece,"Western Thrace, Greece",hit,,"Δυτική Είσοδος Θεσσαλονίκης, Καλοχώρι, Δημοτική Ενότητα Εχέδωρου, Δήμος Δέλτα, Μητροπολιτική Ενότητα Θεσσαλονίκης, Περιφέρεια Κεντρικής Μακεδονίας, Αποκεντρωμένη Διοίκηση Μακεδονίας - Θράκης, 570 09, Ελλάς",40.6530931|40.6536839|22.8415037|22.8483305,40.6534,22.8449,10.0
+lit-greece-western-thrace-greece,"Western Thrace, Greece",Greece,Greece,hit,,Ελλάς,34.7188863|41.7488889|19.1127535|29.6838100,38.9954,21.9877,603.8
 lit-china-yangjiang-guangdong-province,"Yangjiang, Guangdong Province",China,"Yangjiang, China",hit,,"阳江市, 广东省, 529500, 中国",20.1561922|22.6926974|111.2780289|112.3648708,22.0958,111.7831,151.6
 lit-china-yunfu-guangdong-province,"Yunfu, Guangdong Province",China,"Yunfu, China",hit,,"云浮市, 广东省, 中国",22.3672547|23.3308167|111.0527339|112.5167102,22.8547,111.8079,92.0
-lit-iraq-zakho-district-dohuk-governorate,"Zakho district, Dohuk governorate",Iraq,"Zakho, Iraq",hit,,"Zaxo, ناحیەی ناوەندەکەی قەزای زاخۆ, قەزای زاخۆ, پارێزگای دھۆک, هەرێمی کوردستان, العراق",37.1294726|37.1780627|42.5891154|42.7386739,37.1434,42.6823,10.0
+lit-iraq-zakho-district-dohuk-governorate,"Zakho district, Dohuk governorate",Iraq,"Dohuk, Iraq",hit,,"دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.6942598|37.0142598|42.8324528|43.1524528,36.8543,42.9925,22.7
 lit-china-zhanjiang-guangdong-province,"Zhanjiang, Guangdong Province",China,"Zhanjiang, China",hit,,"湛江市, 广东省, 中国",20.1198055|21.9581212|109.3917274|112.0515250,21.2737,110.3548,171.4
 lit-china-zhaoqing-guangdong-province,"Zhaoqing, Guangdong Province",China,"Zhaoqing, China",hit,,"肇庆市, 广东省, 中国",22.7724090|24.3922150|111.3568124|112.8834885,23.0502,112.4604,118.8
 lit-china-zhongshan-guangdong-province,"Zhongshan, Guangdong Province",China,"Zhongshan, China",hit,,"中山市, 广东省, 中国",22.2057427|22.7761183|113.1515284|113.7500787,22.5197,113.3872,44.1
