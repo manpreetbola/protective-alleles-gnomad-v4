@@ -1,19 +1,19 @@
 population_id,place,country,query,status,reason,display_name,bounding_box,lat,lon,radius_km
-lit-iraq-akre-district-dohuk-governorate,"Akre district, Dohuk governorate",Iraq,"Akre district, Iraq",hit,,"قضاء عقرة, محافظة نینوى, العراق",36.5317974|37.0518674|43.6042593|44.3040763,36.7911,43.8585,42.4
+lit-iraq-akre-district-dohuk-governorate,"Akre district, Dohuk governorate",Iraq,"Akre, Iraq",hit,,"Akre, Shawanm, تاخێ بەروشکا باشوور, دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.8473101|36.8489760|43.0341804|43.0350068,36.8481,43.0346,10.0
 lit-cyprus-alithinou-troodos-mountains,"Alithinou, Troodos mountains",Cyprus,"Alithinou, Cyprus",hit,,"Αληθινού, Alithinou, Σύμπλεγμα Κοινοτήτων Μαδαρής-Παπούτσας, Επαρχία Λευκωσίας, Κύπρος, 4860, Κύπρος - Kıbrıs",34.9266500|34.9666500|33.0090095|33.0490095,34.9466,33.0290,10.0
-lit-china-all-guangdong-guangdong-province,"All Guangdong, Guangdong Province",China,,refused,"names a survey or several places, not one location",,,,,
-lit-india-all-six-cities,All six cities,India,,refused,"names a survey or several places, not one location",,,,,
-lit-iraq-baghdad-sheikh-omar-maternity-care-centre-centra,"Baghdad (Sheikh Omar Maternity Care Centre, central Baghdad)",Iraq,"Baghdad (Sheikh Omar Maternity Care Centre, Iraq",refused,no gazetteer hit inside the stated country,,,,,
+lit-china-all-guangdong-guangdong-province,"All Guangdong, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
+lit-india-all-six-cities,All six cities,India,,refused,"covers several places, so it is not a point",,,,,
+lit-iraq-baghdad-sheikh-omar-maternity-care-centre-centra,"Baghdad (Sheikh Omar Maternity Care Centre, central Baghdad)",Iraq,"Baghdad, Iraq",hit,,"بغداد, بلدية المنطقة الخضراء, قضاء الزوراء, محافظة بغداد, العراق",33.1797569|33.4868251|44.1846152|44.5699963,33.3062,44.3872,24.7
 lit-india-bangalore,Bangalore,India,"Bangalore, India",hit,,"Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",12.8334905|13.1426196|77.4598797|77.7840639,12.9768,77.5901,24.5
-lit-iraq-bardarash-district-dohuk-governorate,"Bardarash district, Dohuk governorate",Iraq,"Bardarash district, Iraq",hit,,"قضاء بردرش, محافظة نینوى, العراق",36.1653323|36.6773106|43.4340607|43.9072960,36.4203,43.6612,35.4
-lit-italy-cagliari-and-oristano-provinces-southern-sardini,"Cagliari and Oristano provinces, southern Sardinia",Italy,"Cagliari and Oristano provinces, Italy",refused,no gazetteer hit inside the stated country,,,,,
-lit-iraq-central-dohuk-district-dohuk-governorate,"Central Dohuk district, Dohuk governorate",Iraq,"Central Dohuk district, Iraq",hit,,"محل اشتي وايرمن كهربائي وتبريد سيارات, Terozh, تاخێ پێشانگەهـ, دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.8430986|36.8431986|43.0357887|43.0358887,36.8431,43.0358,10.0
-lit-india-chandnimal-village-sundargarh-district-orissa,"Chandnimal village, Sundargarh district, Orissa",India,"Chandnimal village, India",refused,no gazetteer hit inside the stated country,,,,,
+lit-iraq-bardarash-district-dohuk-governorate,"Bardarash district, Dohuk governorate",Iraq,"Bardarash, Iraq",hit,,"بەردەڕەش, ناحية مرکز قضاء بردرش, قضاء بردرش, محافظة نینوى, 40021, العراق",36.4626998|36.5426998|43.5489075|43.6289075,36.5027,43.5889,10.0
+lit-italy-cagliari-and-oristano-provinces-southern-sardini,"Cagliari and Oristano provinces, southern Sardinia",Italy,,refused,"covers several places, so it is not a point",,,,,
+lit-iraq-central-dohuk-district-dohuk-governorate,"Central Dohuk district, Dohuk governorate",Iraq,"Central Dohuk, Iraq",hit,,"محل اشتي وايرمن كهربائي وتبريد سيارات, Terozh, تاخێ پێشانگەهـ, دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.8430986|36.8431986|43.0357887|43.0358887,36.8431,43.0358,10.0
+lit-india-chandnimal-village-sundargarh-district-orissa,"Chandnimal village, Sundargarh district, Orissa",India,"Sundargarh, India",hit,,"Sundargarh, Odisha, India",21.5898658|22.5319420|83.5350501|85.3774166,22.0605,83.9359,108.2
 lit-china-chaozhou-guangdong-province,"Chaozhou, Guangdong Province",China,"Chaozhou, China",hit,,"潮州市, 广东省, 中国",23.4275751|24.2357618|116.3637500|117.2221356,23.6566,116.6204,62.5
-lit-cyprus-cyprus-military-hospital-and-random-adults,Cyprus (military hospital and random adults),Cyprus,,refused,"names a survey or several places, not one location",,,,,
-lit-cyprus-cyprus-island-wide-national-guard-recruits-of-gr,"Cyprus, island-wide (National Guard recruits of Greek origin)",Cyprus,,refused,"names a survey or several places, not one location",,,,,
+lit-cyprus-cyprus-military-hospital-and-random-adults,Cyprus (military hospital and random adults),Cyprus,"Cyprus, Cyprus",hit,,"Κύπρος - Kıbrıs, Κύπρος, Κύπρος - Kıbrıs",34.5624034|35.6959501|32.2692130|34.5885402,35.1294,33.2298,122.6
+lit-cyprus-cyprus-island-wide-national-guard-recruits-of-gr,"Cyprus, island-wide (National Guard recruits of Greek origin)",Cyprus,"Cyprus, Cyprus",hit,,"Κύπρος - Kıbrıs, Κύπρος, Κύπρος - Kıbrıs",34.5624034|35.6959501|32.2692130|34.5885402,35.1294,33.2298,122.6
 lit-india-delhi,Delhi,India,"Delhi, India",hit,,"Delhi, Old Delhi, Delhi, India",28.4046285|28.8834464|76.8388351|77.3453379,28.6665,77.2170,36.3
-lit-india-delhi-11-schools,"Delhi, 11 schools",India,,refused,"names a survey or several places, not one location",,,,,
+lit-india-delhi-11-schools,"Delhi, 11 schools",India,"Delhi, India",hit,,"Delhi, Old Delhi, Delhi, India",28.4046285|28.8834464|76.8388351|77.3453379,28.6665,77.2170,36.3
 lit-india-delhi-artisan,"Delhi, Artisan",India,"Delhi, India",hit,,"Delhi, Old Delhi, Delhi, India",28.4046285|28.8834464|76.8388351|77.3453379,28.6665,77.2170,36.3
 lit-india-delhi-baniya,"Delhi, Baniya",India,"Delhi, India",hit,,"Delhi, Old Delhi, Delhi, India",28.4046285|28.8834464|76.8388351|77.3453379,28.6665,77.2170,36.3
 lit-india-delhi-bhandari,"Delhi, Bhandari",India,"Delhi, India",hit,,"Delhi, Old Delhi, Delhi, India",28.4046285|28.8834464|76.8388351|77.3453379,28.6665,77.2170,36.3
@@ -54,16 +54,16 @@ lit-india-delhi-family-origin-tamil-nadu,"Delhi, family origin Tamil Nadu",India
 lit-india-delhi-family-origin-uttar-pradesh,"Delhi, family origin Uttar Pradesh",India,"Delhi, India",hit,,"Delhi, Old Delhi, Delhi, India",28.4046285|28.8834464|76.8388351|77.3453379,28.6665,77.2170,36.3
 lit-india-dibrugarh,Dibrugarh,India,"Dibrugarh, India",hit,,"Dibrugarh, Dibrugarh East, Dibrugarh, Assam, 786001, India",27.3244597|27.6444597|94.7419447|95.0619447,27.4845,94.9019,23.7
 lit-china-dongguan-guangdong-province,"Dongguan, Guangdong Province",China,"Dongguan, China",hit,,"东莞市, 广东省, 中国",22.6564988|23.1449285|113.5158919|114.2554700,23.0184,113.7452,46.5
-lit-china-east-area-total-guangdong-province,"East Area total, Guangdong Province",China,"East Area total, China",refused,no gazetteer hit inside the stated country,,,,,
+lit-china-east-area-total-guangdong-province,"East Area total, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
 lit-italy-ferrara-po-delta,"Ferrara, Po delta",Italy,"Ferrara, Italy",hit,,"Ferrara, Emilia-Romagna, Italia",44.5466121|44.9869430|11.2346755|12.3989637,44.7668,11.8279,52.0
 lit-italy-fiano-romano-province-of-rome,"Fiano Romano, province of Rome",Italy,"Fiano Romano, Italy",hit,,"Fiano Romano, Roma Capitale, Lazio, 00065, Italia",42.1186193|42.1998826|12.5498521|12.6397211,42.1719,12.5927,10.0
 lit-china-foshan-guangdong-province,"Foshan, Guangdong Province",China,"Foshan, China",hit,,"佛山市, 南海区, 广东省, 中国",22.6452239|23.5761930|112.3854945|113.3879656,23.0240,113.1160,72.7
-lit-greece-greece-nationwide-recruit-sample,Greece (nationwide recruit sample),Greece,"Greece (nationwide recruit sample), Greece",refused,no gazetteer hit inside the stated country,,,,,
+lit-greece-greece-nationwide-recruit-sample,Greece (nationwide recruit sample),Greece,Greece,hit,,Ελλάς,34.7188863|41.7488889|19.1127535|29.6838100,38.9954,21.9877,603.8
 lit-china-guangzhou-guangdong-province,"Guangzhou, Guangdong Province",China,"Guangzhou, China",hit,,"广州市, 广东省, 中国",22.5607978|23.9356989|112.9523727|114.0552990,23.1288,113.2590,94.8
-lit-china-hainan-province-19-cities-and-counties,"Hainan province, 19 cities and counties",China,,refused,"names a survey or several places, not one location",,,,,
+lit-china-hainan-province-19-cities-and-counties,"Hainan province, 19 cities and counties",China,"Hainan, China",hit,,"海南省, 中国",8.6650385|20.2879618|108.3882286|118.0551487,19.2000,109.6000,828.2
 lit-china-heyuan-guangdong-province,"Heyuan, Guangdong Province",China,"Heyuan, China",hit,,"河源市, 广东省, 517000, 中国",23.1671814|24.7960547|114.2362046|115.5884456,24.1015,115.0578,113.5
 lit-china-huizhou-guangdong-province,"Huizhou, Guangdong Province",China,"Huizhou, China",hit,,"惠州市, 广东省, 中国",21.9499855|23.9630834|113.8080517|115.4215540,23.1125,114.4127,138.9
-lit-iraq-imadia-district-dohuk-governorate,"Imadia district, Dohuk governorate",Iraq,"Imadia district, Iraq",refused,no gazetteer hit inside the stated country,,,,,
+lit-iraq-imadia-district-dohuk-governorate,"Imadia district, Dohuk governorate",Iraq,"Dohuk, Iraq",hit,,"دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق",36.6942598|37.0142598|42.8324528|43.1524528,36.8543,42.9925,22.7
 lit-china-jiangmen-guangdong-province,"Jiangmen, Guangdong Province",China,"Jiangmen, China",hit,,"江门市, 广东省, 中国",21.0322802|22.8595041|111.9983250|113.2574658,22.5817,113.0761,120.4
 lit-china-jieyang-guangdong-province,"Jieyang, Guangdong Province",China,"Jieyang, China",hit,,"揭阳市, 广东省, 中国",22.6628601|23.7780839|115.6019880|116.8054174,23.5532,116.3680,87.2
 lit-greece-karditsa-south-western-thessaly,"Karditsa, south-western Thessaly",Greece,"Karditsa, Greece",hit,,"Καρδίτσα, Δήμος Καρδίτσας, Περιφερειακή Ενότητα Καρδίτσας, Περιφέρεια Θεσσαλίας, Αποκεντρωμένη Διοίκηση Θεσσαλίας - Στερεάς Ελλάδος, 431 00, Ελλάς",39.2049796|39.5249796|21.7635760|22.0835760,39.3650,21.9236,22.4
@@ -76,9 +76,9 @@ lit-malaysia-malaysia,Malaysia,Malaysia,"Malaysia, Malaysia",hit,,"Hewlett-Packa
 lit-china-maoming-guangdong-province,"Maoming, Guangdong Province",China,"Maoming, China",hit,,"茂名市, 广东省, 中国",21.0338525|22.7070498|110.3210574|111.6782647,21.6657,110.9210,116.2
 lit-china-meizhou-guangdong-province,"Meizhou, Guangdong Province",China,"Meizhou, China",hit,,"梅州市, 广东省, 中国",23.3761763|24.9407118|115.3115968|116.9349306,24.2918,116.1171,119.6
 lit-turkey-mersin-area,Mersin area,Turkey,Mersin area,hit,,"Göksu Deltası Doğal Sit Alanı, Mersin, Akdeniz Bölgesi, Türkiye",36.2232899|36.3414610|33.9155849|34.0875204,36.2833,33.9861,10.1
-lit-china-mountain-area-total-guangdong-province,"Mountain Area total, Guangdong Province",China,"Mountain Area total, China",refused,no gazetteer hit inside the stated country,,,,,
+lit-china-mountain-area-total-guangdong-province,"Mountain Area total, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
 lit-india-mumbai,Mumbai,India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
-lit-india-mumbai-75-schools,"Mumbai, 75 schools",India,,refused,"names a survey or several places, not one location",,,,,
+lit-india-mumbai-75-schools,"Mumbai, 75 schools",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
 lit-india-mumbai-artisan,"Mumbai, Artisan",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
 lit-india-mumbai-baniya,"Mumbai, Baniya",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
 lit-india-mumbai-bhandari,"Mumbai, Bhandari",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
@@ -102,31 +102,31 @@ lit-india-mumbai-scheduled-caste,"Mumbai, Scheduled Caste",India,"Mumbai, India"
 lit-india-mumbai-shiya,"Mumbai, Shiya",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
 lit-india-mumbai-sikh,"Mumbai, Sikh",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
 lit-india-mumbai-sunni,"Mumbai, Sunni",India,"Mumbai, India",hit,,"Mumbai, Mumbai Suburban District, Maharashtra, India",18.8921596|19.2694771|72.7760124|72.9817485,19.0550,72.8692,23.6
-lit-cyprus-north-cyprus-turkish-cypriot-community,North Cyprus (Turkish Cypriot community),Cyprus,"North Cyprus (Turkish Cypriot community), Cyprus",refused,no gazetteer hit inside the stated country,,,,,
-lit-jordan-north-eastern-badia-29-schools-serving-32-villag,North-eastern Badia (29 schools serving 32 villages between Al-Mafraq and Al-Safawi),Jordan,"North-eastern Badia (29 schools serving 32 villages between Al-Mafraq and Al-Safawi), Jordan",refused,no gazetteer hit inside the stated country,,,,,
-lit-italy-nuoro-province-central-sardinia,"Nuoro province, central Sardinia",Italy,"Nuoro province, Italy",hit,,"Provìntzia de Nùgoro/Provincia di Nuoro, 22, Piazza Italia, Seuna, Nùgoro/Nuoro, Nuoro, Sardigna/Sardegna, 08100, Italia",40.3234930|40.3235930|9.3313672|9.3314672,40.3235,9.3314,10.0
+lit-cyprus-north-cyprus-turkish-cypriot-community,North Cyprus (Turkish Cypriot community),Cyprus,"North Cyprus, Cyprus",hit,,"Kuzey Kıbrıs, Κύπρος - Kıbrıs",35.0030286|35.9132520|32.5103051|34.8553182,35.2245,33.6252,117.4
+lit-jordan-north-eastern-badia-29-schools-serving-32-villag,North-eastern Badia (29 schools serving 32 villages between Al-Mafraq and Al-Safawi),Jordan,North-eastern Badia,refused,no gazetteer hit inside the stated country,,,,,
+lit-italy-nuoro-province-central-sardinia,"Nuoro province, central Sardinia",Italy,"Nuoro, Italy",hit,,"Nuoro, Sardigna/Sardegna, Italia",39.8222077|40.7060029|8.6111616|9.8293196,40.2641,9.1272,71.2
 lit-oman-oman,Oman,Oman,"Oman, Oman",hit,,"عمان, ولاية سناو, محافظة شمال الشرقية, عمان",21.1700000|23.1700000|57.0000000|59.0000000,22.1700,58.0000,151.3
-lit-china-pearl-river-delta-total-guangdong-province,"Pearl River Delta total, Guangdong Province",China,"Pearl River Delta total, China",refused,no gazetteer hit inside the stated country,,,,,
+lit-china-pearl-river-delta-total-guangdong-province,"Pearl River Delta total, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
 lit-china-qingyuan-guangdong-province,"Qingyuan, Guangdong Province",China,"Qingyuan, China",hit,,"清远市, 广东省, 中国",23.4486011|25.1943209|111.9223003|113.9261650,23.6833,113.0506,140.2
 lit-india-ranpur-village-sundargarh-district-orissa,"Ranpur village, Sundargarh district, Orissa",India,"Ranpur village, India",hit,,"Ranpur, Ladpura Tehsil, Kota, Rajasthan, India",25.0181715|25.0581715|75.8103189|75.8503189,25.0382,75.8303,10.0
 lit-italy-reggio-calabria,Reggio Calabria,Italy,"Reggio Calabria, Italy",hit,,"Reggio di Calabria, Reggio Calabria, Calabria, Italia",37.9918222|38.2141230|15.6302289|15.8650427,38.1035,15.6398,16.0
 lit-italy-roma,Roma,Italy,"Roma, Italy",hit,,"Roma, Roma Capitale, Lazio, Italia",41.6556417|42.1410285|12.2344416|12.8557603,41.8933,12.4829,37.2
-lit-italy-sassari-province-northern-sardinia,"Sassari province, northern Sardinia",Italy,Sassari province,refused,no gazetteer hit inside the stated country,,,,,
+lit-italy-sassari-province-northern-sardinia,"Sassari province, northern Sardinia",Italy,"Sassari, Italy",hit,,"Tàttari/Sassari, Sardigna/Sardegna, 07100, Italia",40.6517507|40.8693010|8.1308446|8.6435988,40.7235,8.5613,24.7
 lit-china-shantou-guangdong-province,"Shantou, Guangdong Province",China,"Shantou, China",hit,,"汕头市, 广东省, 中国",22.8329423|23.6484463|116.2400438|117.5319950,23.3564,116.6776,79.9
 lit-china-shanwei-guangdong-province,"Shanwei, Guangdong Province",China,"Shanwei, China",hit,,"汕尾市, 广东省, 中国",22.2114844|23.4754062|115.1088790|116.3867798,23.0124,115.5100,95.9
 lit-china-shaoguan-guangdong-province,"Shaoguan, Guangdong Province",China,"Shaoguan, China",hit,,"韶关市, 广东省, 中国",23.8898882|25.5200005|112.8466287|114.7446871,24.8309,113.8155,131.7
 lit-china-shenzhen-guangdong-province,"Shenzhen, Guangdong Province",China,"Shenzhen, China",hit,,"深圳市, 广东省, 中国",21.8213642|23.0165340|113.6805151|115.3890648,22.5446,114.0545,109.9
 lit-italy-sicily-palermo-agrigento-caltanissetta-siracusa-,"Sicily: Palermo, Agrigento, Caltanissetta, Siracusa, Catania, Messina",Italy,"Sicily: Palermo, Italy",hit,,"Italy Car Rent, Via Don Antonino Cataldo, Parco degli Ulivi, Carini, Palermo, Sicilia, 90044, Italia",38.1559412|38.1565481|13.2020078|13.2028624,38.1562,13.2024,10.0
-lit-iraq-sumel-district-dohuk-governorate,"Sumel district, Dohuk governorate",Iraq,"Sumel district, Iraq",hit,,"Sumel Substation, مسێریک, ناحیەی ناوەندەکەی قەزای سێمێل, قەزای سێمێل, پارێزگای دھۆک, هەرێمی کوردستان, العراق",36.8670154|36.8682220|42.8282123|42.8305934,36.8676,42.8294,10.0
-lit-india-sundargarh-district-orissa-all-kharia,"Sundargarh district, Orissa (All Kharia)",India,,refused,"names a survey or several places, not one location",,,,,
-lit-india-sundargarh-district-orissa-dudh-kharia,"Sundargarh district, Orissa (Dudh Kharia)",India,"Sundargarh district, India",hit,,"Sundargarh, Odisha, India",21.5898658|22.5319420|83.5350501|85.3774166,22.0605,83.9359,108.2
-lit-iraq-total-district-dohuk-governorate,"Total district, Dohuk governorate",Iraq,"Total district, Iraq",hit,,"Total Central Company, شارع جامعة كربلاء حي الموظفين, كربلاء المقدسة, ناحية مرکز قضاء الکربلاء, قضاء کربلاء, محافظة كربلاء, 56001, العراق",32.6031987|32.6032987|44.0026287|44.0027287,32.6032,44.0027,10.0
+lit-iraq-sumel-district-dohuk-governorate,"Sumel district, Dohuk governorate",Iraq,"Sumel, Iraq",hit,,"Sumel Substation, مسێریک, ناحیەی ناوەندەکەی قەزای سێمێل, قەزای سێمێل, پارێزگای دھۆک, هەرێمی کوردستان, العراق",36.8670154|36.8682220|42.8282123|42.8305934,36.8676,42.8294,10.0
+lit-india-sundargarh-district-orissa-all-kharia,"Sundargarh district, Orissa (All Kharia)",India,"Sundargarh, India",hit,,"Sundargarh, Odisha, India",21.5898658|22.5319420|83.5350501|85.3774166,22.0605,83.9359,108.2
+lit-india-sundargarh-district-orissa-dudh-kharia,"Sundargarh district, Orissa (Dudh Kharia)",India,"Sundargarh, India",hit,,"Sundargarh, Odisha, India",21.5898658|22.5319420|83.5350501|85.3774166,22.0605,83.9359,108.2
+lit-iraq-total-district-dohuk-governorate,"Total district, Dohuk governorate",Iraq,,refused,"covers several places, so it is not a point",,,,,
 lit-india-vadodara,Vadodara,India,"Vadodara, India",hit,,"Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",22.1373142|22.4573142|73.0342567|73.3542567,22.2973,73.1943,24.2
-lit-china-west-area-total-guangdong-province,"West Area total, Guangdong Province",China,West Area total,refused,no gazetteer hit inside the stated country,,,,,
+lit-china-west-area-total-guangdong-province,"West Area total, Guangdong Province",China,,refused,"covers several places, so it is not a point",,,,,
 lit-greece-western-thrace-greece,"Western Thrace, Greece",Greece,"Western Thrace, Greece",hit,,"Δυτική Είσοδος Θεσσαλονίκης, Καλοχώρι, Δημοτική Ενότητα Εχέδωρου, Δήμος Δέλτα, Μητροπολιτική Ενότητα Θεσσαλονίκης, Περιφέρεια Κεντρικής Μακεδονίας, Αποκεντρωμένη Διοίκηση Μακεδονίας - Θράκης, 570 09, Ελλάς",40.6530931|40.6536839|22.8415037|22.8483305,40.6534,22.8449,10.0
 lit-china-yangjiang-guangdong-province,"Yangjiang, Guangdong Province",China,"Yangjiang, China",hit,,"阳江市, 广东省, 529500, 中国",20.1561922|22.6926974|111.2780289|112.3648708,22.0958,111.7831,151.6
 lit-china-yunfu-guangdong-province,"Yunfu, Guangdong Province",China,"Yunfu, China",hit,,"云浮市, 广东省, 中国",22.3672547|23.3308167|111.0527339|112.5167102,22.8547,111.8079,92.0
-lit-iraq-zakho-district-dohuk-governorate,"Zakho district, Dohuk governorate",Iraq,"Zakho district, Iraq",hit,,"قەزای زاخۆ, پارێزگای دھۆک, هەرێمی کوردستان, العراق",37.0150390|37.3806687|42.3483096|42.9727318,37.1966,42.7686,34.3
+lit-iraq-zakho-district-dohuk-governorate,"Zakho district, Dohuk governorate",Iraq,"Zakho, Iraq",hit,,"Zaxo, ناحیەی ناوەندەکەی قەزای زاخۆ, قەزای زاخۆ, پارێزگای دھۆک, هەرێمی کوردستان, العراق",37.1294726|37.1780627|42.5891154|42.7386739,37.1434,42.6823,10.0
 lit-china-zhanjiang-guangdong-province,"Zhanjiang, Guangdong Province",China,"Zhanjiang, China",hit,,"湛江市, 广东省, 中国",20.1198055|21.9581212|109.3917274|112.0515250,21.2737,110.3548,171.4
 lit-china-zhaoqing-guangdong-province,"Zhaoqing, Guangdong Province",China,"Zhaoqing, China",hit,,"肇庆市, 广东省, 中国",22.7724090|24.3922150|111.3568124|112.8834885,23.0502,112.4604,118.8
 lit-china-zhongshan-guangdong-province,"Zhongshan, Guangdong Province",China,"Zhongshan, China",hit,,"中山市, 广东省, 中国",22.2057427|22.7761183|113.1515284|113.7500787,22.5197,113.3872,44.1
