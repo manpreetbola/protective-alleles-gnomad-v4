@@ -28,7 +28,7 @@ Output:
   pilot/genomeos/geocode_cache.json                         so a re-run does not re-query Nominatim
 
 Usage:
-    python scripts/build_pilot_genomeos.py
+    python pilot/genomeos/build_pilot.py
 """
 from __future__ import annotations
 
@@ -41,7 +41,7 @@ import urllib.parse
 import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = HERE.parent.parent
 LEDGER = ROOT / "data" / "alhamdan_2017_saudi_regions.csv"
 OUT_DIR = ROOT / "pilot" / "genomeos"
 CACHE = OUT_DIR / "geocode_cache.json"
@@ -53,7 +53,12 @@ CONTRACT_COLUMNS = [
 PROVENANCE_COLUMNS = [
     "ledger_row_id", "place", "pct_printed", "carriers_printed", "carriers_derived",
     "derivation_gap", "geocode_query", "geocode_display_name", "bounding_box", "coordinate_status",
+    "radius_km", "radius_rule",
 ]
+RADIUS_RULE = (
+    "half the diagonal of the geocoded administrative bounding box, in km: "
+    "hypot((north-south)*111, (east-west)*111*cos(mid latitude)) / 2"
+)
 
 SOURCE = "Alhamdan NA et al. J Epidemiol Glob Health. 2017. PMC7386442, Table 3"
 ASSAY = "premarital screening: CBC with HbA2 and HPLC confirmation of beta-thalassaemia trait"
@@ -203,6 +208,8 @@ def main() -> int:
             "geocode_display_name": geo["display_name"],
             "bounding_box": "|".join(geo["boundingbox"]),
             "coordinate_status": "proposed_unreviewed",
+            "radius_km": radius_from_box(geo["boundingbox"]),
+            "radius_rule": RADIUS_RULE,
         })
 
     CACHE.write_text(json.dumps(cache, indent=2), encoding="utf-8")

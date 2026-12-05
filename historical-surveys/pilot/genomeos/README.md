@@ -1,6 +1,6 @@
 # genomeOS pilot: 26 Saudi carrier observations
 
-Built by `scripts/build_pilot_genomeos.py`. Nothing here is ledger data and nothing here is ingested.
+Built by `pilot/genomeos/build_pilot.py`, which lives beside what it builds. Nothing here is ledger data and nothing here is ingested.
 
 ## What it is
 
@@ -15,6 +15,7 @@ One table, both halves of the argument.
 |---|---|
 | `saudi_2011_2015_carrier_observations.csv` | the 16 contract columns and nothing else |
 | `saudi_2011_2015_provenance.csv` | per-row derivation and gazetteer trail, 12 columns |
+| `build_pilot.py` | the builder; re-runs in about 20 seconds |
 | `geocode_cache.json` | the raw Nominatim responses, so a re-run does not re-query |
 | `ISSUE_DRAFT.md` | the issue text, for Mannu to file |
 
