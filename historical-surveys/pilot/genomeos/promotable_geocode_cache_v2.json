@@ -1,0 +1,854 @@
+{
+ "China": {
+  "lat": 34.5412252,
+  "lon": 108.9237067,
+  "display_name": "\u4e2d\u56fd",
+  "boundingbox": [
+   "8.6650385",
+   "53.5608154",
+   "73.4997347",
+   "134.7734492"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Cyprus": {
+  "lat": 34.9823018,
+  "lon": 33.1451285,
+  "display_name": "\u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s",
+  "boundingbox": [
+   "34.4383706",
+   "35.9132520",
+   "32.0227581",
+   "34.8553182"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Greece": {
+  "lat": 38.9953683,
+  "lon": 21.9877132,
+  "display_name": "\u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "34.7188863",
+   "41.7488889",
+   "19.1127535",
+   "29.6838100"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "India": {
+  "lat": 22.3511148,
+  "lon": 78.6677428,
+  "display_name": "India",
+  "boundingbox": [
+   "6.5531169",
+   "35.6729307",
+   "67.9160885",
+   "97.3950905"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Iraq": {
+  "lat": 33.0955793,
+  "lon": 44.1749775,
+  "display_name": "\u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "29.0585661",
+   "37.3806687",
+   "38.7926388",
+   "49.1067706"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Italy": {
+  "lat": 42.6384261,
+  "lon": 12.674297,
+  "display_name": "Italia",
+  "boundingbox": [
+   "35.2889616",
+   "47.0921485",
+   "6.6272658",
+   "18.7844746"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Jordan": {
+  "lat": 31.1667049,
+  "lon": 36.941628,
+  "display_name": "\u0627\u0644\u0623\u0631\u062f\u0646",
+  "boundingbox": [
+   "29.1834010",
+   "33.3734350",
+   "34.8844372",
+   "39.2998604"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Malaysia": {
+  "lat": 4.5693754,
+  "lon": 102.2656823,
+  "display_name": "Malaysia",
+  "boundingbox": [
+   "0.8538205",
+   "8.3801468",
+   "98.7365109",
+   "119.4699634"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Oman": {
+  "lat": 21.0000287,
+  "lon": 57.0036901,
+  "display_name": "\u0639\u0645\u0627\u0646",
+  "boundingbox": [
+   "16.4649608",
+   "26.7026780",
+   "52.0000004",
+   "60.0545770"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Turkey": {
+  "lat": 39.294076,
+  "lon": 35.2316631,
+  "display_name": "T\u00fcrkiye",
+  "boundingbox": [
+   "35.8058974",
+   "42.2970000",
+   "25.5656305",
+   "44.8176638"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Akre district, Iraq": {
+  "lat": 36.7911123,
+  "lon": 43.8585384,
+  "display_name": "\u0642\u0636\u0627\u0621 \u0639\u0642\u0631\u0629, \u0645\u062d\u0627\u0641\u0638\u0629 \u0646\u06cc\u0646\u0648\u0649, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.5317974",
+   "37.0518674",
+   "43.6042593",
+   "44.3040763"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Alithinou, Cyprus": {
+  "lat": 34.94665,
+  "lon": 33.0290095,
+  "display_name": "\u0391\u03bb\u03b7\u03b8\u03b9\u03bd\u03bf\u03cd, Alithinou, \u03a3\u03cd\u03bc\u03c0\u03bb\u03b5\u03b3\u03bc\u03b1 \u039a\u03bf\u03b9\u03bd\u03bf\u03c4\u03ae\u03c4\u03c9\u03bd \u039c\u03b1\u03b4\u03b1\u03c1\u03ae\u03c2-\u03a0\u03b1\u03c0\u03bf\u03cd\u03c4\u03c3\u03b1\u03c2, \u0395\u03c0\u03b1\u03c1\u03c7\u03af\u03b1 \u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1\u03c2, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2, 4860, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s",
+  "boundingbox": [
+   "34.9266500",
+   "34.9666500",
+   "33.0090095",
+   "33.0490095"
+  ],
+  "type": "hamlet",
+  "class": ""
+ },
+ "Baghdad (Sheikh Omar Maternity Care Centre, Iraq": null,
+ "Baghdad (Sheikh Omar Maternity Care Centre": null,
+ "Baghdad (Sheikh Omar Maternity Care Centre, central Baghdad), Iraq": null,
+ "Bangalore, India": {
+  "lat": 12.9767936,
+  "lon": 77.590082,
+  "display_name": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+  "boundingbox": [
+   "12.8334905",
+   "13.1426196",
+   "77.4598797",
+   "77.7840639"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Bardarash district, Iraq": {
+  "lat": 36.4202921,
+  "lon": 43.6611633,
+  "display_name": "\u0642\u0636\u0627\u0621 \u0628\u0631\u062f\u0631\u0634, \u0645\u062d\u0627\u0641\u0638\u0629 \u0646\u06cc\u0646\u0648\u0649, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.1653323",
+   "36.6773106",
+   "43.4340607",
+   "43.9072960"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Cagliari and Oristano provinces, Italy": null,
+ "Cagliari and Oristano provinces": null,
+ "Cagliari and Oristano provinces, southern Sardinia, Italy": null,
+ "Central Dohuk district, Iraq": {
+  "lat": 36.8431486,
+  "lon": 43.0358387,
+  "display_name": "\u0645\u062d\u0644 \u0627\u0634\u062a\u064a \u0648\u0627\u064a\u0631\u0645\u0646 \u0643\u0647\u0631\u0628\u0627\u0626\u064a \u0648\u062a\u0628\u0631\u064a\u062f \u0633\u064a\u0627\u0631\u0627\u062a, Terozh, \u062a\u0627\u062e\u06ce \u067e\u06ce\u0634\u0627\u0646\u06af\u06d5\u0647\u0640, \u062f\u06be\u06c6\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u0643, \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u06a9, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, 42001, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8430986",
+   "36.8431986",
+   "43.0357887",
+   "43.0358887"
+  ],
+  "type": "car_repair",
+  "class": ""
+ },
+ "Chandnimal village, India": null,
+ "Chandnimal village": null,
+ "Chandnimal village, Sundargarh district, India": null,
+ "Chandnimal village, Sundargarh district, Orissa, India": null,
+ "Chaozhou, China": {
+  "lat": 23.656593,
+  "lon": 116.6204223,
+  "display_name": "\u6f6e\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.4275751",
+   "24.2357618",
+   "116.3637500",
+   "117.2221356"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Delhi, India": {
+  "lat": 28.6664535,
+  "lon": 77.2169781,
+  "display_name": "Delhi, Old Delhi, Delhi, India",
+  "boundingbox": [
+   "28.4046285",
+   "28.8834464",
+   "76.8388351",
+   "77.3453379"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Dibrugarh, India": {
+  "lat": 27.4844597,
+  "lon": 94.9019447,
+  "display_name": "Dibrugarh, Dibrugarh East, Dibrugarh, Assam, 786001, India",
+  "boundingbox": [
+   "27.3244597",
+   "27.6444597",
+   "94.7419447",
+   "95.0619447"
+  ],
+  "type": "city",
+  "class": ""
+ },
+ "Dongguan, China": {
+  "lat": 23.0183568,
+  "lon": 113.7452332,
+  "display_name": "\u4e1c\u839e\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.6564988",
+   "23.1449285",
+   "113.5158919",
+   "114.2554700"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "East Area total, China": null,
+ "East Area total": null,
+ "East Area total, Guangdong Province, China": null,
+ "Ferrara, Italy": {
+  "lat": 44.7667642,
+  "lon": 11.827939,
+  "display_name": "Ferrara, Emilia-Romagna, Italia",
+  "boundingbox": [
+   "44.5466121",
+   "44.9869430",
+   "11.2346755",
+   "12.3989637"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Fiano Romano, Italy": {
+  "lat": 42.1719129,
+  "lon": 12.5927265,
+  "display_name": "Fiano Romano, Roma Capitale, Lazio, 00065, Italia",
+  "boundingbox": [
+   "42.1186193",
+   "42.1998826",
+   "12.5498521",
+   "12.6397211"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Foshan, China": {
+  "lat": 23.0239788,
+  "lon": 113.1159558,
+  "display_name": "\u4f5b\u5c71\u5e02, \u5357\u6d77\u533a, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.6452239",
+   "23.5761930",
+   "112.3854945",
+   "113.3879656"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Greece (nationwide recruit sample), Greece": null,
+ "Greece (nationwide recruit sample)": null,
+ "Guangzhou, China": {
+  "lat": 23.1288429,
+  "lon": 113.2589581,
+  "display_name": "\u5e7f\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.5607978",
+   "23.9356989",
+   "112.9523727",
+   "114.0552990"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Heyuan, China": {
+  "lat": 24.1014769,
+  "lon": 115.0577538,
+  "display_name": "\u6cb3\u6e90\u5e02, \u5e7f\u4e1c\u7701, 517000, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.1671814",
+   "24.7960547",
+   "114.2362046",
+   "115.5884456"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Huizhou, China": {
+  "lat": 23.1125153,
+  "lon": 114.4127007,
+  "display_name": "\u60e0\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.9499855",
+   "23.9630834",
+   "113.8080517",
+   "115.4215540"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Imadia district, Iraq": null,
+ "Imadia district": null,
+ "Imadia district, Dohuk governorate, Iraq": null,
+ "Jiangmen, China": {
+  "lat": 22.5816619,
+  "lon": 113.0761073,
+  "display_name": "\u6c5f\u95e8\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.0322802",
+   "22.8595041",
+   "111.9983250",
+   "113.2574658"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Jieyang, China": {
+  "lat": 23.553156,
+  "lon": 116.3680354,
+  "display_name": "\u63ed\u9633\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.6628601",
+   "23.7780839",
+   "115.6019880",
+   "116.8054174"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Karditsa, Greece": {
+  "lat": 39.3649796,
+  "lon": 21.923576,
+  "display_name": "\u039a\u03b1\u03c1\u03b4\u03af\u03c4\u03c3\u03b1, \u0394\u03ae\u03bc\u03bf\u03c2 \u039a\u03b1\u03c1\u03b4\u03af\u03c4\u03c3\u03b1\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03b5\u03c1\u03b5\u03b9\u03b1\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u039a\u03b1\u03c1\u03b4\u03af\u03c4\u03c3\u03b1\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2 - \u03a3\u03c4\u03b5\u03c1\u03b5\u03ac\u03c2 \u0395\u03bb\u03bb\u03ac\u03b4\u03bf\u03c2, 431 00, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "39.2049796",
+   "39.5249796",
+   "21.7635760",
+   "22.0835760"
+  ],
+  "type": "city",
+  "class": ""
+ },
+ "Kolkata, India": {
+  "lat": 22.5726459,
+  "lon": 88.3638953,
+  "display_name": "Kolkata, Greater Kolkata, Kolkata, West Bengal, India",
+  "boundingbox": [
+   "22.4335321",
+   "22.6325679",
+   "88.2421429",
+   "88.4589549"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Latagaon village, India": {
+  "lat": 24.0957606,
+  "lon": 80.8438257,
+  "display_name": "Latagaon, Maihar Tahsil, Maihar, Madhya Pradesh, 485772, India",
+  "boundingbox": [
+   "24.0757606",
+   "24.1157606",
+   "80.8238257",
+   "80.8638257"
+  ],
+  "type": "village",
+  "class": ""
+ },
+ "Lecce, Italy": {
+  "lat": 40.1522173,
+  "lon": 18.2260628,
+  "display_name": "Lecce, Puglia, Italia",
+  "boundingbox": [
+   "39.7895944",
+   "40.5148674",
+   "17.7624640",
+   "18.5205121"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Limassol, Cyprus": {
+  "lat": 34.6852901,
+  "lon": 33.0332657,
+  "display_name": "\u039b\u03b5\u03bc\u03b5\u03c3\u03cc\u03c2, \u0394\u03ae\u03bc\u03bf\u03c2 \u039b\u03b5\u03bc\u03b5\u03c3\u03bf\u03cd, \u0395\u03c0\u03b1\u03c1\u03c7\u03af\u03b1 \u039b\u03b5\u03bc\u03b5\u03c3\u03bf\u03cd, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2, 3085, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s",
+  "boundingbox": [
+   "34.5252901",
+   "34.8452901",
+   "32.8732657",
+   "33.1932657"
+  ],
+  "type": "city",
+  "class": ""
+ },
+ "Ludhiana, India": {
+  "lat": 30.9090157,
+  "lon": 75.851601,
+  "display_name": "Ludhiana, Ludhiana (West) Tahsil, Ludhiana, Punjab, 141001, India",
+  "boundingbox": [
+   "30.7490157",
+   "31.0690157",
+   "75.6916010",
+   "76.0116010"
+  ],
+  "type": "city",
+  "class": ""
+ },
+ "Malaysia, Malaysia": {
+  "lat": 5.2265873,
+  "lon": 100.4504672,
+  "display_name": "Hewlett-Packard Malaysia Manufacturing Sdn Bhd, Persiaran Cassia Selatan 2, Taman Perindustrian Batu Kawan, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14110, Malaysia",
+  "boundingbox": [
+   "5.2254441",
+   "5.2277146",
+   "100.4492642",
+   "100.4516625"
+  ],
+  "type": "works",
+  "class": ""
+ },
+ "Maoming, China": {
+  "lat": 21.6656961,
+  "lon": 110.9209511,
+  "display_name": "\u8302\u540d\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.0338525",
+   "22.7070498",
+   "110.3210574",
+   "111.6782647"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Meizhou, China": {
+  "lat": 24.2918414,
+  "lon": 116.1171428,
+  "display_name": "\u6885\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.3761763",
+   "24.9407118",
+   "115.3115968",
+   "116.9349306"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Mersin area, Turkey": null,
+ "Mersin area": {
+  "lat": 36.283349,
+  "lon": 33.9861464,
+  "display_name": "G\u00f6ksu Deltas\u0131 Do\u011fal Sit Alan\u0131, Mersin, Akdeniz B\u00f6lgesi, T\u00fcrkiye",
+  "boundingbox": [
+   "36.2232899",
+   "36.3414610",
+   "33.9155849",
+   "34.0875204"
+  ],
+  "type": "nature_reserve",
+  "class": ""
+ },
+ "Mountain Area total, China": null,
+ "Mountain Area total": null,
+ "Mountain Area total, Guangdong Province, China": null,
+ "Mumbai, India": {
+  "lat": 19.054999,
+  "lon": 72.8692035,
+  "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "boundingbox": [
+   "18.8921596",
+   "19.2694771",
+   "72.7760124",
+   "72.9817485"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "North Cyprus (Turkish Cypriot community), Cyprus": null,
+ "North Cyprus (Turkish Cypriot community)": null,
+ "North-eastern Badia (29 schools serving 32 villages between Al-Mafraq and Al-Safawi), Jordan": null,
+ "North-eastern Badia (29 schools serving 32 villages between Al-Mafraq and Al-Safawi)": null,
+ "Nuoro province, Italy": {
+  "lat": 40.323543,
+  "lon": 9.3314172,
+  "display_name": "Prov\u00ecntzia de N\u00f9goro/Provincia di Nuoro, 22, Piazza Italia, Seuna, N\u00f9goro/Nuoro, Nuoro, Sardigna/Sardegna, 08100, Italia",
+  "boundingbox": [
+   "40.3234930",
+   "40.3235930",
+   "9.3313672",
+   "9.3314672"
+  ],
+  "type": "public",
+  "class": ""
+ },
+ "Oman, Oman": {
+  "lat": 22.17,
+  "lon": 58.0,
+  "display_name": "\u0639\u0645\u0627\u0646, \u0648\u0644\u0627\u064a\u0629 \u0633\u0646\u0627\u0648, \u0645\u062d\u0627\u0641\u0638\u0629 \u0634\u0645\u0627\u0644 \u0627\u0644\u0634\u0631\u0642\u064a\u0629, \u0639\u0645\u0627\u0646",
+  "boundingbox": [
+   "21.1700000",
+   "23.1700000",
+   "57.0000000",
+   "59.0000000"
+  ],
+  "type": "region",
+  "class": ""
+ },
+ "Pearl River Delta total, China": null,
+ "Pearl River Delta total": null,
+ "Pearl River Delta total, Guangdong Province, China": null,
+ "Qingyuan, China": {
+  "lat": 23.6832984,
+  "lon": 113.0505994,
+  "display_name": "\u6e05\u8fdc\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.4486011",
+   "25.1943209",
+   "111.9223003",
+   "113.9261650"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Ranpur village, India": {
+  "lat": 25.0381715,
+  "lon": 75.8303189,
+  "display_name": "Ranpur, Ladpura Tehsil, Kota, Rajasthan, India",
+  "boundingbox": [
+   "25.0181715",
+   "25.0581715",
+   "75.8103189",
+   "75.8503189"
+  ],
+  "type": "village",
+  "class": ""
+ },
+ "Reggio Calabria, Italy": {
+  "lat": 38.1035389,
+  "lon": 15.6397556,
+  "display_name": "Reggio di Calabria, Reggio Calabria, Calabria, Italia",
+  "boundingbox": [
+   "37.9918222",
+   "38.2141230",
+   "15.6302289",
+   "15.8650427"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Roma, Italy": {
+  "lat": 41.8933203,
+  "lon": 12.4829321,
+  "display_name": "Roma, Roma Capitale, Lazio, Italia",
+  "boundingbox": [
+   "41.6556417",
+   "42.1410285",
+   "12.2344416",
+   "12.8557603"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Sassari province, Italy": null,
+ "Sassari province": {
+  "lat": 14.3362671,
+  "lon": 120.9170209,
+  "display_name": "Sassari Street, Bella Vista Homes, Santiago, General Trias, Cavite, Calabarzon, 4107, Philippines",
+  "boundingbox": [
+   "14.3359227",
+   "14.3366114",
+   "120.9162759",
+   "120.9177658"
+  ],
+  "type": "residential",
+  "class": ""
+ },
+ "Sassari province, northern Sardinia, Italy": null,
+ "Shantou, China": {
+  "lat": 23.3563921,
+  "lon": 116.6775856,
+  "display_name": "\u6c55\u5934\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.8329423",
+   "23.6484463",
+   "116.2400438",
+   "117.5319950"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Shanwei, China": {
+  "lat": 23.0123639,
+  "lon": 115.5099937,
+  "display_name": "\u6c55\u5c3e\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.2114844",
+   "23.4754062",
+   "115.1088790",
+   "116.3867798"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Shaoguan, China": {
+  "lat": 24.8309489,
+  "lon": 113.8155263,
+  "display_name": "\u97f6\u5173\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.8898882",
+   "25.5200005",
+   "112.8466287",
+   "114.7446871"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Shenzhen, China": {
+  "lat": 22.5445741,
+  "lon": 114.0545429,
+  "display_name": "\u6df1\u5733\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.8213642",
+   "23.0165340",
+   "113.6805151",
+   "115.3890648"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Sicily: Palermo, Italy": {
+  "lat": 38.1562447,
+  "lon": 13.2024351,
+  "display_name": "Italy Car Rent, Via Don Antonino Cataldo, Parco degli Ulivi, Carini, Palermo, Sicilia, 90044, Italia",
+  "boundingbox": [
+   "38.1559412",
+   "38.1565481",
+   "13.2020078",
+   "13.2028624"
+  ],
+  "type": "car_rental",
+  "class": ""
+ },
+ "Sumel district, Iraq": {
+  "lat": 36.867623,
+  "lon": 42.8294034,
+  "display_name": "Sumel Substation, \u0645\u0633\u06ce\u0631\u06cc\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8670154",
+   "36.8682220",
+   "42.8282123",
+   "42.8305934"
+  ],
+  "type": "industrial",
+  "class": ""
+ },
+ "Sundargarh district, India": {
+  "lat": 22.0605153,
+  "lon": 83.9359154,
+  "display_name": "Sundargarh, Odisha, India",
+  "boundingbox": [
+   "21.5898658",
+   "22.5319420",
+   "83.5350501",
+   "85.3774166"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Total district, Iraq": {
+  "lat": 32.6032487,
+  "lon": 44.0026787,
+  "display_name": "Total Central Company, \u0634\u0627\u0631\u0639 \u062c\u0627\u0645\u0639\u0629 \u0643\u0631\u0628\u0644\u0627\u0621 \u062d\u064a \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646, \u0643\u0631\u0628\u0644\u0627\u0621 \u0627\u0644\u0645\u0642\u062f\u0633\u0629, \u0646\u0627\u062d\u064a\u0629 \u0645\u0631\u06a9\u0632 \u0642\u0636\u0627\u0621 \u0627\u0644\u06a9\u0631\u0628\u0644\u0627\u0621, \u0642\u0636\u0627\u0621 \u06a9\u0631\u0628\u0644\u0627\u0621, \u0645\u062d\u0627\u0641\u0638\u0629 \u0643\u0631\u0628\u0644\u0627\u0621, 56001, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "32.6031987",
+   "32.6032987",
+   "44.0026287",
+   "44.0027287"
+  ],
+  "type": "company",
+  "class": ""
+ },
+ "Vadodara, India": {
+  "lat": 22.2973142,
+  "lon": 73.1942567,
+  "display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
+  "boundingbox": [
+   "22.1373142",
+   "22.4573142",
+   "73.0342567",
+   "73.3542567"
+  ],
+  "type": "city",
+  "class": ""
+ },
+ "West Area total, China": null,
+ "West Area total": {
+  "lat": 5.5919865,
+  "lon": -0.1809913,
+  "display_name": "Liberation Road TotalEnergies, Liberation Road, Airport Residential Area, Accra, Ayawaso West Municipal District, Greater Accra Region, GL-070-5368, Ghana",
+  "boundingbox": [
+   "5.5919365",
+   "5.5920365",
+   "-0.1810413",
+   "-0.1809413"
+  ],
+  "type": "fuel",
+  "class": ""
+ },
+ "West Area total, Guangdong Province, China": null,
+ "Western Thrace, Greece": {
+  "lat": 40.6533885,
+  "lon": 22.8449171,
+  "display_name": "\u0394\u03c5\u03c4\u03b9\u03ba\u03ae \u0395\u03af\u03c3\u03bf\u03b4\u03bf\u03c2 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03bf\u03bd\u03af\u03ba\u03b7\u03c2, \u039a\u03b1\u03bb\u03bf\u03c7\u03ce\u03c1\u03b9, \u0394\u03b7\u03bc\u03bf\u03c4\u03b9\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u0395\u03c7\u03ad\u03b4\u03c9\u03c1\u03bf\u03c5, \u0394\u03ae\u03bc\u03bf\u03c2 \u0394\u03ad\u03bb\u03c4\u03b1, \u039c\u03b7\u03c4\u03c1\u03bf\u03c0\u03bf\u03bb\u03b9\u03c4\u03b9\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03bf\u03bd\u03af\u03ba\u03b7\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u039a\u03b5\u03bd\u03c4\u03c1\u03b9\u03ba\u03ae\u03c2 \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03af\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03af\u03b1\u03c2 - \u0398\u03c1\u03ac\u03ba\u03b7\u03c2, 570 09, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "40.6530931",
+   "40.6536839",
+   "22.8415037",
+   "22.8483305"
+  ],
+  "type": "motorway",
+  "class": ""
+ },
+ "Yangjiang, China": {
+  "lat": 22.0958223,
+  "lon": 111.7831393,
+  "display_name": "\u9633\u6c5f\u5e02, \u5e7f\u4e1c\u7701, 529500, \u4e2d\u56fd",
+  "boundingbox": [
+   "20.1561922",
+   "22.6926974",
+   "111.2780289",
+   "112.3648708"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Yunfu, China": {
+  "lat": 22.8546663,
+  "lon": 111.8078586,
+  "display_name": "\u4e91\u6d6e\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.3672547",
+   "23.3308167",
+   "111.0527339",
+   "112.5167102"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Zakho district, Iraq": {
+  "lat": 37.1965651,
+  "lon": 42.7685903,
+  "display_name": "\u0642\u06d5\u0632\u0627\u06cc \u0632\u0627\u062e\u06c6, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "37.0150390",
+   "37.3806687",
+   "42.3483096",
+   "42.9727318"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Zhanjiang, China": {
+  "lat": 21.2737079,
+  "lon": 110.3548318,
+  "display_name": "\u6e5b\u6c5f\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "20.1198055",
+   "21.9581212",
+   "109.3917274",
+   "112.0515250"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Zhaoqing, China": {
+  "lat": 23.0501661,
+  "lon": 112.4603629,
+  "display_name": "\u8087\u5e86\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.7724090",
+   "24.3922150",
+   "111.3568124",
+   "112.8834885"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Zhongshan, China": {
+  "lat": 22.5197073,
+  "lon": 113.3872302,
+  "display_name": "\u4e2d\u5c71\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.2057427",
+   "22.7761183",
+   "113.1515284",
+   "113.7500787"
+  ],
+  "type": "administrative",
+  "class": ""
+ },
+ "Zhuhai, China": {
+  "lat": 22.273734,
+  "lon": 113.5721327,
+  "display_name": "\u73e0\u6d77\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.4197436",
+   "22.4877046",
+   "113.0749541",
+   "114.5024444"
+  ],
+  "type": "administrative",
+  "class": ""
+ }
+}

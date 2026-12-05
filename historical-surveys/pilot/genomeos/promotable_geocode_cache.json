@@ -1,0 +1,634 @@
+{
+ "Akre district, Dohuk governorate, Iraq": {
+  "lat": 36.8481431,
+  "lon": 43.0345936,
+  "display_name": "Akre, Shawanm, \u062a\u0627\u062e\u06ce \u0628\u06d5\u0631\u0648\u0634\u06a9\u0627 \u0628\u0627\u0634\u0648\u0648\u0631, \u062f\u06be\u06c6\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u0643, \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u06a9, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, 42001, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8473101",
+   "36.8489760",
+   "43.0341804",
+   "43.0350068"
+  ],
+  "type": "residential"
+ },
+ "Alithinou, Troodos mountains, Cyprus": null,
+ "Baghdad (Sheikh Omar Maternity Care Centre, central Baghdad), Iraq": null,
+ "Bangalore, India": {
+  "lat": 12.9767936,
+  "lon": 77.590082,
+  "display_name": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+  "boundingbox": [
+   "12.8334905",
+   "13.1426196",
+   "77.4598797",
+   "77.7840639"
+  ],
+  "type": "administrative"
+ },
+ "Bardarash district, Dohuk governorate, Iraq": null,
+ "Central Dohuk district, Dohuk governorate, Iraq": {
+  "lat": 36.8431486,
+  "lon": 43.0358387,
+  "display_name": "\u0645\u062d\u0644 \u0627\u0634\u062a\u064a \u0648\u0627\u064a\u0631\u0645\u0646 \u0643\u0647\u0631\u0628\u0627\u0626\u064a \u0648\u062a\u0628\u0631\u064a\u062f \u0633\u064a\u0627\u0631\u0627\u062a, Terozh, \u062a\u0627\u062e\u06ce \u067e\u06ce\u0634\u0627\u0646\u06af\u06d5\u0647\u0640, \u062f\u06be\u06c6\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u0643, \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u06a9, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, 42001, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8430986",
+   "36.8431986",
+   "43.0357887",
+   "43.0358887"
+  ],
+  "type": "car_repair"
+ },
+ "Chandnimal village, Sundargarh district, Orissa, India": null,
+ "Chaozhou, Guangdong Province, China": {
+  "lat": 23.656593,
+  "lon": 116.6204223,
+  "display_name": "\u6f6e\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.4275751",
+   "24.2357618",
+   "116.3637500",
+   "117.2221356"
+  ],
+  "type": "administrative"
+ },
+ "Cyprus, island-wide (National Guard recruits of Greek origin), Cyprus": null,
+ "Delhi, India": {
+  "lat": 28.6664535,
+  "lon": 77.2169781,
+  "display_name": "Delhi, Old Delhi, Delhi, India",
+  "boundingbox": [
+   "28.4046285",
+   "28.8834464",
+   "76.8388351",
+   "77.3453379"
+  ],
+  "type": "administrative"
+ },
+ "Delhi, 11 schools, India": null,
+ "Delhi, Artisan, India": null,
+ "Delhi, Baniya, India": null,
+ "Delhi, Bhandari, India": {
+  "lat": 28.5510045,
+  "lon": 77.2343175,
+  "display_name": "Central Bank of India, S. Swaran Singh Bhandari Marg, Greater Kailash I, Greater Kailash, South, Delhi, South Delhi, Delhi, 110048, India",
+  "boundingbox": [
+   "28.5509545",
+   "28.5510545",
+   "77.2342675",
+   "77.2343675"
+  ],
+  "type": "bank"
+ },
+ "Delhi, Bhatia, India": {
+  "lat": 28.714411,
+  "lon": 77.1160821,
+  "display_name": "Delhi Metro Red Line, Pradeep Bhatia Marg, Sector 8, Rohini, Delhi, North West Delhi, Delhi, 110085, India",
+  "boundingbox": [
+   "28.7081507",
+   "28.7207504",
+   "77.1071112",
+   "77.1251121"
+  ],
+  "type": "subway"
+ },
+ "Delhi, Bhayya, India": null,
+ "Delhi, Bohri, India": null,
+ "Delhi, Brahmin, India": null,
+ "Delhi, Central zone, India": {
+  "lat": 11.0121503,
+  "lon": 76.962482,
+  "display_name": "Delhi Sweet, Sastri Road, Ram Nagar, Ward 54, Central Zone, Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641001, India",
+  "boundingbox": [
+   "11.0121003",
+   "11.0122003",
+   "76.9624320",
+   "76.9625320"
+  ],
+  "type": "restaurant"
+ },
+ "Delhi, Jain, India": null,
+ "Delhi, Jath, India": null,
+ "Delhi, Kayastha, India": null,
+ "Delhi, Khatri, India": null,
+ "Delhi, Kunbi, India": null,
+ "Delhi, Lohana, India": null,
+ "Delhi, North zone, India": {
+  "lat": 17.4730509,
+  "lon": 78.5506463,
+  "display_name": "Delhi Mithai Wala, sainathpuram road, Geetha Nagar, AS Rao Nagar, Ward 138 Moula Ali, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500062, India",
+  "boundingbox": [
+   "17.4730009",
+   "17.4731009",
+   "78.5505963",
+   "78.5506963"
+  ],
+  "type": "bakery"
+ },
+ "Delhi, Others/ Not known, India": null,
+ "Delhi, Parsee, India": null,
+ "Delhi, Protestant, India": null,
+ "Delhi, Roman Catholic, India": null,
+ "Delhi, Scheduled Caste, India": null,
+ "Delhi, Shiya, India": null,
+ "Delhi, Sikh, India": {
+  "lat": 17.4648056,
+  "lon": 78.4913807,
+  "display_name": "Delhi Public School, Sikh Village Road, AWHO Colony, Gunrock Enclave, Tirumalagiri mandal, Hyderabad, Telangana, 500015, India",
+  "boundingbox": [
+   "17.4644966",
+   "17.4650530",
+   "78.4907139",
+   "78.4920910"
+  ],
+  "type": "school"
+ },
+ "Delhi, South zone, India": {
+  "lat": 17.3508279,
+  "lon": 78.4733659,
+  "display_name": "delhi mitai vatika, Sudha Theatre Road, Hari Bowli, Ward 33 Moghalpura, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, 500065, India",
+  "boundingbox": [
+   "17.3507931",
+   "17.3508595",
+   "78.4733263",
+   "78.4734048"
+  ],
+  "type": "restaurant"
+ },
+ "Delhi, Sunni, India": null,
+ "Delhi, West zone, India": {
+  "lat": 11.0111389,
+  "lon": 76.8699115,
+  "display_name": "Delhi Public School Coimbatore, Kaundampalayam - Vadavalli - Onappalayam Road, Vadavalli, Ward 17, West Zone, Dhaliyur, Coimbatore South, Coimbatore, Tamil Nadu, 641046, India",
+  "boundingbox": [
+   "11.0103807",
+   "11.0118413",
+   "76.8693780",
+   "76.8706342"
+  ],
+  "type": "school"
+ },
+ "Delhi, family origin Bihar, India": null,
+ "Delhi, family origin Delhi, India": null,
+ "Delhi, family origin Haryan, India": null,
+ "Delhi, family origin Himachal Pradesh, India": null,
+ "Delhi, family origin Karnatak, India": null,
+ "Delhi, family origin Kashmir, India": null,
+ "Delhi, family origin Maharashtr, India": null,
+ "Delhi, family origin Others, India": null,
+ "Delhi, family origin Punjab, India": null,
+ "Delhi, family origin Rajasthan, India": null,
+ "Delhi, family origin Sindh, India": null,
+ "Delhi, family origin Tamil Nadu, India": null,
+ "Delhi, family origin Uttar Pradesh, India": null,
+ "Dibrugarh, India": {
+  "lat": 27.4844597,
+  "lon": 94.9019447,
+  "display_name": "Dibrugarh, Dibrugarh East, Dibrugarh, Assam, 786001, India",
+  "boundingbox": [
+   "27.3244597",
+   "27.6444597",
+   "94.7419447",
+   "95.0619447"
+  ],
+  "type": "city"
+ },
+ "Dongguan, Guangdong Province, China": {
+  "lat": 23.0183568,
+  "lon": 113.7452332,
+  "display_name": "\u4e1c\u839e\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.6564988",
+   "23.1449285",
+   "113.5158919",
+   "114.2554700"
+  ],
+  "type": "administrative"
+ },
+ "East Area total, Guangdong Province, China": null,
+ "Ferrara, Po delta, Italy": {
+  "lat": 44.7550395,
+  "lon": 11.9255493,
+  "display_name": "Raccordo autostradale 8 Ferrara-Porto Garibaldi, Incrocio Scalabrina, Migliarino, Fiscaglia, Unione Delta del Po, Ferrara, Emilia-Romagna, 44027, Italia",
+  "boundingbox": [
+   "44.7549147",
+   "44.7551628",
+   "11.9206946",
+   "11.9304040"
+  ],
+  "type": "motorway"
+ },
+ "Fiano Romano, province of Rome, Italy": null,
+ "Foshan, Guangdong Province, China": {
+  "lat": 23.0239788,
+  "lon": 113.1159558,
+  "display_name": "\u4f5b\u5c71\u5e02, \u5357\u6d77\u533a, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.6452239",
+   "23.5761930",
+   "112.3854945",
+   "113.3879656"
+  ],
+  "type": "administrative"
+ },
+ "Greece (nationwide recruit sample), Greece": null,
+ "Guangzhou, Guangdong Province, China": {
+  "lat": 23.1288429,
+  "lon": 113.2589581,
+  "display_name": "\u5e7f\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.5607978",
+   "23.9356989",
+   "112.9523727",
+   "114.0552990"
+  ],
+  "type": "administrative"
+ },
+ "Heyuan, Guangdong Province, China": {
+  "lat": 24.1014769,
+  "lon": 115.0577538,
+  "display_name": "\u6cb3\u6e90\u5e02, \u5e7f\u4e1c\u7701, 517000, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.1671814",
+   "24.7960547",
+   "114.2362046",
+   "115.5884456"
+  ],
+  "type": "administrative"
+ },
+ "Huizhou, Guangdong Province, China": {
+  "lat": 23.1125153,
+  "lon": 114.4127007,
+  "display_name": "\u60e0\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.9499855",
+   "23.9630834",
+   "113.8080517",
+   "115.4215540"
+  ],
+  "type": "administrative"
+ },
+ "Imadia district, Dohuk governorate, Iraq": null,
+ "Jiangmen, Guangdong Province, China": {
+  "lat": 22.5816619,
+  "lon": 113.0761073,
+  "display_name": "\u6c5f\u95e8\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.0322802",
+   "22.8595041",
+   "111.9983250",
+   "113.2574658"
+  ],
+  "type": "administrative"
+ },
+ "Jieyang, Guangdong Province, China": {
+  "lat": 23.553156,
+  "lon": 116.3680354,
+  "display_name": "\u63ed\u9633\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.6628601",
+   "23.7780839",
+   "115.6019880",
+   "116.8054174"
+  ],
+  "type": "administrative"
+ },
+ "Karditsa, south-western Thessaly, Greece": null,
+ "Kolkata, India": {
+  "lat": 22.5726459,
+  "lon": 88.3638953,
+  "display_name": "Kolkata, Greater Kolkata, Kolkata, West Bengal, India",
+  "boundingbox": [
+   "22.4335321",
+   "22.6325679",
+   "88.2421429",
+   "88.4589549"
+  ],
+  "type": "administrative"
+ },
+ "Latagaon village, Sundargarh district, Orissa, India": null,
+ "Lecce, Puglia, Italy": {
+  "lat": 40.1522173,
+  "lon": 18.2260628,
+  "display_name": "Lecce, Puglia, Italia",
+  "boundingbox": [
+   "39.7895944",
+   "40.5148674",
+   "17.7624640",
+   "18.5205121"
+  ],
+  "type": "administrative"
+ },
+ "Limassol, Cyprus": {
+  "lat": 34.6852901,
+  "lon": 33.0332657,
+  "display_name": "\u039b\u03b5\u03bc\u03b5\u03c3\u03cc\u03c2, \u0394\u03ae\u03bc\u03bf\u03c2 \u039b\u03b5\u03bc\u03b5\u03c3\u03bf\u03cd, \u0395\u03c0\u03b1\u03c1\u03c7\u03af\u03b1 \u039b\u03b5\u03bc\u03b5\u03c3\u03bf\u03cd, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2, 3085, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s",
+  "boundingbox": [
+   "34.5252901",
+   "34.8452901",
+   "32.8732657",
+   "33.1932657"
+  ],
+  "type": "city"
+ },
+ "Ludhiana, India": {
+  "lat": 30.9090157,
+  "lon": 75.851601,
+  "display_name": "Ludhiana, Ludhiana (West) Tahsil, Ludhiana, Punjab, 141001, India",
+  "boundingbox": [
+   "30.7490157",
+   "31.0690157",
+   "75.6916010",
+   "76.0116010"
+  ],
+  "type": "city"
+ },
+ "Malaysia, Malaysia": {
+  "lat": 5.2265873,
+  "lon": 100.4504672,
+  "display_name": "Hewlett-Packard Malaysia Manufacturing Sdn Bhd, Persiaran Cassia Selatan 2, Taman Perindustrian Batu Kawan, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14110, Malaysia",
+  "boundingbox": [
+   "5.2254441",
+   "5.2277146",
+   "100.4492642",
+   "100.4516625"
+  ],
+  "type": "works"
+ },
+ "Maoming, Guangdong Province, China": {
+  "lat": 21.6656961,
+  "lon": 110.9209511,
+  "display_name": "\u8302\u540d\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.0338525",
+   "22.7070498",
+   "110.3210574",
+   "111.6782647"
+  ],
+  "type": "administrative"
+ },
+ "Meizhou, Guangdong Province, China": {
+  "lat": 24.2918414,
+  "lon": 116.1171428,
+  "display_name": "\u6885\u5dde\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.3761763",
+   "24.9407118",
+   "115.3115968",
+   "116.9349306"
+  ],
+  "type": "administrative"
+ },
+ "Mersin area, Turkey": null,
+ "Mountain Area total, Guangdong Province, China": null,
+ "Mumbai, India": {
+  "lat": 19.054999,
+  "lon": 72.8692035,
+  "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "boundingbox": [
+   "18.8921596",
+   "19.2694771",
+   "72.7760124",
+   "72.9817485"
+  ],
+  "type": "administrative"
+ },
+ "Mumbai, 75 schools, India": null,
+ "Mumbai, Artisan, India": null,
+ "Mumbai, Baniya, India": null,
+ "Mumbai, Bhandari, India": null,
+ "Mumbai, Bhatia, India": null,
+ "Mumbai, Bhayya, India": null,
+ "Mumbai, Brahmin, India": null,
+ "Mumbai, Buddhist, India": null,
+ "Mumbai, Irani, India": null,
+ "Mumbai, Jain, India": null,
+ "Mumbai, Jath, India": null,
+ "Mumbai, Kayastha, India": null,
+ "Mumbai, Khatri, India": null,
+ "Mumbai, Kunbi, India": null,
+ "Mumbai, Lohana, India": null,
+ "Mumbai, Maratha, India": null,
+ "Mumbai, Others/ Not known, India": null,
+ "Mumbai, Parsee, India": null,
+ "Mumbai, Protestant, India": null,
+ "Mumbai, Roman Catholic, India": null,
+ "Mumbai, Scheduled Caste, India": null,
+ "Mumbai, Shiya, India": null,
+ "Mumbai, Sikh, India": null,
+ "Mumbai, Sunni, India": null,
+ "North Cyprus (Turkish Cypriot community), Cyprus": null,
+ "North-eastern Badia (29 schools serving 32 villages between Al-Mafraq and Al-Safawi), Jordan": null,
+ "Nuoro province, central Sardinia, Italy": null,
+ "Oman, Oman": {
+  "lat": 22.17,
+  "lon": 58.0,
+  "display_name": "\u0639\u0645\u0627\u0646, \u0648\u0644\u0627\u064a\u0629 \u0633\u0646\u0627\u0648, \u0645\u062d\u0627\u0641\u0638\u0629 \u0634\u0645\u0627\u0644 \u0627\u0644\u0634\u0631\u0642\u064a\u0629, \u0639\u0645\u0627\u0646",
+  "boundingbox": [
+   "21.1700000",
+   "23.1700000",
+   "57.0000000",
+   "59.0000000"
+  ],
+  "type": "region"
+ },
+ "Pearl River Delta total, Guangdong Province, China": null,
+ "Qingyuan, Guangdong Province, China": {
+  "lat": 23.6832984,
+  "lon": 113.0505994,
+  "display_name": "\u6e05\u8fdc\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.4486011",
+   "25.1943209",
+   "111.9223003",
+   "113.9261650"
+  ],
+  "type": "administrative"
+ },
+ "Ranpur village, Sundargarh district, Orissa, India": null,
+ "Reggio Calabria, Italy": {
+  "lat": 38.1035389,
+  "lon": 15.6397556,
+  "display_name": "Reggio di Calabria, Reggio Calabria, Calabria, Italia",
+  "boundingbox": [
+   "37.9918222",
+   "38.2141230",
+   "15.6302289",
+   "15.8650427"
+  ],
+  "type": "administrative"
+ },
+ "Roma, Italy": {
+  "lat": 41.8933203,
+  "lon": 12.4829321,
+  "display_name": "Roma, Roma Capitale, Lazio, Italia",
+  "boundingbox": [
+   "41.6556417",
+   "42.1410285",
+   "12.2344416",
+   "12.8557603"
+  ],
+  "type": "administrative"
+ },
+ "Sassari province, northern Sardinia, Italy": null,
+ "Shantou, Guangdong Province, China": {
+  "lat": 23.3563921,
+  "lon": 116.6775856,
+  "display_name": "\u6c55\u5934\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.8329423",
+   "23.6484463",
+   "116.2400438",
+   "117.5319950"
+  ],
+  "type": "administrative"
+ },
+ "Shanwei, Guangdong Province, China": {
+  "lat": 23.0123639,
+  "lon": 115.5099937,
+  "display_name": "\u6c55\u5c3e\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.2114844",
+   "23.4754062",
+   "115.1088790",
+   "116.3867798"
+  ],
+  "type": "administrative"
+ },
+ "Shaoguan, Guangdong Province, China": {
+  "lat": 24.8309489,
+  "lon": 113.8155263,
+  "display_name": "\u97f6\u5173\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "23.8898882",
+   "25.5200005",
+   "112.8466287",
+   "114.7446871"
+  ],
+  "type": "administrative"
+ },
+ "Shenzhen, Guangdong Province, China": {
+  "lat": 22.5445741,
+  "lon": 114.0545429,
+  "display_name": "\u6df1\u5733\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.8213642",
+   "23.0165340",
+   "113.6805151",
+   "115.3890648"
+  ],
+  "type": "administrative"
+ },
+ "Sicily: Palermo, Agrigento, Caltanissetta, Siracusa, Catania, Messina, Italy": null,
+ "Sumel district, Dohuk governorate, Iraq": {
+  "lat": 36.867623,
+  "lon": 42.8294034,
+  "display_name": "Sumel Substation, \u0645\u0633\u06ce\u0631\u06cc\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8670154",
+   "36.8682220",
+   "42.8282123",
+   "42.8305934"
+  ],
+  "type": "industrial"
+ },
+ "Sundargarh district, Orissa (Dudh Kharia), India": null,
+ "Total district, Dohuk governorate, Iraq": null,
+ "Vadodara, India": {
+  "lat": 22.2973142,
+  "lon": 73.1942567,
+  "display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
+  "boundingbox": [
+   "22.1373142",
+   "22.4573142",
+   "73.0342567",
+   "73.3542567"
+  ],
+  "type": "city"
+ },
+ "West Area total, Guangdong Province, China": null,
+ "Western Thrace, Greece, Greece": null,
+ "Yangjiang, Guangdong Province, China": {
+  "lat": 22.0958223,
+  "lon": 111.7831393,
+  "display_name": "\u9633\u6c5f\u5e02, \u5e7f\u4e1c\u7701, 529500, \u4e2d\u56fd",
+  "boundingbox": [
+   "20.1561922",
+   "22.6926974",
+   "111.2780289",
+   "112.3648708"
+  ],
+  "type": "administrative"
+ },
+ "Yunfu, Guangdong Province, China": {
+  "lat": 22.8546663,
+  "lon": 111.8078586,
+  "display_name": "\u4e91\u6d6e\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.3672547",
+   "23.3308167",
+   "111.0527339",
+   "112.5167102"
+  ],
+  "type": "administrative"
+ },
+ "Zakho district, Dohuk governorate, Iraq": {
+  "lat": 37.1965651,
+  "lon": 42.7685903,
+  "display_name": "\u0642\u06d5\u0632\u0627\u06cc \u0632\u0627\u062e\u06c6, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "37.0150390",
+   "37.3806687",
+   "42.3483096",
+   "42.9727318"
+  ],
+  "type": "administrative"
+ },
+ "Zhanjiang, Guangdong Province, China": {
+  "lat": 21.2737079,
+  "lon": 110.3548318,
+  "display_name": "\u6e5b\u6c5f\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "20.1198055",
+   "21.9581212",
+   "109.3917274",
+   "112.0515250"
+  ],
+  "type": "administrative"
+ },
+ "Zhaoqing, Guangdong Province, China": {
+  "lat": 23.0501661,
+  "lon": 112.4603629,
+  "display_name": "\u8087\u5e86\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.7724090",
+   "24.3922150",
+   "111.3568124",
+   "112.8834885"
+  ],
+  "type": "administrative"
+ },
+ "Zhongshan, Guangdong Province, China": {
+  "lat": 22.5197073,
+  "lon": 113.3872302,
+  "display_name": "\u4e2d\u5c71\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "22.2057427",
+   "22.7761183",
+   "113.1515284",
+   "113.7500787"
+  ],
+  "type": "administrative"
+ },
+ "Zhuhai, Guangdong Province, China": {
+  "lat": 22.273734,
+  "lon": 113.5721327,
+  "display_name": "\u73e0\u6d77\u5e02, \u5e7f\u4e1c\u7701, \u4e2d\u56fd",
+  "boundingbox": [
+   "21.4197436",
+   "22.4877046",
+   "113.0749541",
+   "114.5024444"
+  ],
+  "type": "administrative"
+ }
+}
