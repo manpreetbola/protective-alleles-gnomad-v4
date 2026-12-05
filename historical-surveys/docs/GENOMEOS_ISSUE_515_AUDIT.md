@@ -107,6 +107,31 @@ Mustakallio 1937 and Bienzle 1985 are ready-made thesis citations.
 HLA, ABO and the Liberia reciprocity finding stay out. HLA is not a disease allele for
 #180's audit and P6-P12 are out of scope for v1.
 
+## Where each part of the research belongs
+
+Not everything belongs in #515, and one thing belongs somewhere it has not been sent.
+
+| research | home in genomeOS | state |
+|---|---|---|
+| β-thalassaemia, 321 rows, 142 promotable | #515, then #180 and #47 | filed 2026-12-05, awaiting triage |
+| G6PD, 202 rows, 88 promotable | **#150** "G6PD literature ingestion with X-linked denominator parity", `priority:high`, no comments | **not sent anywhere yet** |
+| HbS, 102 rows, 33 promotable | no issue needed: the HbS layer exists (#26 closed completed) | fine as it stands |
+| HLA, Tzschoppe 1975 plus 64 theses | nothing in v1 | out of scope |
+| ABO and blood groups, Mustakallio 1937 plus 107 theses | nothing in v1 | out of scope |
+| Liberia reciprocity, p<0.05 | not data; it is a science claim | stays in this repository |
+| the dissertation source class | #3, the ingestion and source-terms ledger | not sent |
+
+**#150 is the biggest miss.** It exists, it is labelled `priority:high`, it has no comments,
+and its body already states the rule that decides our rows: *"A percent/decimal frequency is
+not an exact allele count even when multiplication happens to yield an integer."* The 88
+promotable G6PD rows are exactly what it asks for, and they map to an artifact
+(`phenotype:g6pd-deficiency`) that already exists.
+
+**HLA and blood groups are correctly absent from genomeOS.** Neither is a disease-associated
+allele for #180's audit, neither has an artifact in the catalogue, and `AGENTS.md` puts P6-P12
+out of scope for v1. They serve target 1 of this campaign, the open substitute for the
+restricted Mourant compilation, and they stay here.
+
 ## No new issue
 
 Everything belongs in #515, #47 and #3. A new issue would be noise and would break the rule
