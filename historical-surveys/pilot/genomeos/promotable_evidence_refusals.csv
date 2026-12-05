@@ -1,0 +1,20 @@
+ledger_row_id,place,country,missing,why
+CN-2012-ALLGUANGDONG-THAL,"All Guangdong, Guangdong Province",China,coordinate,the place was refused by the geocoder
+CN-2012-EASTAREATOTAL-THAL,"East Area total, Guangdong Province",China,coordinate,the place was refused by the geocoder
+CN-HAINAN-BTHAL,"Hainan province, 19 cities and counties",China,disease_ascertainment_excluded,a required field is not readable from the source
+CN-2012-MOUNTAINAREATOTA-THAL,"Mountain Area total, Guangdong Province",China,coordinate,the place was refused by the geocoder
+CN-2012-PEARLRIVERDELTAT-THAL,"Pearl River Delta total, Guangdong Province",China,coordinate,the place was refused by the geocoder
+CN-2012-WESTAREATOTAL-THAL,"West Area total, Guangdong Province",China,coordinate,the place was refused by the geocoder
+CY-1951-ALITHINOU,"Alithinou, Troodos mountains",Cyprus,disease_ascertainment_excluded,a required field is not readable from the source
+IN-2013-ALLSIXCITIES-BETATHAL,All six cities,India,coordinate,the place was refused by the geocoder
+IN-2013-ALLSIXCITIES-DELTABET,All six cities,India,coordinate,the place was refused by the geocoder
+IQ-2010-TOTAL-BTHAL,"Total district, Dohuk governorate",Iraq,coordinate,the place was refused by the geocoder
+IT-1978-CAGLIARI-ORISTANO-BTT,"Cagliari and Oristano provinces, southern Sardinia",Italy,coordinate,the place was refused by the geocoder
+IT-1949-FERRARA,"Ferrara, Po delta",Italy,disease_ascertainment_excluded,a required field is not readable from the source
+IT-1961-FIANO,"Fiano Romano, province of Rome",Italy,disease_ascertainment_excluded,a required field is not readable from the source
+IT-1949-LECCE,"Lecce, Puglia",Italy,sampling_design,a required field is not readable from the source
+IT-1949-REGGIO,Reggio Calabria,Italy,sampling_design,a required field is not readable from the source
+IT-1949-ROMA,Roma,Italy,sampling_design,a required field is not readable from the source
+IT-1949-SICILY,"Sicily: Palermo, Agrigento, Caltanissetta, Siracusa, Catania, Messina",Italy,coordinate,the place was refused by the geocoder
+JO-1999-BADIA-BETATHAL,North-eastern Badia (29 schools serving 32 villages between Al-Mafraq and Al-Safawi),Jordan,coordinate,the place was refused by the geocoder
+TR-1958-ETITURK-THAL,Mersin area,Turkey,coordinate,the place was refused by the geocoder

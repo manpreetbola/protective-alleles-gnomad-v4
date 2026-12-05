@@ -47,7 +47,7 @@ OUT_DIR = ROOT / "pilot" / "genomeos"
 CACHE = OUT_DIR / "geocode_cache.json"
 CONTRACT_COLUMNS = [
     "variant_id", "rsid", "population_id", "lat", "lon", "radius_km", "carriers", "n_individuals",
-    "source", "assay", "date_lower", "date_upper", "sampling_design", "disease_ascertainment_excluded",
+    "source_record_id", "source", "assay", "date_lower", "date_upper", "sampling_design", "disease_ascertainment_excluded",
     "cohort_id", "ingest_version",
 ]
 PROVENANCE_COLUMNS = [
@@ -188,6 +188,7 @@ def main() -> int:
             "radius_km": radius_from_box(geo["boundingbox"]),
             "carriers": cars,
             "n_individuals": n,
+            "source_record_id": row["row_id"],
             "source": SOURCE,
             "assay": ASSAY,
             "date_lower": 2011,
