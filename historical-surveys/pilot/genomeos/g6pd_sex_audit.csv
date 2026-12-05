@@ -1,0 +1,89 @@
+row_id,ledger_file,country,place,year,phenotype,n_examined,n_affected,pct_printed,sex_class,sex_evidence,hemizygous_derivation_applies,promotable
+OM-2001-NATIONAL-G6PDDEFI,alriyami_2001_oman.csv,Oman,Oman,2001,G6PD deficiency,6322,1186,18.8,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+IN-2010-LATAGAON-G6PDDEFI-B,balgir_2010_kharia.csv,India,"Latagaon village, Sundargarh district, Orissa",2010,G6PD deficiency,255,41,16.1,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+IN-2010-LATAGAON-G6PDDEFI-M,balgir_2010_kharia.csv,India,"Latagaon village, Sundargarh district, Orissa",2010,G6PD deficiency,255,17,6.7,male_only,sex column = 'Male',yes,yes
+IN-2010-RANPUR-G6PDDEFI-B,balgir_2010_kharia.csv,India,"Ranpur village, Sundargarh district, Orissa",2010,G6PD deficiency,167,40,24.0,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+IN-2010-RANPUR-G6PDDEFI-M,balgir_2010_kharia.csv,India,"Ranpur village, Sundargarh district, Orissa",2010,G6PD deficiency,167,19,11.4,male_only,sex column = 'Male',yes,yes
+IN-2010-SARBAHAL-G6PDDEFI-B,balgir_2010_kharia.csv,India,"Sarbahal village, Sundargarh district, Orissa",2010,G6PD deficiency,223,82,36.7,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+IN-2010-SARBAHAL-G6PDDEFI-M,balgir_2010_kharia.csv,India,"Sarbahal village, Sundargarh district, Orissa",2010,G6PD deficiency,223,44,19.7,male_only,sex column = 'Male',yes,yes
+IN-2010-CHANDNIMAL-G6PDDEFI-B,balgir_2010_kharia.csv,India,"Chandnimal village, Sundargarh district, Orissa",2010,G6PD deficiency,122,24,19.7,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+IN-2010-CHANDNIMAL-G6PDDEFI-M,balgir_2010_kharia.csv,India,"Chandnimal village, Sundargarh district, Orissa",2010,G6PD deficiency,122,11,9.0,male_only,sex column = 'Male',yes,yes
+IN-2010-DUDHKHARIA-G6PDDEFI-B,balgir_2010_kharia.csv,India,"Sundargarh district, Orissa (Dudh Kharia)",2010,G6PD deficiency,422,81,19.2,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+IN-2010-DHELKIKHARIA-G6PDDEFI-B,balgir_2010_kharia.csv,India,"Sundargarh district, Orissa (Dhelki Kharia)",2010,G6PD deficiency,345,106,30.7,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+IN-2010-ALLKHARIA-G6PDDEFI-B,balgir_2010_kharia.csv,India,"Sundargarh district, Orissa (All Kharia)",2010,G6PD deficiency,767,187,24.4,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+CY-1984-NORTHCYPRUS-G6PD,cyprus_1973_1999.csv,Cyprus,North Cyprus (Turkish Cypriot community),1984,G6PD deficiency,250,31,12.4,not_stated,,no,no_pending_sex_accounting
+ET-2018-ABOBO-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Abobo woreda, Gambela Region",2018,G6PD deficiency,106,8,7.5,male_only,sex column = 'Male',yes,yes
+ET-2018-ABOBO-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Abobo woreda, Gambela Region",2018,G6PD deficiency,92,5,5.4,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-LARE-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Lare woreda, Gambela Region",2018,G6PD deficiency,107,2,1.9,male_only,sex column = 'Male',yes,yes
+ET-2018-LARE-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Lare woreda, Gambela Region",2018,G6PD deficiency,91,1,1.1,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-MENG-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Meng woreda, Benishangul Gumuz Region",2018,G6PD deficiency,108,2,1.9,male_only,sex column = 'Male',yes,yes
+ET-2018-MENG-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Meng woreda, Benishangul Gumuz Region",2018,G6PD deficiency,93,0,0.0,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-MAOKOMO-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Mao-Komo woreda, Benishangul Gumuz Region",2018,G6PD deficiency,114,0,0.0,male_only,sex column = 'Male',yes,yes
+ET-2018-MAOKOMO-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Mao-Komo woreda, Benishangul Gumuz Region",2018,G6PD deficiency,84,0,0.0,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-BAHIRDARZURIA-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Bahir Dar Zuria woreda, Amhara Region",2018,G6PD deficiency,59,0,0.0,male_only,sex column = 'Male',yes,yes
+ET-2018-BAHIRDARZURIA-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Bahir Dar Zuria woreda, Amhara Region",2018,G6PD deficiency,52,0,0.0,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-ACHEFER-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Achefer woreda, Amhara Region",2018,G6PD deficiency,49,0,0.0,male_only,sex column = 'Male',yes,yes
+ET-2018-ACHEFER-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Achefer woreda, Amhara Region",2018,G6PD deficiency,55,0,0.0,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-JAWI-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Jawi woreda, Amhara Region",2018,G6PD deficiency,54,0,0.0,male_only,sex column = 'Male',yes,yes
+ET-2018-JAWI-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Jawi woreda, Amhara Region",2018,G6PD deficiency,55,0,0.0,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-ADAMA-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Adama woreda, Oromia Region",2018,G6PD deficiency,64,0,0.0,male_only,sex column = 'Male',yes,yes
+ET-2018-ADAMA-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Adama woreda, Oromia Region",2018,G6PD deficiency,20,0,0.0,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-GOMA-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Goma woreda, Oromia Region",2018,G6PD deficiency,197,1,0.5,male_only,sex column = 'Male',yes,yes
+ET-2018-GOMA-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Goma woreda, Oromia Region",2018,G6PD deficiency,203,3,1.5,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-TOTAL-MALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Ethiopia, the nine survey woredas",2018,G6PD deficiency,864,13,1.5,male_only,sex column = 'Male',yes,yes
+ET-2018-TOTAL-FEMALE-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Ethiopia, the nine survey woredas",2018,G6PD deficiency,745,9,1.2,female_only,sex column = 'Female',no,no_pending_sex_accounting
+ET-2018-TOTAL-BOTH-G6PD,ethiopia_2018_woredas.csv,Ethiopia,"Ethiopia, the nine survey woredas",2018,G6PD deficiency,1609,22,1.4,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+GR-1985-WTHRACE-G6PD,greece_1970_1999.csv,Greece,"Western Thrace, Greece",1985,G6PD deficiency,60,3,5.0,male_only,sex column = 'male',yes,yes
+IR-1974-TEHRAN-G6PD,iran_1970_1999.csv,Iran,"Tehran, blood transfusion centre of Razi Hospital (Razi Medical Centre)",1974,G6PD deficiency,738,20,2.71,male_only,sex column = 'male',yes,yes
+IR-1975-HORMOZGAN-G6PD,iran_1970_1999.csv,Iran,"Hormozgan province, Persian Gulf coast",1975,G6PD deficiency,297,53,17.8,male_only,sex column = 'male',yes,yes
+IR-1977-GOHREH-G6PD,iran_1970_1999.csv,Iran,"Gohreh village, Bandar-Abbas area, Hormozgan province",1977,G6PD deficiency,140,32,22.8,male_only,sex column = 'male',yes,yes
+IR-1977-BANDARABBAS-G6PD,iran_1970_1999.csv,Iran,"Bandar-Abbas, Malaria Laboratory of the Bandar-Abbas Malaria Unit",1977,G6PD deficiency,141,27,19.1,male_only,sex column = 'male',yes,yes
+IR-1981-BERENTIN-G6PD,iran_1970_1999.csv,Iran,"Berentin village, Minab area, Hormozgan province",1981,G6PD deficiency,144,27,18.7,male_only,sex column = 'male',yes,yes
+NP-2020-BANKE-G6PD,nepal_2020_districts.csv,Nepal,Banke district,2020,G6PD deficiency,263,20,7.6,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-CHITWAN-G6PD,nepal_2020_districts.csv,Nepal,Chitwan district,2020,G6PD deficiency,272,18,6.6,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-NAWALPARASI-G6PD,nepal_2020_districts.csv,Nepal,Nawalparasi district,2020,G6PD deficiency,553,24,4.3,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-BARDIYA-G6PD,nepal_2020_districts.csv,Nepal,Bardiya district,2020,G6PD deficiency,417,18,4.3,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-KAILALI-G6PD,nepal_2020_districts.csv,Nepal,Kailali district,2020,G6PD deficiency,1215,49,4.0,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-KAPILVASTU-G6PD,nepal_2020_districts.csv,Nepal,Kapilvastu district,2020,G6PD deficiency,136,5,3.7,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-RAUTAHAT-G6PD,nepal_2020_districts.csv,Nepal,Rautahat district,2020,G6PD deficiency,141,4,2.8,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-SINDHULI-G6PD,nepal_2020_districts.csv,Nepal,Sindhuli district,2020,G6PD deficiency,138,2,1.4,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-KANCHANPUR-G6PD,nepal_2020_districts.csv,Nepal,Kanchanpur district,2020,G6PD deficiency,397,2,0.5,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-SURKHET-G6PD,nepal_2020_districts.csv,Nepal,Surkhet district,2020,G6PD deficiency,244,1,0.4,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-DADELDHURA-G6PD,nepal_2020_districts.csv,Nepal,Dadeldhura district,2020,G6PD deficiency,133,0,0.0,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-MAKWANPUR-G6PD,nepal_2020_districts.csv,Nepal,Makwanpur district,2020,G6PD deficiency,137,0,0.0,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+NP-2020-NATIONAL-MALE-G6PD,nepal_2020_districts.csv,Nepal,"Nepal, all twelve districts",2020,G6PD deficiency,2564,112,4.4,male_only,sex column = 'Male',yes,yes
+NP-2020-NATIONAL-FEMALE-G6PD,nepal_2020_districts.csv,Nepal,"Nepal, all twelve districts",2020,G6PD deficiency,1493,31,2.1,female_only,sex column = 'Female',no,no_pending_sex_accounting
+NP-2020-NATIONAL-TOTAL-G6PD,nepal_2020_districts.csv,Nepal,"Nepal, all twelve districts",2020,G6PD deficiency,4057,143,3.5,both_sexes,sex column = 'Both',no,no_pending_sex_accounting
+Thailand-2017-SGAWKAREN-G6PD,smru_2017_border.csv,Thailand,Sgaw Karen,2017,G6PD deficiency,5336,226,4.2,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-POEKAREN-G6PD,smru_2017_border.csv,Thailand,Poe Karen,2017,G6PD deficiency,1550,25,1.6,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-BURMAN-G6PD,smru_2017_border.csv,Thailand,Burman,2017,G6PD deficiency,3690,72,2.0,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-MUSLIM-G6PD,smru_2017_border.csv,Thailand,“Muslim”,2017,G6PD deficiency,510,6,1.2,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-MON-G6PD,smru_2017_border.csv,Thailand,Mon,2017,G6PD deficiency,135,7,5.2,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-PAOH-G6PD,smru_2017_border.csv,Thailand,Pa Oh,2017,G6PD deficiency,100,1,1.0,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-RAKHINE-G6PD,smru_2017_border.csv,Thailand,Rakhine,2017,G6PD deficiency,69,0,0.0,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-SHAN-G6PD,smru_2017_border.csv,Thailand,Shan,2017,G6PD deficiency,24,1,4.2,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-KACHIN-G6PD,smru_2017_border.csv,Thailand,Kachin,2017,G6PD deficiency,12,0,0.0,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-OTHER-G6PD,smru_2017_border.csv,Thailand,Other,2017,G6PD deficiency,121,2,1.7,female_only,sex column = 'female',no,no_pending_sex_accounting
+Thailand-2017-MIXED-G6PD,smru_2017_border.csv,Thailand,“Mixed”,2017,G6PD deficiency,880,20,2.3,female_only,sex column = 'female',no,no_pending_sex_accounting
+TH-1984-KHAMINT-G6PD-F,thailand_1970_1999.csv,Thailand,"Kha Mint village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,54,8,14.8,female_only,sex column = 'female',no,no_pending_sex_accounting
+TH-1984-THASONGKORN-G6PD-M,thailand_1970_1999.csv,Thailand,"Tha Song Korn village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,50,4,8.0,male_only,sex column = 'male',yes,yes
+TH-1984-THASONGKORN-G6PD-F,thailand_1970_1999.csv,Thailand,"Tha Song Korn village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,69,8,11.6,female_only,sex column = 'female',no,no_pending_sex_accounting
+TH-1984-NATAKANG-G6PD-F,thailand_1970_1999.csv,Thailand,"Na Ta Kang village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,78,8,10.2,female_only,sex column = 'female',no,no_pending_sex_accounting
+TH-1984-BHATHONG-G6PD-M,thailand_1970_1999.csv,Thailand,"Bha Thong village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,83,5,6.0,male_only,sex column = 'male',yes,yes
+TH-1984-BHATHONG-G6PD-F,thailand_1970_1999.csv,Thailand,"Bha Thong village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,59,2,3.4,female_only,sex column = 'female',no,no_pending_sex_accounting
+TH-1984-HINTAG-G6PD-M,thailand_1970_1999.csv,Thailand,"Hin Tag village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,28,2,7.1,male_only,sex column = 'male',yes,yes
+TH-1984-HINTAG-G6PD-F,thailand_1970_1999.csv,Thailand,"Hin Tag village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,32,2,6.2,female_only,sex column = 'female',no,no_pending_sex_accounting
+TH-1984-COMEWHAE-G6PD-M,thailand_1970_1999.csv,Thailand,"Come Whae village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,54,4,7.4,male_only,sex column = 'male',yes,yes
+TH-1984-COMEWHAE-G6PD-F,thailand_1970_1999.csv,Thailand,"Come Whae village, Pannanikom district, Sakon Nakhon province, northeast Thailand",1984,G6PD deficiency,39,1,2.6,female_only,sex column = 'female',no,no_pending_sex_accounting
+BG-1980-I-G6PD,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band I: 0-199 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,5739,205,3.57,not_stated,,no,no_pending_sex_accounting
+BG-1980-II-G6PD,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band II: 200-999 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,3944,136,3.45,not_stated,,no,no_pending_sex_accounting
+BG-1980-III-G6PD,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band III: 1000+ m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,279,3,1.08,not_stated,,no,no_pending_sex_accounting
+BG-1980-TOTAL-G6PD,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band Total (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,9962,344,3.45,not_stated,,no,no_pending_sex_accounting
+BG-1980-I-G6PDBTH,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band I: 0-199 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,886,38,4.29,not_stated,,no,no_pending_sex_accounting
+BG-1980-I-DOUBLE,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band I: 0-199 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency with beta-thalassaemia trait,886,1,0.11,not_stated,,no,no_pending_sex_accounting
+BG-1980-II-G6PDBTH,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band II: 200-999 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,532,15,2.82,not_stated,,no,no_pending_sex_accounting
+BG-1980-II-DOUBLE,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band II: 200-999 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency with beta-thalassaemia trait,532,5,0.94,not_stated,,no,no_pending_sex_accounting
+BG-1980-III-G6PDBTH,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band III: 1000+ m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,78,1,1.28,not_stated,,no,no_pending_sex_accounting
+BG-1980-III-DOUBLE,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band III: 1000+ m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency with beta-thalassaemia trait,78,0,0.0,not_stated,,no,no_pending_sex_accounting
+BG-1980-TOTAL-G6PDBTH,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band Total (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency,1496,54,3.61,not_stated,,no,no_pending_sex_accounting
+BG-1980-TOTAL-DOUBLE,tzoneva_1980_bulgaria.csv,Bulgaria,"Bulgaria, altitude band Total (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",1980,G6PD deficiency with beta-thalassaemia trait,1496,6,0.4,not_stated,,no,no_pending_sex_accounting

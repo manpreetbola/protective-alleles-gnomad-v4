@@ -37,16 +37,24 @@ That is an argument for them and also against them. They are not independent of 
 of the same papers feed it, and they are not `population_random` in the trial sense. Each row's
 `sampling_design` has to come from the paper, and I am not defaulting any of them.
 
-## The blocker, stated plainly
+## The sex audit, done
 
-**I have not verified sex composition per row, so I am not claiming these are promotable yet.** This
-issue says never infer sex composition from a population label, and the X-linked denominator rule
-turns on exactly that. Some source tables are male-only and support
-`allele_denominator_from_hemizygous_males` directly. Others pool sexes, and those cannot promote
-without sex-level accounting rather than a diploid fallback.
+This issue says never infer sex composition from a population label, so I audited it from what each
+row itself records, and left anything unstated unresolved. The audit is committed at
+`pilot/genomeos/g6pd_sex_audit.csv` with the evidence string used for every row.
 
-So the sequence I would propose is: audit sex composition for the 88, promote the male-only subset
-first, and leave the pooled rows unresolved rather than deriving anything.
+| class | rows | what it means for the denominator |
+|---|---:|---|
+| `male_only` | **25** | `allele_denominator_from_hemizygous_males` applies directly, no assumption |
+| `both_sexes` | 22 | needs sex-level accounting, cannot use a diploid fallback |
+| `female_only` | 28 | the hemizygous derivation does not apply at all |
+| `not_stated` | 13 | unresolved, stays out |
+
+**So the offer today is 25 rows, not 88.** The other 63 clear the count rule and do not clear the
+X-linked denominator rule, and I am not going to derive anything to close that gap. Most
+classifications come from an explicit `sex` column in the ledger row rather than from prose, which is
+the strongest form of this evidence available; the 13 unstated rows have nothing in the row to read,
+and a paper would have to be reopened to settle them.
 
 ## Format
 
