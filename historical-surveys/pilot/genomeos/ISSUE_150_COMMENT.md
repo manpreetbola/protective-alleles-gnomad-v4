@@ -1,0 +1,59 @@
+Draft comment for genomeOS/genomeOS issue #150. NOT POSTED. Mannu posts it.
+
+---
+
+Offering a concrete row set against this issue, since it asks for a predeclared set of original
+population measurements and the ledger behind it is public and already assembled.
+
+## What the rows are
+
+An independent literature ledger, public at `github.com/manpreetbola/protective-alleles-gnomad-v4`
+under `historical-surveys/`, holds 202 G6PD deficiency rows across 15 files. Of those, **88 print
+both a denominator and a count whose percentage recomputes from them**, which clears the count rule
+in `docs/literature-evidence-curation.md` without any derivation: `count_basis = reported`, not
+`frequency_reconstructed`.
+
+| file | rows |
+|---|---:|
+| ethiopia_2018_woredas.csv | 21 |
+| nepal_2020_districts.csv | 15 |
+| tzoneva_1980_bulgaria.csv | 12 |
+| balgir_2010_kharia.csv | 11 |
+| smru_2017_border.csv | 11 |
+| thailand_1970_1999.csv | 10 |
+| iran_1970_1999.csv | 5 |
+| alriyami_2001_oman.csv, cyprus_1973_1999.csv, greece_1970_1999.csv | 1 each |
+
+Years span 1974 to 2020, clustered in the 1980s (25) and 2010s (43). Every row maps to
+`phenotype:g6pd-deficiency`, which already exists, so nothing here waits on a new entity.
+
+## What this issue adds that a count audit does not
+
+#415 measures the shape of the existing survey layer and finds 48 of 95 countries resting on one
+citation. These rows are a different kind of input: retrospective literature measurements, largely
+from the 1970s and 1980s, in places the survey layer covers thinly or once.
+
+That is an argument for them and also against them. They are not independent of Howes, because many
+of the same papers feed it, and they are not `population_random` in the trial sense. Each row's
+`sampling_design` has to come from the paper, and I am not defaulting any of them.
+
+## The blocker, stated plainly
+
+**I have not verified sex composition per row, so I am not claiming these are promotable yet.** This
+issue says never infer sex composition from a population label, and the X-linked denominator rule
+turns on exactly that. Some source tables are male-only and support
+`allele_denominator_from_hemizygous_males` directly. Others pool sexes, and those cannot promote
+without sex-level accounting rather than a diploid fallback.
+
+So the sequence I would propose is: audit sex composition for the 88, promote the male-only subset
+first, and leave the pooled rows unresolved rather than deriving anything.
+
+## Format
+
+The rows are currently in a 19-column campaign schema, not the 37-column literature-evidence
+contract. Converting them is work, not a formality, and I would rather do it once against the shape
+you want than twice. Is the right next step a small batch converted to the 37-column form with all
+19 field-evidence decisions, on the male-only subset, so the shape can be checked before the rest is
+converted?
+
+Reproduce the counts with `python scripts/promotable_counts.py` in the ledger repository.
