@@ -1,4 +1,6 @@
-Draft comment for genomeOS/genomeOS issue #515. NOT POSTED. Mannu posts it.
+POSTED to genomeOS/genomeOS issue #515 on 2026-12-04: https://github.com/genomeOS/genomeOS/issues/515#issuecomment-7430587634
+
+This file is the text that was posted. Nothing here is pending.
 
 ---
 
