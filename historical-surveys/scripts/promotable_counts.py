@@ -70,7 +70,7 @@ def main():
                     s["counted"] += 1
                     try:
                         ni, ci = int(float(n)), int(float(c))
-                        pf = float(pct.replace("%", "").strip())
+                        pf = float(pct.replace("%", "").replace("\u00b7", ".").strip())  # middle dot is a decimal point in surveys.csv
                         if abs(ci / ni * 100.0 - pf) <= max(0.051, pf * 0.011):
                             s["promotable"] += 1
                     except Exception:

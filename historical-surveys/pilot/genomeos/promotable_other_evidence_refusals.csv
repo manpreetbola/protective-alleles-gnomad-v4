@@ -1,0 +1,37 @@
+ledger_row_id,bucket,place,country,missing,why
+BG-1980-I-G6PD,G6PD,"Bulgaria, altitude band I: 0-199 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-I-G6PDBTH,G6PD,"Bulgaria, altitude band I: 0-199 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-I-DOUBLE,G6PD,"Bulgaria, altitude band I: 0-199 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-II-G6PD,G6PD,"Bulgaria, altitude band II: 200-999 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-II-G6PDBTH,G6PD,"Bulgaria, altitude band II: 200-999 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-II-DOUBLE,G6PD,"Bulgaria, altitude band II: 200-999 m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-III-G6PD,G6PD,"Bulgaria, altitude band III: 1000+ m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-III-G6PDBTH,G6PD,"Bulgaria, altitude band III: 1000+ m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-III-DOUBLE,G6PD,"Bulgaria, altitude band III: 1000+ m (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-TOTAL-G6PD,G6PD,"Bulgaria, altitude band Total (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-TOTAL-G6PDBTH,G6PD,"Bulgaria, altitude band Total (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+BG-1980-TOTAL-DOUBLE,G6PD,"Bulgaria, altitude band Total (Plovdiv, Blagoevgrad, Smolyan, Vratsa, Vidin)",Bulgaria,coordinate,the place was refused by the geocoder
+GR-1985-WTHRACE-G6PD,G6PD,"Western Thrace, Greece",Greece,sampling_design,a required field is not readable from the source
+IR-1977-BANDARABBAS-G6PD,G6PD,"Bandar-Abbas, Malaria Laboratory of the Bandar-Abbas Malaria Unit",Iran,disease_ascertainment_excluded,a required field is not readable from the source
+Thailand-2017-BURMAN-G6PD,G6PD,Burman,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-KACHIN-G6PD,G6PD,Kachin,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-MON-G6PD,G6PD,Mon,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-OTHER-G6PD,G6PD,Other,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-PAOH-G6PD,G6PD,Pa Oh,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-POEKAREN-G6PD,G6PD,Poe Karen,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-RAKHINE-G6PD,G6PD,Rakhine,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-SGAWKAREN-G6PD,G6PD,Sgaw Karen,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-SHAN-G6PD,G6PD,Shan,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-MIXED-G6PD,G6PD,“Mixed”,Thailand,coordinate,the place was refused by the geocoder
+Thailand-2017-MUSLIM-G6PD,G6PD,“Muslim”,Thailand,coordinate,the place was refused by the geocoder
+GR-1952-ATHENS116,HbS,Athens,Greece,disease_ascertainment_excluded,a required field is not readable from the source
+GR-1952-GIPSIES,HbS,Athens,Greece,sampling_design,a required field is not readable from the source
+GR-1953-110,HbS,Athens and elsewhere in Greece (not Petromagoula),Greece,coordinate,the place was refused by the geocoder
+IN-2013-ALLSIXCITIES-SICKLECE,HbS,All six cities,India,coordinate,the place was refused by the geocoder
+VER-Bombay,HbS,Bombay,India,sampling_design,a required field is not readable from the source
+VER-Bombay-MixedGroup,HbS,Bombay,India,sampling_design,a required field is not readable from the source
+VER-Charotar-Nadiad,HbS,"Charotar, Nadiad",India,sampling_design,a required field is not readable from the source
+VER-Navsari-taluka,HbS,Navsari taluka,India,sampling_design,a required field is not readable from the source
+IQ-2010-TOTAL-SC,HbS,"Total district, Dohuk governorate",Iraq,coordinate,the place was refused by the geocoder
+IT-1978-CAGLIARI-ORISTANO-HBS,HbS,"Cagliari and Oristano provinces, southern Sardinia",Italy,coordinate,the place was refused by the geocoder
+TR-1955-MERSIN,HbS,Mersin and Catalkeli village near Tarsus,Turkey,coordinate,the place was refused by the geocoder

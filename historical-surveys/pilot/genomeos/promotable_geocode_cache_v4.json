@@ -1,0 +1,1340 @@
+{
+ "Bulgaria": {
+  "lat": 42.6073975,
+  "lon": 25.4856617,
+  "display_name": "\u0411\u044a\u043b\u0433\u0430\u0440\u0438\u044f",
+  "boundingbox": [
+   "41.2353678",
+   "44.2162232",
+   "22.3571459",
+   "28.8875409"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Cyprus": {
+  "lat": 34.9823018,
+  "lon": 33.1451285,
+  "display_name": "\u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s",
+  "boundingbox": [
+   "34.4383706",
+   "35.9132520",
+   "32.0227581",
+   "34.8553182"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Ethiopia": {
+  "lat": 10.2116702,
+  "lon": 38.6521203,
+  "display_name": "\u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "3.3974480",
+   "14.8943383",
+   "32.9975838",
+   "47.9823797"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Greece": {
+  "lat": 38.9953683,
+  "lon": 21.9877132,
+  "display_name": "\u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "34.7188863",
+   "41.7488889",
+   "19.1127535",
+   "29.6838100"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "India": {
+  "lat": 22.3511148,
+  "lon": 78.6677428,
+  "display_name": "India",
+  "boundingbox": [
+   "6.5531169",
+   "35.6729307",
+   "67.9160885",
+   "97.3950905"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Iran": {
+  "lat": 32.6475314,
+  "lon": 54.5643516,
+  "display_name": "\u0627\u06cc\u0631\u0627\u0646",
+  "boundingbox": [
+   "24.8353084",
+   "39.7824624",
+   "44.0318908",
+   "63.3332704"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Iraq": {
+  "lat": 33.0955793,
+  "lon": 44.1749775,
+  "display_name": "\u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "29.0585661",
+   "37.3806687",
+   "38.7926388",
+   "49.1067706"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Italy": {
+  "lat": 42.6384261,
+  "lon": 12.674297,
+  "display_name": "Italia",
+  "boundingbox": [
+   "35.2889616",
+   "47.0921485",
+   "6.6272658",
+   "18.7844746"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Nepal": {
+  "lat": 28.3780464,
+  "lon": 83.9999901,
+  "display_name": "\u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "26.3477581",
+   "30.4469450",
+   "80.0570812",
+   "88.2015257"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Oman": {
+  "lat": 21.0000287,
+  "lon": 57.0036901,
+  "display_name": "\u0639\u0645\u0627\u0646",
+  "boundingbox": [
+   "16.4649608",
+   "26.7026780",
+   "52.0000004",
+   "60.0545770"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Thailand": {
+  "lat": 14.8971921,
+  "lon": 100.83273,
+  "display_name": "\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+  "boundingbox": [
+   "5.6128510",
+   "20.4648135",
+   "97.3438072",
+   "105.6368120"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Turkey": {
+  "lat": 39.294076,
+  "lon": 35.2316631,
+  "display_name": "T\u00fcrkiye",
+  "boundingbox": [
+   "35.8058974",
+   "42.2970000",
+   "25.5656305",
+   "44.8176638"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Abobo woreda, Ethiopia": {
+  "lat": 7.85,
+  "lon": 34.55,
+  "display_name": "Abobo Woreda, Agnuak, \u130b\u121d\u1264\u120b \u1215\u12dd\u1266\u127d \u12ad\u120d\u120d Gambela \u062c\u0627\u0645\u0628\u0644\u0627, \u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "7.1500000",
+   "8.5500000",
+   "33.8500000",
+   "35.2500000"
+  ],
+  "type": "county",
+  "category": "place"
+ },
+ "Achefer woreda, Ethiopia": null,
+ "Achefer woreda": null,
+ "Amhara, Ethiopia": {
+  "lat": 11.5,
+  "lon": 38.5,
+  "display_name": "\u12a0\u121b\u122b \u12ad\u120d\u120d, \u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "8.7158939",
+   "13.7782172",
+   "35.2557046",
+   "40.2133362"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Adama woreda, Ethiopia": null,
+ "Adama woreda": null,
+ "Oromia, Ethiopia": {
+  "lat": 7.6721644,
+  "lon": 40.0299727,
+  "display_name": "\u12a6\u122e\u121a\u12eb \u12ad\u120d\u120d Oromia \u0623\u0648\u0631\u0648\u0645\u064a\u0627, \u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "3.5094475",
+   "10.3913094",
+   "34.1455170",
+   "42.9807986"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Akre, Iraq": {
+  "lat": 36.8481431,
+  "lon": 43.0345936,
+  "display_name": "Akre, Shawanm, \u062a\u0627\u062e\u06ce \u0645\u0647\u0627\u0628\u0627\u062f, \u062f\u06be\u06c6\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u0643, \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u06a9, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, 42001, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8473101",
+   "36.8489760",
+   "43.0341804",
+   "43.0350068"
+  ],
+  "type": "residential",
+  "category": "highway"
+ },
+ "Akre": {
+  "lat": -9.0478679,
+  "lon": -70.5264976,
+  "display_name": "Acre, Regi\u00e3o Norte, Brasil",
+  "boundingbox": [
+   "-11.1475059",
+   "-7.1130610",
+   "-73.9830625",
+   "-66.6238019"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Dohuk, Iraq": {
+  "lat": 36.8542598,
+  "lon": 42.9924528,
+  "display_name": "\u062f\u06be\u06c6\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u0643, \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u06a9, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, 42001, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.6942598",
+   "37.0142598",
+   "42.8324528",
+   "43.1524528"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Athens, Greece": {
+  "lat": 37.9755648,
+  "lon": 23.7348324,
+  "display_name": "\u0391\u03b8\u03ae\u03bd\u03b1, \u0394\u03ae\u03bc\u03bf\u03c2 \u0391\u03b8\u03b7\u03bd\u03b1\u03af\u03c9\u03bd, \u03a0\u03b5\u03c1\u03b9\u03c6\u03b5\u03c1\u03b5\u03b9\u03b1\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u039a\u03b5\u03bd\u03c4\u03c1\u03b9\u03ba\u03bf\u03cd \u03a4\u03bf\u03bc\u03ad\u03b1 \u0391\u03b8\u03b7\u03bd\u03ce\u03bd, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u0391\u03c4\u03c4\u03b9\u03ba\u03ae\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u0391\u03c4\u03c4\u03b9\u03ba\u03ae\u03c2, 105 57, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "37.8155648",
+   "38.1355648",
+   "23.5748324",
+   "23.8948324"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Athens and elsewhere in Greece, Greece": null,
+ "Athens and elsewhere in Greece": null,
+ "Bahir Dar Zuria woreda, Ethiopia": null,
+ "Bahir Dar Zuria woreda": null,
+ "Bandar-Abbas, Iran": {
+  "lat": 27.1842023,
+  "lon": 56.2892533,
+  "display_name": "\u0634\u0647\u0631 \u0628\u0646\u062f\u0631\u0639\u0628\u0627\u0633, \u0628\u062e\u0634 \u0645\u0631\u06a9\u0632\u06cc \u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u0628\u0646\u062f\u0631\u0639\u0628\u0627\u0633, \u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u0628\u0646\u062f\u0631\u0639\u0628\u0627\u0633, \u0627\u0633\u062a\u0627\u0646 \u0647\u0631\u0645\u0632\u06af\u0627\u0646, \u0627\u06cc\u0631\u0627\u0646",
+  "boundingbox": [
+   "27.1284550",
+   "27.2560745",
+   "56.1899185",
+   "56.4040839"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Bangalore, India": {
+  "lat": 12.9767936,
+  "lon": 77.590082,
+  "display_name": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+  "boundingbox": [
+   "12.8334905",
+   "13.1426196",
+   "77.4598797",
+   "77.7840639"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Banke, Nepal": {
+  "lat": 28.0960951,
+  "lon": 81.7714408,
+  "display_name": "\u092c\u093e\u0901\u0915\u0947, \u0932\u0941\u092e\u094d\u092c\u093f\u0928\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "27.8536315",
+   "28.3381548",
+   "81.4988191",
+   "82.1940544"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Bardarash, Iraq": {
+  "lat": 36.5026998,
+  "lon": 43.5889075,
+  "display_name": "\u0628\u06d5\u0631\u062f\u06d5\u0695\u06d5\u0634, \u0646\u0627\u062d\u064a\u0629 \u0645\u0631\u06a9\u0632 \u0642\u0636\u0627\u0621 \u0628\u0631\u062f\u0631\u0634, \u0642\u0636\u0627\u0621 \u0628\u0631\u062f\u0631\u0634, \u0645\u062d\u0627\u0641\u0638\u0629 \u0646\u06cc\u0646\u0648\u0649, 40021, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.4626998",
+   "36.5426998",
+   "43.5489075",
+   "43.6289075"
+  ],
+  "type": "town",
+  "category": "place"
+ },
+ "Bardiya, Nepal": {
+  "lat": 28.3714635,
+  "lon": 81.4515431,
+  "display_name": "\u092c\u0930\u094d\u0926\u093f\u092f\u093e, \u0932\u0941\u092e\u094d\u092c\u093f\u0928\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "28.0680002",
+   "28.6747931",
+   "81.0597678",
+   "81.7670310"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Berentin village, Iran": null,
+ "Berentin village": null,
+ "Minab, Iran": {
+  "lat": 27.1505605,
+  "lon": 57.0752814,
+  "display_name": "\u0645\u06cc\u0646\u0627\u0628, \u062f\u0647\u0633\u062a\u0627\u0646 \u062d\u0648\u0645\u0647, \u0628\u062e\u0634 \u0645\u0631\u06a9\u0632\u06cc \u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u0645\u06cc\u0646\u0627\u0628, \u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u0645\u06cc\u0646\u0627\u0628, \u0627\u0633\u062a\u0627\u0646 \u0647\u0631\u0645\u0632\u06af\u0627\u0646, \u0627\u06cc\u0631\u0627\u0646",
+  "boundingbox": [
+   "27.1105605",
+   "27.1905605",
+   "57.0352814",
+   "57.1152814"
+  ],
+  "type": "town",
+  "category": "place"
+ },
+ "Bha Thong village, Thailand": null,
+ "Bha Thong village": null,
+ "Pannanikom, Thailand": null,
+ "Pannanikom": null,
+ "Sakon Nakhon, Thailand": {
+  "lat": 17.1904453,
+  "lon": 103.9730898,
+  "display_name": "\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e2a\u0e01\u0e25\u0e19\u0e04\u0e23, \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+  "boundingbox": [
+   "16.7722558",
+   "18.0889458",
+   "103.2506949",
+   "104.4352781"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Bombay, India": {
+  "lat": 19.054999,
+  "lon": 72.8692035,
+  "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "boundingbox": [
+   "18.8921596",
+   "19.2694771",
+   "72.7760124",
+   "72.9817485"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Burman, Thailand": null,
+ "Burman": {
+  "lat": 35.353538,
+  "lon": -5.0627383,
+  "display_name": "Bouroumane \u0628\u0648\u0631\u0645\u0627\u0646, Tizgane \u062a\u0632\u0643\u0627\u0646, Ca\u00efdat de Kaa Asrass \u0642\u064a\u0627\u062f\u0629 \u0642\u0627\u0639 \u0623\u0633\u0631\u0627\u0633, Cercle de Bou Ahmed \u062f\u0627\u0626\u0631\u0629 \u0628\u0648 \u0623\u062d\u0645\u062f, Province de Chefchaouen \u2d5c\u2d5b\u2d3b\u2d3c\u2d5c\u2d5b\u2d30\u2d61\u2d3b\u2d4f \u0625\u0642\u0644\u064a\u0645 \u0634\u0641\u0634\u0627\u0648\u0646, Tanger-T\u00e9touan-Al Hoce\u00efma \u2d5f\u2d30\u2d4f\u2d4a-\u2d5f\u2d49\u2d5c\u2d30\u2d61\u2d49\u2d4f-\u2d4d\u2d43\u2d53\u2d59\u2d49\u2d4e\u2d30 \u0637\u0646\u062c\u0629 \u062a\u0637\u0648\u0627\u0646 \u0627\u0644\u062d\u0633\u064a\u0645\u0629, Maroc \u2d4d\u2d4e\u2d56\u2d54\u2d49\u2d31 \u0627\u0644\u0645\u063a\u0631\u0628",
+  "boundingbox": [
+   "35.3335380",
+   "35.3735380",
+   "-5.0827383",
+   "-5.0427383"
+  ],
+  "type": "hamlet",
+  "category": "place"
+ },
+ "Central Dohuk, Iraq": {
+  "lat": 36.867367,
+  "lon": 42.8374422,
+  "display_name": "Iraq Energy Oil, \u0695\u06ce\u06af\u0627\u06cc \u062f\u0647\u06c6\u06a9 - \u0632\u0627\u062e\u06c6, Semel, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, 42003, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8673170",
+   "36.8674170",
+   "42.8373922",
+   "42.8374922"
+  ],
+  "type": "fuel",
+  "category": "amenity"
+ },
+ "Central Dohuk": {
+  "lat": 36.8542598,
+  "lon": 42.9924528,
+  "display_name": "\u062f\u06be\u06c6\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u0643, \u0642\u06d5\u0632\u0627\u06cc \u062f\u0647\u06c6\u06a9, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, 42001, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.6942598",
+   "37.0142598",
+   "42.8324528",
+   "43.1524528"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Chandnimal village, India": null,
+ "Chandnimal village": null,
+ "Sundargarh, India": {
+  "lat": 22.0605153,
+  "lon": 83.9359154,
+  "display_name": "Sundargarh, Odisha, India",
+  "boundingbox": [
+   "21.5898658",
+   "22.5319420",
+   "83.5350501",
+   "85.3774166"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Charotar, India": {
+  "lat": 22.9942632,
+  "lon": 72.6107389,
+  "display_name": "Charotar Patel Society, Dalal Colony, Maninagar, Maninagar Taluka, Ahmedabad, Gujarat, 380008, India",
+  "boundingbox": [
+   "22.9935867",
+   "22.9949396",
+   "72.6106084",
+   "72.6108695"
+  ],
+  "type": "residential",
+  "category": "highway"
+ },
+ "Charotar": {
+  "lat": 22.9942632,
+  "lon": 72.6107389,
+  "display_name": "Charotar Patel Society, Dalal Colony, Maninagar, Maninagar Taluka, Ahmedabad, Gujarat, 380008, India",
+  "boundingbox": [
+   "22.9935867",
+   "22.9949396",
+   "72.6106084",
+   "72.6108695"
+  ],
+  "type": "residential",
+  "category": "highway"
+ },
+ "Nadiad, India": {
+  "lat": 22.6895535,
+  "lon": 72.8713603,
+  "display_name": "Nadiad, Nadlad City Taluka, Kheda, Gujarat, 387001, India",
+  "boundingbox": [
+   "22.5295535",
+   "22.8495535",
+   "72.7113603",
+   "73.0313603"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Chitwan, Nepal": {
+  "lat": 27.618086,
+  "lon": 84.4536201,
+  "display_name": "\u091a\u093f\u0924\u0935\u0928 \u091c\u093f\u0932\u094d\u0932\u093e, \u092c\u093e\u0917\u092e\u0924\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "27.3561319",
+   "27.8808790",
+   "83.9193619",
+   "84.7963669"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Come Whae village, Thailand": null,
+ "Come Whae village": null,
+ "Cyprus, Cyprus": {
+  "lat": 35.1293931,
+  "lon": 33.229783,
+  "display_name": "\u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s",
+  "boundingbox": [
+   "34.5624034",
+   "35.6959501",
+   "32.2692130",
+   "34.5885402"
+  ],
+  "type": "island",
+  "category": "place"
+ },
+ "Dadeldhura, Nepal": {
+  "lat": 29.2091933,
+  "lon": 80.5008657,
+  "display_name": "\u0921\u0921\u0947\u0932\u0927\u0941\u0930\u093e, \u0938\u0941\u0926\u0942\u0930\u092a\u0936\u094d\u091a\u093f\u092e \u092a\u094d\u0930\u0926\u0947\u0936, 10300, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "28.9937156",
+   "29.4250987",
+   "80.1837525",
+   "80.7856631"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Delhi, India": {
+  "lat": 28.6664535,
+  "lon": 77.2169781,
+  "display_name": "Delhi, Old Delhi, Delhi, India",
+  "boundingbox": [
+   "28.4046285",
+   "28.8834464",
+   "76.8388351",
+   "77.3453379"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Dibrugarh, India": {
+  "lat": 27.4844597,
+  "lon": 94.9019447,
+  "display_name": "Dibrugarh, Dibrugarh East, Dibrugarh, Assam, 786001, India",
+  "boundingbox": [
+   "27.3244597",
+   "27.6444597",
+   "94.7419447",
+   "95.0619447"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Ethiopia, Ethiopia": {
+  "lat": 9.0173618,
+  "lon": 38.7503284,
+  "display_name": "National Bank Of Ethiopia, Sudan Street, \u12a0\u121d\u1263\u1233\u12f0\u122d, \u12a0\u1308\u1293\u129d\u12f0\u1242\u1245 \u1355\u122e\u1300\u12ad\u1275 Microlink Project, Lideta, \u12a0\u12f2\u1235 \u12a0\u1260\u1263, 3131, \u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "9.0171274",
+   "9.0177467",
+   "38.7500247",
+   "38.7506397"
+  ],
+  "type": "bank",
+  "category": "amenity"
+ },
+ "Gohreh village, Iran": {
+  "lat": 27.7403658,
+  "lon": 56.0725972,
+  "display_name": "\u06af\u0647\u0631\u0647, \u062f\u0647\u0633\u062a\u0627\u0646 \u06af\u0647\u0631\u0647, \u0628\u062e\u0634 \u0641\u06cc\u0646, \u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u0628\u0646\u062f\u0631\u0639\u0628\u0627\u0633, \u0627\u0633\u062a\u0627\u0646 \u0647\u0631\u0645\u0632\u06af\u0627\u0646, \u0627\u06cc\u0631\u0627\u0646",
+  "boundingbox": [
+   "27.7203658",
+   "27.7603658",
+   "56.0525972",
+   "56.0925972"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Goma woreda, Ethiopia": null,
+ "Goma woreda": {
+  "lat": 9.01678,
+  "lon": 38.7458004,
+  "display_name": "Lideta S/City Woreda 9 Admin. Office, Sudan Street, \u130e\u121b \u1241\u1320\u1263 Goma Kuteba, Lideta, \u12a0\u12f2\u1235 \u12a0\u1260\u1263, 3131, \u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "9.0167186",
+   "9.0168414",
+   "38.7455995",
+   "38.7460013"
+  ],
+  "type": "government",
+  "category": "office"
+ },
+ "Greece, Greece": {
+  "lat": 43.2090179,
+  "lon": -77.704665,
+  "display_name": "Greece, Town of Greece, Monroe County, New York, 14626, United States",
+  "boundingbox": [
+   "43.1942349",
+   "43.2238090",
+   "-77.7320383",
+   "-77.6773713"
+  ],
+  "type": "census",
+  "category": "boundary"
+ },
+ "Hansapore village, India": null,
+ "Hansapore village": null,
+ "Navsari taluka, India": {
+  "lat": 20.9496755,
+  "lon": 73.0007635,
+  "display_name": "Navsari Taluka, Navsari, Gujarat, India",
+  "boundingbox": [
+   "20.8732065",
+   "21.0261104",
+   "72.9050942",
+   "73.1259845"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Hin Tag village, Thailand": null,
+ "Hin Tag village": null,
+ "Hormozgan, Iran": {
+  "lat": 27.7198095,
+  "lon": 56.335807,
+  "display_name": "\u0627\u0633\u062a\u0627\u0646 \u0647\u0631\u0645\u0632\u06af\u0627\u0646, \u0627\u06cc\u0631\u0627\u0646",
+  "boundingbox": [
+   "25.1992316",
+   "28.7907338",
+   "52.4816508",
+   "59.2357725"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Imadia, Iraq": null,
+ "Imadia": null,
+ "Jawi woreda, Ethiopia": null,
+ "Jawi woreda": null,
+ "Kachin, Thailand": {
+  "lat": 13.9510863,
+  "lon": 100.5232164,
+  "display_name": "\u0e04\u0e25\u0e2d\u0e07\u0e1a\u0e32\u0e07\u0e01\u0e30\u0e08\u0e35\u0e19, \u0e1a\u0e49\u0e32\u0e19\u0e1a\u0e32\u0e07\u0e19\u0e32\u0e07\u0e1a\u0e38\u0e0d, \u0e15\u0e33\u0e1a\u0e25\u0e1a\u0e32\u0e07\u0e04\u0e39\u0e27\u0e31\u0e14, \u0e40\u0e17\u0e28\u0e1a\u0e32\u0e25\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e1a\u0e32\u0e07\u0e04\u0e39\u0e27\u0e31\u0e14, \u0e2d\u0e33\u0e40\u0e20\u0e2d\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e1b\u0e17\u0e38\u0e21\u0e18\u0e32\u0e19\u0e35, \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e1b\u0e17\u0e38\u0e21\u0e18\u0e32\u0e19\u0e35, 12000, \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+  "boundingbox": [
+   "13.9434658",
+   "13.9579276",
+   "100.5222613",
+   "100.5250807"
+  ],
+  "type": "river",
+  "category": "waterway"
+ },
+ "Kachin": {
+  "lat": 26.0207656,
+  "lon": 97.4919258,
+  "display_name": "\u1000\u1001\u103b\u1004\u103a\u1015\u103c\u100a\u103a\u1014\u101a\u103a, \u1019\u103c\u1014\u103a\u1019\u102c",
+  "boundingbox": [
+   "23.6332454",
+   "28.5478350",
+   "95.8061723",
+   "98.7820029"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Kailali, Nepal": {
+  "lat": 28.731525,
+  "lon": 80.9036983,
+  "display_name": "\u0915\u0948\u0932\u093e\u0932\u0940, \u0938\u0941\u0926\u0942\u0930\u092a\u0936\u094d\u091a\u093f\u092e \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "28.3943233",
+   "29.0688988",
+   "80.4680771",
+   "81.2878908"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Kanchanpur, Nepal": {
+  "lat": 26.8282667,
+  "lon": 85.802094,
+  "display_name": "\u0915\u0902\u091a\u0928\u092a\u0941\u0930, Ramgopalpur-05, \u0930\u093e\u092e\u0917\u094b\u092a\u093e\u0932\u092a\u0941\u0930, \u0930\u093e\u092e\u0917\u094b\u092a\u093e\u0932\u092a\u0941\u0930 \u0928\u0917\u0930\u092a\u093e\u0932\u093f\u0915\u093e, \u092e\u0939\u094b\u0924\u094d\u0924\u0930\u0940 \u091c\u093f\u0932\u094d\u0932\u093e, \u092e\u0927\u0947\u0936 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "26.8082667",
+   "26.8482667",
+   "85.7820940",
+   "85.8220940"
+  ],
+  "type": "hamlet",
+  "category": "place"
+ },
+ "Kapilvastu, Nepal": {
+  "lat": 27.6192377,
+  "lon": 82.9822266,
+  "display_name": "\u0915\u092a\u093f\u0932\u0935\u0938\u094d\u0924\u0941, \u0932\u0941\u092e\u094d\u092c\u093f\u0928\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "27.4178941",
+   "27.8206016",
+   "82.6961831",
+   "83.2329203"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Kha Mint village, Thailand": null,
+ "Kha Mint village": {
+  "lat": 35.1397329,
+  "lon": -80.6807962,
+  "display_name": "Mint Lake Village, Homestead, Mint Hill, Mecklenburg County, North Carolina, United States",
+  "boundingbox": [
+   "35.1378437",
+   "35.1417523",
+   "-80.6824663",
+   "-80.6792381"
+  ],
+  "type": "residential",
+  "category": "landuse"
+ },
+ "Kolkata, India": {
+  "lat": 22.5726459,
+  "lon": 88.3638953,
+  "display_name": "Kolkata, Greater Kolkata, Kolkata, West Bengal, India",
+  "boundingbox": [
+   "22.4335321",
+   "22.6325679",
+   "88.2421429",
+   "88.4589549"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Lare woreda, Ethiopia": null,
+ "Lare woreda": null,
+ "Gambela, Ethiopia": {
+  "lat": 7.8102647,
+  "lon": 34.1822172,
+  "display_name": "\u130b\u121d\u1264\u120b \u1215\u12dd\u1266\u127d \u12ad\u120d\u120d Gambela \u062c\u0627\u0645\u0628\u0644\u0627, \u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "6.9976060",
+   "8.7099302",
+   "32.9975838",
+   "35.3930828"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Latagaon village, India": {
+  "lat": 24.0957606,
+  "lon": 80.8438257,
+  "display_name": "Latagaon, Maihar Tahsil, Maihar, Madhya Pradesh, 485772, India",
+  "boundingbox": [
+   "24.0757606",
+   "24.1157606",
+   "80.8238257",
+   "80.8638257"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Ludhiana, India": {
+  "lat": 30.9090157,
+  "lon": 75.851601,
+  "display_name": "Ludhiana, Ludhiana (West) Tahsil, Ludhiana, Punjab, 141001, India",
+  "boundingbox": [
+   "30.7490157",
+   "31.0690157",
+   "75.6916010",
+   "76.0116010"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Makwanpur, Nepal": {
+  "lat": 27.4365389,
+  "lon": 85.0550812,
+  "display_name": "\u092e\u0915\u0935\u093e\u0928\u092a\u0941\u0930 \u091c\u093f\u0932\u094d\u0932\u093e, \u092c\u093e\u0917\u092e\u0924\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "27.1618519",
+   "27.7111432",
+   "84.6635225",
+   "85.5106221"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Mandir village, India": {
+  "lat": 30.6200862,
+  "lon": 76.4615263,
+  "display_name": "Balahra Mandir, Fatehgarh Sahib Tahsil, Fatehgarh Sahib, Punjab, 140408, India",
+  "boundingbox": [
+   "30.6000862",
+   "30.6400862",
+   "76.4415263",
+   "76.4815263"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Mao-Komo woreda, Ethiopia": null,
+ "Mao-Komo woreda": null,
+ "Benishangul Gumuz, Ethiopia": {
+  "lat": 10.3778251,
+  "lon": 35.5084442,
+  "display_name": "\u1264\u1295\u123b\u1295\u1309\u120d \u1309\u1219\u12dd \u12ad\u120d\u120d Benishangul-Gumuz, \u12a2\u1275\u12ee\u1335\u12eb",
+  "boundingbox": [
+   "8.9512620",
+   "11.9853885",
+   "34.1019414",
+   "36.6987616"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Marcopoulo, Greece": null,
+ "Marcopoulo": null,
+ "Attica, Greece": {
+  "lat": 37.87213,
+  "lon": 23.7975272,
+  "display_name": "\u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u0391\u03c4\u03c4\u03b9\u03ba\u03ae\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u0391\u03c4\u03c4\u03b9\u03ba\u03ae\u03c2, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "35.7414163",
+   "38.3781576",
+   "22.7908061",
+   "24.1734191"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Meng woreda, Ethiopia": null,
+ "Meng woreda": null,
+ "Mersin and Catalkeli village near Tarsus, Turkey": null,
+ "Mersin and Catalkeli village near Tarsus": null,
+ "Mersin, Turkey": {
+  "lat": 36.7978381,
+  "lon": 34.6298391,
+  "display_name": "Mersin, Akdeniz, Mersin, Akdeniz B\u00f6lgesi, 33060, T\u00fcrkiye",
+  "boundingbox": [
+   "36.6378381",
+   "36.9578381",
+   "34.4698391",
+   "34.7898391"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Mirakhedi and Limkheda villages, India": null,
+ "Mirakhedi and Limkheda villages": null,
+ "Dohad, India": {
+  "lat": 24.5175816,
+  "lon": 77.2366335,
+  "display_name": "Dohad, Raghogarh Tahsil, Guna, Madhya Pradesh, India",
+  "boundingbox": [
+   "24.5085432",
+   "24.5269481",
+   "77.2273610",
+   "77.2480890"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Mon, Thailand": {
+  "lat": 13.7331042,
+  "lon": 100.7776584,
+  "display_name": "\u0e21\u0e19\u0e15\u0e4c, \u0e41\u0e02\u0e27\u0e07\u0e25\u0e33\u0e1b\u0e25\u0e32\u0e17\u0e34\u0e27, \u0e40\u0e02\u0e15\u0e25\u0e32\u0e14\u0e01\u0e23\u0e30\u0e1a\u0e31\u0e07, \u0e01\u0e23\u0e38\u0e07\u0e40\u0e17\u0e1e\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23, 10520, \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+  "boundingbox": [
+   "13.7324193",
+   "13.7346079",
+   "100.7747322",
+   "100.7806407"
+  ],
+  "type": "industrial",
+  "category": "landuse"
+ },
+ "Mon": {
+  "lat": 50.4549568,
+  "lon": 3.951958,
+  "display_name": "Mons, Hainaut, Wallonie, Belgi\u00eb / Belgique / Belgien",
+  "boundingbox": [
+   "50.3777076",
+   "50.5138183",
+   "3.8544930",
+   "4.0851725"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Mumbai, India": {
+  "lat": 19.054999,
+  "lon": 72.8692035,
+  "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "boundingbox": [
+   "18.8921596",
+   "19.2694771",
+   "72.7760124",
+   "72.9817485"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Na Ta Kang village, Thailand": null,
+ "Na Ta Kang village": {
+  "lat": 34.0592327,
+  "lon": 91.3641688,
+  "display_name": "\u5eb7\u5854\u514b\u5207\u6751, \u739b\u66f2\u4e61 \u0f51\u0f58\u0f62\u0f0b\u0f46\u0f74\u0f0d, \u5b89\u591a\u53bf \u0f68\u0f0b\u0f58\u0f51\u0f7c\u0f0b\u0f62\u0fab\u0f7c\u0f44\u0f0d, \u90a3\u66f2\u5e02 \u0f53\u0f42\u0f0b\u0f46\u0f74\u0f0b\u0f66\u0f0b\u0f41\u0f74\u0f63\u0f0d, \u897f\u85cf\u81ea\u6cbb\u533a \u0f56\u0f7c\u0f51\u0f0b\u0f62\u0f44\u0f0b\u0f66\u0f90\u0fb1\u0f7c\u0f44\u0f0b\u0f63\u0f97\u0f7c\u0f44\u0f66\u0f0d, \u4e2d\u56fd",
+  "boundingbox": [
+   "34.0392327",
+   "34.0792327",
+   "91.3441688",
+   "91.3841688"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Nawalparasi, Nepal": {
+  "lat": 27.5059879,
+  "lon": 83.7683561,
+  "display_name": "Nawalparasi, Bardaghat Susta-12, \u0928\u0935\u0932\u092a\u0930\u093e\u0938\u0940 \u092a\u0936\u094d\u091a\u093f\u092e / \u092c\u0930\u094d\u0926\u0918\u093e\u091f \u0938\u0941\u0938\u094d\u0924\u093e \u092a\u0936\u094d\u091a\u093f\u092e, Nawalparasi W, \u0932\u0941\u092e\u094d\u092c\u093f\u0928\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, 33007, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "27.5048096",
+   "27.5069438",
+   "83.7678618",
+   "83.7686949"
+  ],
+  "type": "residential",
+  "category": "highway"
+ },
+ "Nawalparasi": {
+  "lat": 27.5059879,
+  "lon": 83.7683561,
+  "display_name": "Nawalparasi, Bardaghat Susta-12, \u0928\u0935\u0932\u092a\u0930\u093e\u0938\u0940 \u092a\u0936\u094d\u091a\u093f\u092e / \u092c\u0930\u094d\u0926\u0918\u093e\u091f \u0938\u0941\u0938\u094d\u0924\u093e \u092a\u0936\u094d\u091a\u093f\u092e, Nawalparasi W, \u0932\u0941\u092e\u094d\u092c\u093f\u0928\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, 33007, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "27.5048096",
+   "27.5069438",
+   "83.7678618",
+   "83.7686949"
+  ],
+  "type": "residential",
+  "category": "highway"
+ },
+ "Nepal, Nepal": {
+  "lat": 29.9127333,
+  "lon": 80.7937159,
+  "display_name": "\u0926\u093e\u0930\u094d\u091a\u0941\u0932\u093e, \u0938\u0941\u0926\u0942\u0930\u092a\u0936\u094d\u091a\u093f\u092e \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "29.6049156",
+   "30.2197159",
+   "80.3641020",
+   "81.1085731"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "North Cyprus, Cyprus": {
+  "lat": 35.2245313,
+  "lon": 33.6252379,
+  "display_name": "Kuzey K\u0131br\u0131s, \u039a\u03cd\u03c0\u03c1\u03bf\u03c2 - K\u0131br\u0131s",
+  "boundingbox": [
+   "35.0030286",
+   "35.9132520",
+   "32.5103051",
+   "34.8553182"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Oman, Oman": {
+  "lat": 22.17,
+  "lon": 58.0,
+  "display_name": "\u0639\u0645\u0627\u0646, \u0648\u0644\u0627\u064a\u0629 \u0633\u0646\u0627\u0648, \u0645\u062d\u0627\u0641\u0638\u0629 \u0634\u0645\u0627\u0644 \u0627\u0644\u0634\u0631\u0642\u064a\u0629, \u0639\u0645\u0627\u0646",
+  "boundingbox": [
+   "21.1700000",
+   "23.1700000",
+   "57.0000000",
+   "59.0000000"
+  ],
+  "type": "region",
+  "category": "place"
+ },
+ "Other, Thailand": {
+  "lat": 7.9476833,
+  "lon": 98.2706549,
+  "display_name": "Kamala Rock Beach, \u0e15\u0e33\u0e1a\u0e25\u0e01\u0e21\u0e25\u0e32, \u0e2d\u0e33\u0e40\u0e20\u0e2d\u0e01\u0e30\u0e17\u0e39\u0e49, \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e20\u0e39\u0e40\u0e01\u0e47\u0e15, \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+  "boundingbox": [
+   "7.9467256",
+   "7.9487652",
+   "98.2684120",
+   "98.2725997"
+  ],
+  "type": "beach",
+  "category": "natural"
+ },
+ "Other": {
+  "lat": 18.5157558,
+  "lon": -77.8347966,
+  "display_name": "other, Mount Zion, Saint James, Cornwall County, Jamaica",
+  "boundingbox": [
+   "18.5151930",
+   "18.5163185",
+   "-77.8353377",
+   "-77.8342555"
+  ],
+  "type": "wood",
+  "category": "natural"
+ },
+ "Pa Oh, Thailand": null,
+ "Pa Oh": {
+  "lat": 40.8058643,
+  "lon": -77.8513634,
+  "display_name": "OH, Serviceberry Road, Houserville, College Township, Centre County, Pennsylvania, 16802, United States",
+  "boundingbox": [
+   "40.8056913",
+   "40.8060373",
+   "-77.8517850",
+   "-77.8509412"
+  ],
+  "type": "parking",
+  "category": "amenity"
+ },
+ "Petromagoula, Greece": {
+  "lat": 39.688198,
+  "lon": 21.8330577,
+  "display_name": "\u03a3\u03b2\u03cc\u03c1\u03bf\u03c2-\u03a0\u03b5\u03c4\u03c1\u03bf\u03bc\u03b1\u03b3\u03bf\u03cd\u03bb\u03b1 (\"\u0395\u03bb\u03bb\u03b7\u03bd\u03bf\u03ba\u03ac\u03c3\u03c4\u03c1\u03bf\u03c5\"-\u039b\u03b9\u03bf\u03c0\u03c1\u03ac\u03c3\u03bf\u03c5), \u039b\u03b9\u03cc\u03c0\u03c1\u03b1\u03c3\u03bf, \u0394\u03ae\u03bc\u03bf\u03c2 \u03a4\u03c1\u03b9\u03ba\u03ba\u03b1\u03af\u03c9\u03bd, \u03a0\u03b5\u03c1\u03b9\u03c6\u03b5\u03c1\u03b5\u03b9\u03b1\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u03a4\u03c1\u03b9\u03ba\u03ac\u03bb\u03c9\u03bd, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2 - \u03a3\u03c4\u03b5\u03c1\u03b5\u03ac\u03c2 \u0395\u03bb\u03bb\u03ac\u03b4\u03bf\u03c2, 421 00, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "39.6714885",
+   "39.7050923",
+   "21.7971340",
+   "21.8630885"
+  ],
+  "type": "nature_reserve",
+  "category": "leisure"
+ },
+ "Petromagoula": {
+  "lat": 39.688198,
+  "lon": 21.8330577,
+  "display_name": "\u03a3\u03b2\u03cc\u03c1\u03bf\u03c2-\u03a0\u03b5\u03c4\u03c1\u03bf\u03bc\u03b1\u03b3\u03bf\u03cd\u03bb\u03b1 (\"\u0395\u03bb\u03bb\u03b7\u03bd\u03bf\u03ba\u03ac\u03c3\u03c4\u03c1\u03bf\u03c5\"-\u039b\u03b9\u03bf\u03c0\u03c1\u03ac\u03c3\u03bf\u03c5), \u039b\u03b9\u03cc\u03c0\u03c1\u03b1\u03c3\u03bf, \u0394\u03ae\u03bc\u03bf\u03c2 \u03a4\u03c1\u03b9\u03ba\u03ba\u03b1\u03af\u03c9\u03bd, \u03a0\u03b5\u03c1\u03b9\u03c6\u03b5\u03c1\u03b5\u03b9\u03b1\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u03a4\u03c1\u03b9\u03ba\u03ac\u03bb\u03c9\u03bd, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2 - \u03a3\u03c4\u03b5\u03c1\u03b5\u03ac\u03c2 \u0395\u03bb\u03bb\u03ac\u03b4\u03bf\u03c2, 421 00, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "39.6714885",
+   "39.7050923",
+   "21.7971340",
+   "21.8630885"
+  ],
+  "type": "nature_reserve",
+  "category": "leisure"
+ },
+ "Lake Copais, Greece": null,
+ "Lake Copais": null,
+ "Boeotia, Greece": {
+  "lat": 38.3574478,
+  "lon": 23.1101239,
+  "display_name": "\u03a0\u03b5\u03c1\u03b9\u03c6\u03b5\u03c1\u03b5\u03b9\u03b1\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u0392\u03bf\u03b9\u03c9\u03c4\u03af\u03b1\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u03a3\u03c4\u03b5\u03c1\u03b5\u03ac\u03c2 \u0395\u03bb\u03bb\u03ac\u03b4\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2 - \u03a3\u03c4\u03b5\u03c1\u03b5\u03ac\u03c2 \u0395\u03bb\u03bb\u03ac\u03b4\u03bf\u03c2, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "38.1186963",
+   "38.5958615",
+   "22.4874604",
+   "23.7077013"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Poe Karen, Thailand": null,
+ "Poe Karen": {
+  "lat": 19.2013089,
+  "lon": 96.6638948,
+  "display_name": "\u1004\u1015\u102d\u102f\u1038\u1000\u101c\u1031\u1038, \u101e\u1036\u1010\u1031\u102c\u1004\u103a\u1000\u103c\u102e\u1038\u1019\u103c\u102d\u102f\u1037\u1014\u101a\u103a, \u101e\u1036\u1010\u1031\u102c\u1004\u103a\u1000\u103c\u102e\u1038\u1001\u101b\u102d\u102f\u1004\u103a, \u1000\u101b\u1004\u103a\u1015\u103c\u100a\u103a\u1014\u101a\u103a, \u1019\u103c\u1014\u103a\u1019\u102c",
+  "boundingbox": [
+   "19.1813089",
+   "19.2213089",
+   "96.6438948",
+   "96.6838948"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Puna village, India": {
+  "lat": 24.2046194,
+  "lon": 75.5756807,
+  "display_name": "Baradiya Puna, Shamgarh Tahsil, Mandsaur, Madhya Pradesh, India",
+  "boundingbox": [
+   "24.1846194",
+   "24.2246194",
+   "75.5556807",
+   "75.5956807"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Rakhine, Thailand": null,
+ "Rakhine": {
+  "lat": 19.5317229,
+  "lon": 93.9966846,
+  "display_name": "\u101b\u1001\u102d\u102f\u1004\u103a\u1015\u103c\u100a\u103a\u1014\u101a\u103a, \u1019\u103c\u1014\u103a\u1019\u102c",
+  "boundingbox": [
+   "17.3361328",
+   "21.4797103",
+   "92.1729181",
+   "94.9018396"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Ranpur village, India": {
+  "lat": 25.0381715,
+  "lon": 75.8303189,
+  "display_name": "Ranpur, Ladpura Tehsil, Kota, Rajasthan, India",
+  "boundingbox": [
+   "25.0181715",
+   "25.0581715",
+   "75.8103189",
+   "75.8503189"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Rautahat, Nepal": {
+  "lat": 26.9889766,
+  "lon": 85.2828899,
+  "display_name": "\u0930\u094c\u0924\u0939\u091f \u091c\u093f\u0932\u094d\u0932\u093e, \u092e\u0927\u0947\u0936 \u092a\u094d\u0930\u0926\u0947\u0936, 44515, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "26.7447845",
+   "27.2331714",
+   "85.1631055",
+   "85.5041785"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Sarbahal village, India": {
+  "lat": 21.8396808,
+  "lon": 84.0119439,
+  "display_name": "Sarbahal, Jharsuguda, Odisha, 768201, India",
+  "boundingbox": [
+   "21.8196808",
+   "21.8596808",
+   "83.9919439",
+   "84.0319439"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Sgaw Karen, Thailand": null,
+ "Sgaw Karen": null,
+ "Shan, Thailand": {
+  "lat": 34.1020255,
+  "lon": -118.306332,
+  "display_name": "Thailand Plaza, 5321, Hollywood Boulevard, Thai Town, Los Angeles, Los Angeles County, California, 90027, United States",
+  "boundingbox": [
+   "34.1018617",
+   "34.1024521",
+   "-118.3066323",
+   "-118.3060321"
+  ],
+  "type": "mall",
+  "category": "shop"
+ },
+ "Shan": {
+  "lat": 46.3268916,
+  "lon": 6.2674591,
+  "display_name": "Chens-sur-L\u00e9man, Thonon-les-Bains, Haute-Savoie, Auvergne-Rh\u00f4ne-Alpes, France m\u00e9tropolitaine, 74140, France",
+  "boundingbox": [
+   "46.2833536",
+   "46.3367337",
+   "6.2417070",
+   "6.2928335"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Sindhuli, Nepal": {
+  "lat": 27.185192,
+  "lon": 86.0701393,
+  "display_name": "\u0938\u093f\u0928\u094d\u0927\u0941\u0932\u0940 \u091c\u093f\u0932\u094d\u0932\u093e, \u092c\u093e\u0917\u092e\u0924\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "26.9190661",
+   "27.4513351",
+   "85.4180497",
+   "86.3897507"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Sumel, Iraq": {
+  "lat": 36.867623,
+  "lon": 42.8294034,
+  "display_name": "Sumel Substation, \u0645\u0633\u06ce\u0631\u06cc\u06a9, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u0642\u06d5\u0632\u0627\u06cc \u0633\u06ce\u0645\u06ce\u0644, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "36.8670154",
+   "36.8682220",
+   "42.8282123",
+   "42.8305934"
+  ],
+  "type": "industrial",
+  "category": "landuse"
+ },
+ "Sumel": {
+  "lat": 26.2277962,
+  "lon": 74.3360495,
+  "display_name": "Sumel, Raipur Tehsil, Beawar, Rajasthan, India",
+  "boundingbox": [
+   "26.2077962",
+   "26.2477962",
+   "74.3160495",
+   "74.3560495"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Surkhet, Nepal": {
+  "lat": 28.6573817,
+  "lon": 81.5137825,
+  "display_name": "\u0938\u0941\u0930\u094d\u0916\u0947\u0924, \u0915\u0930\u094d\u0923\u093e\u0932\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, 21700, \u0928\u0947\u092a\u093e\u0932",
+  "boundingbox": [
+   "28.3374370",
+   "28.9785703",
+   "80.9809188",
+   "82.0404201"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Sykia, Greece": {
+  "lat": 39.8302741,
+  "lon": 22.0526321,
+  "display_name": "\u03a3\u03c5\u03ba\u03b9\u03ac, \u0394\u03ae\u03bc\u03bf\u03c2 \u0395\u03bb\u03b1\u03c3\u03c3\u03cc\u03bd\u03b1\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03b5\u03c1\u03b5\u03b9\u03b1\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u039b\u03ac\u03c1\u03b9\u03c3\u03b1\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03af\u03b1\u03c2 - \u03a3\u03c4\u03b5\u03c1\u03b5\u03ac\u03c2 \u0395\u03bb\u03bb\u03ac\u03b4\u03bf\u03c2, 402 00, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "39.8102741",
+   "39.8502741",
+   "22.0326321",
+   "22.0726321"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Tehran, Iran": {
+  "lat": 35.6892523,
+  "lon": 51.3896004,
+  "display_name": "\u0634\u0647\u0631 \u062a\u0647\u0631\u0627\u0646, \u0628\u062e\u0634 \u0645\u0631\u06a9\u0632\u06cc \u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u062a\u0647\u0631\u0627\u0646, \u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u062a\u0647\u0631\u0627\u0646, \u0627\u0633\u062a\u0627\u0646 \u062a\u0647\u0631\u0627\u0646, \u0627\u06cc\u0631\u0627\u0646",
+  "boundingbox": [
+   "35.5682071",
+   "35.8284702",
+   "51.0892219",
+   "51.6063007"
+  ],
+  "type": "administrative",
+  "category": "boundary"
+ },
+ "Tha Song Korn village, Thailand": null,
+ "Tha Song Korn village": null,
+ "Vadodara, India": {
+  "lat": 22.2973142,
+  "lon": 73.1942567,
+  "display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
+  "boundingbox": [
+   "22.1373142",
+   "22.4573142",
+   "73.0342567",
+   "73.3542567"
+  ],
+  "type": "city",
+  "category": "place"
+ },
+ "Varad village, India": {
+  "lat": 21.3245401,
+  "lon": 75.2861595,
+  "display_name": "Varad, Chopda, Jalgaon, Maharashtra, 425108, India",
+  "boundingbox": [
+   "21.3045401",
+   "21.3445401",
+   "75.2661595",
+   "75.3061595"
+  ],
+  "type": "village",
+  "category": "place"
+ },
+ "Western Thrace, Greece": {
+  "lat": 40.6533885,
+  "lon": 22.8449171,
+  "display_name": "\u0394\u03c5\u03c4\u03b9\u03ba\u03ae \u0395\u03af\u03c3\u03bf\u03b4\u03bf\u03c2 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03bf\u03bd\u03af\u03ba\u03b7\u03c2, \u039a\u03b1\u03bb\u03bf\u03c7\u03ce\u03c1\u03b9, \u0394\u03b7\u03bc\u03bf\u03c4\u03b9\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u0395\u03c7\u03ad\u03b4\u03c9\u03c1\u03bf\u03c5, \u0394\u03ae\u03bc\u03bf\u03c2 \u0394\u03ad\u03bb\u03c4\u03b1, \u039c\u03b7\u03c4\u03c1\u03bf\u03c0\u03bf\u03bb\u03b9\u03c4\u03b9\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03bf\u03bd\u03af\u03ba\u03b7\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u039a\u03b5\u03bd\u03c4\u03c1\u03b9\u03ba\u03ae\u03c2 \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03af\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03af\u03b1\u03c2 - \u0398\u03c1\u03ac\u03ba\u03b7\u03c2, 570 09, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "40.6530931",
+   "40.6536839",
+   "22.8415037",
+   "22.8483305"
+  ],
+  "type": "motorway",
+  "category": "highway"
+ },
+ "Western Thrace": {
+  "lat": 40.6533885,
+  "lon": 22.8449171,
+  "display_name": "\u0394\u03c5\u03c4\u03b9\u03ba\u03ae \u0395\u03af\u03c3\u03bf\u03b4\u03bf\u03c2 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03bf\u03bd\u03af\u03ba\u03b7\u03c2, \u039a\u03b1\u03bb\u03bf\u03c7\u03ce\u03c1\u03b9, \u0394\u03b7\u03bc\u03bf\u03c4\u03b9\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u0395\u03c7\u03ad\u03b4\u03c9\u03c1\u03bf\u03c5, \u0394\u03ae\u03bc\u03bf\u03c2 \u0394\u03ad\u03bb\u03c4\u03b1, \u039c\u03b7\u03c4\u03c1\u03bf\u03c0\u03bf\u03bb\u03b9\u03c4\u03b9\u03ba\u03ae \u0395\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u0398\u03b5\u03c3\u03c3\u03b1\u03bb\u03bf\u03bd\u03af\u03ba\u03b7\u03c2, \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1 \u039a\u03b5\u03bd\u03c4\u03c1\u03b9\u03ba\u03ae\u03c2 \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03af\u03b1\u03c2, \u0391\u03c0\u03bf\u03ba\u03b5\u03bd\u03c4\u03c1\u03c9\u03bc\u03ad\u03bd\u03b7 \u0394\u03b9\u03bf\u03af\u03ba\u03b7\u03c3\u03b7 \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03af\u03b1\u03c2 - \u0398\u03c1\u03ac\u03ba\u03b7\u03c2, 570 09, \u0395\u03bb\u03bb\u03ac\u03c2",
+  "boundingbox": [
+   "40.6530931",
+   "40.6536839",
+   "22.8415037",
+   "22.8483305"
+  ],
+  "type": "motorway",
+  "category": "highway"
+ },
+ "Zakho, Iraq": {
+  "lat": 37.1433762,
+  "lon": 42.6822907,
+  "display_name": "Zaxo, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u0632\u0627\u062e\u06c6, \u0642\u06d5\u0632\u0627\u06cc \u0632\u0627\u062e\u06c6, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "37.1294726",
+   "37.1780627",
+   "42.5891154",
+   "42.7386739"
+  ],
+  "type": "residential",
+  "category": "landuse"
+ },
+ "Zakho": {
+  "lat": 37.1433762,
+  "lon": 42.6822907,
+  "display_name": "Zaxo, \u0646\u0627\u062d\u06cc\u06d5\u06cc \u0646\u0627\u0648\u06d5\u0646\u062f\u06d5\u06a9\u06d5\u06cc \u0642\u06d5\u0632\u0627\u06cc \u0632\u0627\u062e\u06c6, \u0642\u06d5\u0632\u0627\u06cc \u0632\u0627\u062e\u06c6, \u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u062f\u06be\u06c6\u06a9, \u0647\u06d5\u0631\u06ce\u0645\u06cc \u06a9\u0648\u0631\u062f\u0633\u062a\u0627\u0646, \u0627\u0644\u0639\u0631\u0627\u0642",
+  "boundingbox": [
+   "37.1294726",
+   "37.1780627",
+   "42.5891154",
+   "42.7386739"
+  ],
+  "type": "residential",
+  "category": "landuse"
+ },
+ "\u201cMixed\u201d, Thailand": {
+  "lat": 14.6482792,
+  "lon": 98.5210485,
+  "display_name": "Mixed, \u0e17\u0e48\u0e32\u0e02\u0e19\u0e38\u0e19, \u0e2d\u0e33\u0e40\u0e20\u0e2d\u0e17\u0e2d\u0e07\u0e1c\u0e32\u0e20\u0e39\u0e21\u0e34, \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e01\u0e32\u0e0d\u0e08\u0e19\u0e1a\u0e38\u0e23\u0e35, \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+  "boundingbox": [
+   "14.6477357",
+   "14.6488226",
+   "98.5204488",
+   "98.5216481"
+  ],
+  "type": "orchard",
+  "category": "landuse"
+ },
+ "\u201cMixed\u201d": {
+  "lat": 49.6029743,
+  "lon": 6.2353632,
+  "display_name": "mixed, \u00c9itermillen, Oetrange, Contern, Canton Luxembourg, L\u00ebtzebuerg",
+  "boundingbox": [
+   "49.6027144",
+   "49.6032272",
+   "6.2346768",
+   "6.2360233"
+  ],
+  "type": "forest",
+  "category": "landuse"
+ },
+ "\u201cMuslim\u201d, Thailand": {
+  "lat": 9.4418146,
+  "lon": 100.0220022,
+  "display_name": "\u0e1a\u0e49\u0e32\u0e19\u0e2b\u0e31\u0e27\u0e16\u0e19\u0e19, \u0e2d\u0e33\u0e40\u0e20\u0e2d\u0e40\u0e01\u0e32\u0e30\u0e2a\u0e21\u0e38\u0e22, \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e2a\u0e38\u0e23\u0e32\u0e29\u0e0e\u0e23\u0e4c\u0e18\u0e32\u0e19\u0e35, 84310, \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+  "boundingbox": [
+   "9.4218146",
+   "9.4618146",
+   "100.0020022",
+   "100.0420022"
+  ],
+  "type": "village",
+  "category": "place"
+ }
+}
