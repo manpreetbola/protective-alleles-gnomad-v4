@@ -129,3 +129,60 @@ came out between 18 and 26 per cent, which is where ABO serology puts it.
 
 The general form: a column order is part of the evidence, not part of the presentation. Fix it with
 arithmetic against a printed total before reading values down it.
+
+## 2026-12-04 - the geocoder: a name that resolves is not a place
+
+Five different ways a gazetteer match went wrong on the 142 promotable thalassaemia rows, each caught by
+reading the output rather than by a count.
+
+1. **Round one resolved 12 of 132 places** because the query was the paper's whole place string
+   (`Chaozhou, Guangdong Province, China`) and the answer was required to be in English when the gazetteer
+   answered in Chinese. Fixed by trying shorter cores and accepting any script.
+2. **A car rental in Carini, a car-repair shop in Dohuk, a substation, a motorway entrance outside
+   Thessaloniki and an HP factory standing in for Malaysia** all passed as places. Now a place-type
+   whitelist on the gazetteer's `category` and `type` refuses anything that is not a settlement or an
+   administrative unit.
+3. **An ethnic group resolved to a place.** `Mon` matched a district in Kalasin and `Poe Karen` a village
+   in Myanmar. The Thailand-Myanmar study reports by ethnicity (Mon, Shan, Kachin, Sgaw Karen, ...), and
+   those are people. All eleven are refused by name from the SMRU file.
+4. **A rule meant for lists refused real villages.** `Bha Thong village, Pannanikom district, Sakon
+   Nakhon province, northeast Thailand` has three commas, which the list rule read as "several places".
+   The rule now fires only on a colon.
+5. **Only the first Nominatim hit was looked at**, so Nawalparasi was refused because the top answer was a
+   residential building. Now the first acceptable of five hits is taken.
+
+**Changed:** `pilot/genomeos/geocode_promotable.py` and `geocode_promotable_other.py` carry the type gate,
+the ethnicity refusal, the narrowed list rule and the five-hit lookup. Every refusal is written to the
+audit CSV with its reason, so a count can be checked place by place.
+
+## 2026-12-16 - the count was nine rows short because the parser could not read a middle dot
+
+`scripts/promotable_counts.py` did `float(pct.replace("%", "").strip())`, and the percentage column in
+`surveys.csv` writes decimals with a middle dot (`22·22`). The ValueError went into `except: pass`, so
+**nine HbS rows disappeared without a sound** and the promotable set was reported as 292 (HbS 33). It is
+301 (HbS 42).
+
+**Changed:** the parse replaces the middle dot. `promotable_counts.py` now reports HbS 42 and the total 301.
+The other counts were unaffected. A silent `except: pass` around a parser is how a right number becomes a
+wrong one; the fix is to let it raise.
+
+**Also corrected:** the 123-row evidence table validated only after `source_record_id` became required.
+The 26-row pilot built before that change had stopped passing without saying so. Both builders carry a
+unique `source_record_id` now.
+
+## 2026-12-07 - a message that only its writer could read
+
+A group message ended "four highlander frequencies work today". It meant four printed counts from Tibetan
+and Andean samples. The next try, "four numbers", was still a category rather than a thing. What landed:
+"four frequency estimates from Tibetan and Andean populations".
+
+**Changed:** `identity/MANNU-VOICE.md`, "EVERY LINE HAS TO LAND" and "Name the thing. Never call it a
+number". The noun has to carry the meaning; no shorthand invented inside the message; say "the paper
+gives", not "the paper prints".
+
+## 2026-12-16 - the variogram's own arithmetic, checked before it was sent
+
+The first pass of `variogram_experiment.py` pointed at the wrong directory and, before that, used a
+bounding-box order (south, north, west, east) that was not the one stored. Both were caught by asserting
+the numbers against the source before filing #519. The lesson is the small one: a script that runs is not a
+script that measured the right thing; print the inputs.
